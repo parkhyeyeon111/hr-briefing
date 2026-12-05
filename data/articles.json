@@ -1,5 +1,900 @@
 [
  {
+  "id": "5404d43767726cba",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "연말정산"
+  ],
+  "title": "태권도 학원비도, 알바하는 자녀 등록금도… 올해 연말정산 달라진다",
+  "summary": "JIBS제주방송 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxNmNZNnBIOWNvWVpNNUNDSnpRbWlldXZiMHF3a3NEY3RIVmZqc050Y1czSHVmQi1BbGhVaFBIYlBmZEpyaVRvYUZtakQ0YTM0OXF6OUUxSmgtWHpQUFg2SXhWbzRSb05ZYndZOE92dGUxU3M?oc=5",
+  "date": "2026-12-05T12:13:37+09:00"
+ },
+ {
+  "id": "d22655a206a518a8",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "국민연금",
+   "퇴직금"
+  ],
+  "title": "기금형 퇴직연금 도입 논의…국민연금공단 참여·민간 금융사 경쟁 쟁점",
+  "summary": "주간한국 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01bUYySWV5amNKX2VXQTFIWnllWmVsRmJoQTE3MXB1THllSVpjMGpUUmFjUjBjVkVfRXBYLWdTOXZQY2F1MWVyNjB6ZVN1V2ZiQ3JLX2puSzQ4R3BOTzlvNmVnWU4ycFNDaVB5RG93MlnSAXRBVV95cUxPYTUyVDdUaGtLWkdNSFBiUjE5WEV5NElCN01adWNsVzBsUzBkR2FXOGRYOTdTNTFJaXluOTlTd2dhdi1ROS1idXMyS1M2MmhVbVZxZkQwVW43OC0tb21UOVJPdW9mWmJRSWZmb0toU29UTU9sYg?oc=5",
+  "date": "2026-12-05T12:04:39+09:00"
+ },
+ {
+  "id": "b9aaf4f94cb0fd9d",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "(참고) 상생과 신뢰로 여는 K-반도체 도약, 「리노공업 노사 상생협약」 체결 김영훈 장관, 창립 48년 만에 첫 단협 및 노사 상생협약 체결한 리노공업 방문",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZHh5QzFmVWpKOGl4NEw1bXNHQ1VVdlU1enlSREZ2bHZDNmZ2UU5CdmtqVnIxYzhtQVpBVDBpQ1g5V3lSUUVLN1RDMDlmaldwZVNqOHA3NEJLTlh6OG5zSklsR2VvdVlfeTlUM1VObGVBMGdDQXVXTDVwMEtBLW15eFE0dEdlT0pfV011UnNUeVpMbm9kN3RxcFNuYmQxcUJtYXVySjUwbE5FbkxQRUh0MDk5dEZLUEtXR0c0X1FKaXdPQWQ4dF81dFNsZmMwb1dkSlQ1N1dCZ1BZbnFMTjBMQW1iS1NvWjkxLUZNTW93RQ?oc=5",
+  "date": "2026-12-05T12:03:03+09:00"
+ },
+ {
+  "id": "377ae8a8dd07552b",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[기획특집] DL그룹 갑질 의혹과 이사회의 책임...회장의 권한은 어디까지인가",
+  "summary": "www.ppss.kr 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LWm4zalNRMFZSRVpwT3FZNUg5ZjdyZ0VBbS1QM0lrZVhQQVNWZmY3czlLcUFETlE1MHpaNTFqalplWmpaS3R2SFRvLWpVOWxGZE05YVpEcks4Uy1mRzBjR1VPVVA?oc=5",
+  "date": "2026-12-05T11:33:16+09:00"
+ },
+ {
+  "id": "c0b0e7ef58c0f2ef",
+  "tab": "erir",
+  "domain": "IR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "단체교섭"
+  ],
+  "title": "리노공업, 창사 48년 만에 첫 임단협 체결…노사 상생협약 맺어",
+  "summary": "서울경제TV 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XaDBwR2l2eDVKakxsRHpGUWtVX1J3bTdLVlhjNmYxMGtSLVVuQ01MUVRXNlU3X0pqMzVjYVNDMmpkY3lZVXhuR3RzeEEwMnJjNnkwRmhZdV9DRGtRVTZ0WldzeVM?oc=5",
+  "date": "2026-12-05T11:16:47+09:00"
+ },
+ {
+  "id": "efa704463a1d3443",
+  "tab": "erir",
+  "domain": "IR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "단체교섭"
+  ],
+  "title": "김영훈 노동장관, 첫 '임단협' 이어 '상생협약 체결'한 리노공업 방문",
+  "summary": "BBS 불교방송 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WblBkeE5FTk0ybFgyZ3dvaDVCOENrQ3NnLUoycHZmRi1xVHl0WTRHRUh2VHBwNGxfZjlMS0oyTHNxX3hhM0Zlb3Z3cWlrRXU1YkNScnpOaUpLcy04RnQxUzhhLUo4Yll1R2Fz?oc=5",
+  "date": "2026-12-05T11:13:05+09:00"
+ },
+ {
+  "id": "28f64218f8722574",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "리노공업 노사 상생협약…창립 48년만 첫 단협 이어 생산 정상화",
+  "summary": "뉴스1 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJWXhvR2J4bHgwRFdsMEhBa2p2N3UyV01XcVlUVllzbW9GVGxKSUNaM0FlaWtiZjVKZE9jaGZQTzdtel83OXIyMEFmZWF2NmdlSkVDWTZwZ2hmanlaU18tYXl4NA?oc=5",
+  "date": "2026-12-05T11:11:39+09:00"
+ },
+ {
+  "id": "58f83d041c7d9991",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
+  "summary": "연합뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CVE5ZelhNdlBDRWdJT1otbi0yT0dJbjYtRmFEem9oU0puRmxTalZIVE54ZG1QQWVhdlZoZktRVmxVanpqdk5rLW5oQ0d3S25FXzZHX2pFTi1wMmPSAWBBVV95cUxNd1ExVjc0b09ZcDAyMWI1aGhaOGhuRDhRWERIZ1c3dUNpdXp0YnNQakpYdm5tb3pzdkJQbGRQSklBN1p3RklPU1RuVUFUN1U0SU52SHM1LU1xQnBaUjhWTVE?oc=5",
+  "date": "2026-12-05T11:11:05+09:00"
+ },
+ {
+  "id": "ce587b20c6acc3fa",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "AI가 탈락시킨 지원자, 과연 그 결과는 공정할까?",
+  "summary": "한국공공정책신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE96eFRhUHdOZDVTX3cxX0gwM25XUzZOaVdZV1RsSnZRaDE4aVh4eEZ1UUhuM21mRjFjQVFqQm1yUUFWMXc?oc=5",
+  "date": "2026-12-05T11:10:59+09:00"
+ },
+ {
+  "id": "a8458aa45f9cb301",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "제약사 줄이고 약국은 더 찍고…매년 귀해지는 달력에 속앓이",
+  "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KWkJFeUlHOHlMNkxmQllVdGVLUjBYdUdwWGhNRFpuM24yUklVYWowRU01WEo3dE9vSVlYSHZMRE1tOEk3TklWNDV1Rlp5am1EeFliSnZB?oc=5",
+  "date": "2026-12-05T11:05:11+09:00"
+ },
+ {
+  "id": "7ca62c9652e3e6f3",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "연말정산"
+  ],
+  "title": "[짠富테크] 홈택스만 믿었다간…연말정산 환급금 놓친다",
+  "summary": "뉴스웍스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rbWFvOUo5OWZtbXctSXlFMUVhUUVsSktRejgweDlGVmtORmtlbC1GRjV6SlZMb0ZJTjdDN3FxMThwTi00Yk9lT0tpZk5sQXdGaUhReDRwWW5QRkROZ1c1RGZFa3B5blN5OW14ejBsUdIBc0FVX3lxTE03Q2FaM2czVUI3MC1QVENCZTRzOG1NdzZIRVp1YnVNWmlFMllXckxoSHNrYXNJajhZWm5jMEsyMng5bkRKUUtHS29ZVU5rQmp4RlJsdE05N3Q5cngwejMzRDJJZ2FNTVE3VWlLRXVoT2VKYUU?oc=5",
+  "date": "2026-12-05T11:00:00+09:00"
+ },
+ {
+  "id": "e7e9c1feb4b0bd8a",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "KB국민은행, 퇴직연금 ‘우수사업자’ 올라…“투자의 시대에서 관리의 시대로”",
+  "summary": "뉴스로드 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZU2dKdm4wcE13eEtsRE5xY0hkVDJrMzZ3T1BnVDNWWUJUdGRXWThqeFRxWm5RU284Y18zcUpQdEVqNWlVaVVDTU9XU1hkdXhfVEV6M2FLQkVmWmhQLUlqV2ZLajVtYldsVXZMNNIBb0FVX3lxTE9QaXlMVWZ5UndRLUFhTzVmR1FQNkw5dXo2QXVTOHhQQTRYbF9oRWRGQ2ZqdG5BMVZQMWU2WGYzVlBrTDlDRVQyZEZQb21PbkJvTldBRUxsNFUwR3I3ay1TV3luc1VVSEVFMFF2alB5aw?oc=5",
+  "date": "2026-12-05T10:08:55+09:00"
+ },
+ {
+  "id": "3635f734680debac",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "2027년 달라지는 것들",
+  "summary": "일요시사 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zb05IUHFpMTYtcFdhdjNyRFFZcnpsV2hBSmtJT1lPakNzRTBWS2xPYlF4bFRSeGtIMGJpcFVyNWJuM08wd044WEd2bXVhSmNMd1k1b29jeTRjdHozbTBtcmFvMEY?oc=5",
+  "date": "2026-12-05T09:11:58+09:00"
+ },
+ {
+  "id": "cfa2830bc8349609",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "현대차, 정년 앞둔 기술직에 퇴직금 1.1兆… '65세 정년' 법안에 셈법 복잡",
+  "summary": "더퍼블릭 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vdkNJMFB1SUR1MzJIVjBtcUF4a0lWakpIcHFpdTF3SGx6LXVQSXBCLVRuUHN6cUxSNU4tUHBKSXJoNVd5TU5oRU9BLUJoUlo4X2pOVUp4TEl5R3lfdmlqb2dHUGRXNnBHMHJB0gFvQVVfeXFMTjhGRmNZNXBJblZZNEdYdUk4cFA2UlljbUJSaFdZai16clFoMzgwSEZZWHhvdEJYNzYzVWNYY1NqaUwyUHJ2LUVoSFVGcGVZM2NSYWVTZjNQeGNUX0x0VW9mZm5wQ2JWYVpDWHg0OGlV?oc=5",
+  "date": "2026-12-05T09:08:42+09:00"
+ },
+ {
+  "id": "1c632c863dd2d202",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "간판 그대로 개설자만 변경…상품권 꼼수 차단 목소리",
+  "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oSFhueXAzSFVMOXliWkVhdzIyVjdyLVY5dFBPbFZPX3plX285Nlg4Q0VGVWJweGZTdUtXeWd6NVpNellFV1RNUlV3R2RYYXFrTm5tNnhB?oc=5",
+  "date": "2026-12-05T09:05:17+09:00"
+ },
+ {
+  "id": "5f2a67621aebb03c",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "“퇴직연금 가입정보 유출 가능성”…국책은행인 산업은행서도 해킹 정황",
+  "summary": "디지털데일리 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3TXlKaFp5SnJabkNwQUZyYnhPUXhSbUx0dVRaRy1xUkdVS2J2bnZhYWp1cEpFb0I0N21udFcxTnpUMHIwYTlLcEdoQUp0QnlzX2M2ODhRLVA3R2ZqWGU3SjR5TE4?oc=5",
+  "date": "2026-12-05T09:04:58+09:00"
+ },
+ {
+  "id": "e4538d729b80b3e1",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[출구] 마르지 않게 하라: \"연금 수령이 상식이 되는 나라\"",
+  "summary": "이데일리 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSHpMOE9PbUhzcFNpc2FhZzE3UzFMU292b09jb1RmNHRzbGpKclAwaXdxNVNPMHRta1RoX2hOSkdTY1JEVXQ1LWhmZWVGMkdOYWFCbUhSSE5jb2dnSjNzUXMzTkNleWZsckZET0ZpSmRfWVVOWWF3S0VmVzZjRHVnRQ?oc=5",
+  "date": "2026-12-05T09:04:02+09:00"
+ },
+ {
+  "id": "332b2473c8d4670e",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "'일·생활 균형 우수' DK센텔리안…\"6시 전사소등\"",
+  "summary": "뉴시스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pWDNYa3U3cnRoRUp4M054QWJ3bEtLczlOMkRwRE5qckMwTHNNbzkzNUR6YXRVVUt6bmwxWFY3aUYzMXRaZjU0WVhhSW5Pa18wQ3Fmbkt2TC1QMkk3Nm40TtIBeEFVX3lxTE5aelVZWFlvV1RacV9MZXlqMExBTnB6U1ZDRjFNa1paLTc4MzNSZVNiLTR1MUhsRE1zWE8wbDdXUG80eTVrNFJhWUhpSmlRU3JYZ25wQWhrV2VEWE03TElwWVVxc043c2Rab2tybkZEOTlOSlJ3VkZnMA?oc=5",
+  "date": "2026-12-05T09:01:00+09:00"
+ },
+ {
+  "id": "23376c4a512f7205",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "4대보험"
+  ],
+  "title": "혜택 수준을 확대하고 사회보험 가입자의 권리를 더욱 효과적으로 보호합니다.",
+  "summary": "Vietnam.vn 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOURWV1BXM19CWTNSdHM4V21jVlBjVkFGbFZZQm9WSi1NQkVjU1JHM3cxQlFsWms5cnBWZzBnMnphUFpjelJpRXcteXhFTXhwWWxfZzlHYWNISUU5MjNEcE45MkRIZFdsOWlQX1ZQaVcyNEt5VGF5UVY3WVpqSG5pTzF2WHpxM2l4amFXMzA0R3J5VkU?oc=5",
+  "date": "2026-12-05T09:00:38+09:00"
+ },
+ {
+  "id": "cd3c0e2f79369972",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "국민연금",
+   "퇴직금"
+  ],
+  "title": "“국민연금공단도 퇴직연금 맡아야, 중소사업장부터 단계적 확대”",
+  "summary": "이투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DNXl4eXlVRXp1dkNJOXEzQkxTTE54b0prYkNMaXZ6dkpPelB3NU1HaDlRTE9EdjdvZnBUXzAwSTI3MXFBT2w0NnhwMkxlaUx1UkhtbGRTZDBrdw?oc=5",
+  "date": "2026-12-05T08:30:00+09:00"
+ },
+ {
+  "id": "5d6f7612dab495b5",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "“올해 취업 아직 포기하지 마세요”…유한킴벌리-한국콜마 등 인재 찾는 알짜기업 [중기+]",
+  "summary": "헤럴드경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JNG8xN2pWVTlGUlc5dkJ4Tml6aWE3WEE4bmpiV2cxbXdqa1gta1M0LTBBRXNoc2poU3kzM3FNOWt4bzlSNVRsM1J1blpEbGo5Skk4UW5n?oc=5",
+  "date": "2026-12-05T08:30:00+09:00"
+ },
+ {
+  "id": "89f5313ec26bf228",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "산업은행 퇴직연금 시스템 비정상 외부 접근...긴급 조치",
+  "summary": "파이낸셜포스트 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43THZ6SVYtLWlvQ29leUh5dTRSWFBhUzZGVFg2M2ZLeXd2SF9iUVN3NnN1LWx5RXNGVm1QZnJnSzdiTHU3Vmk2NzQ5ZEVRMXd0TGZ3YWpKVTZKbDVrMUFjZnRBUFMwclVmcEZVdTFwbFNRb0pP?oc=5",
+  "date": "2026-12-05T08:15:58+09:00"
+ },
+ {
+  "id": "3ff90b571610938a",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "law",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "‘직장 내 괴롭힘 방지법’ 시행…“직장 갑질 그만”",
+  "summary": "채널A 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6NEZ5ME1jZldrZzlsNTZmYUtmcnljVHlUR000UVFLUG5QRTc4ZUo0TzhMdG9HRWliVVludmp0N0lKaDR4UUMxa0VGRjhObVV1bVRxcFVLMWJDTmlLVzlVczFBVzc0NFAyZ0hsdzRZcw?oc=5",
+  "date": "2026-12-05T08:06:21+09:00"
+ },
+ {
+  "id": "f3f1c97bebe55417",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "연말정산"
+  ],
+  "title": "[TheTax] 13월의 월급 연말정산…이직·부양가족 등 꼼꼼히 챙겨보자",
+  "summary": "머니투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjamhYSnZQN1ZaNXRfUXJyUWp3ZmpWWGt5RDh1dnFqU212LUtTV2JNQXVHMnk2LXhXdHRST1RJa2o2YlZsa05Uc3JjNDBwbF8zRXBJQk16c2h5SlhycXp2LTkyVmw5SlJGRmZvSGhSdnnSAXBBVV95cUxQY2poWEp2UDdWWjV0X1FyclFqd2ZqVlhreUQ4dXZxalNtdi1LU1diTUF1RzJ5Ni14V3R0Uk9USWtqNmJWbGtOVHNyYzQwcGxfM0VwSUJNenNoeUpYcnF6di05MlZsOUpSRkZmb0hoUnZ5?oc=5",
+  "date": "2026-12-05T08:01:00+09:00"
+ },
+ {
+  "id": "aa6a7826818a9c00",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[금주의 관심인물] '굿바이 거장' 워런 버핏·'심야소집 갑질' 이해욱",
+  "summary": "연합뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tbVBWc3lQQmhoQTY1djc4dVhCOFZMVnBsR3U3Um03TTlQUGZ1TlV4TzhoREl2a1k4WVkweHBBYjBJcFBXVV9YMERFZUlvNl9kN09fZU9lV1FkalNuZnVxdtIBYEFVX3lxTE0tbVBWc3lQQmhoQTY1djc4dVhCOFZMVnBsR3U3Um03TTlQUGZ1TlV4TzhoREl2a1k4WVkweHBBYjBJcFBXVV9YMERFZUlvNl9kN09fZU9lV1FkalNuZnVxdg?oc=5",
+  "date": "2026-12-05T08:00:02+09:00"
+ },
+ {
+  "id": "1063c4060b1bca7d",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "\"은퇴해도 30년 남아\" 노후소득 공백에…연금보험 급부상",
+  "summary": "이데일리 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMG0xMklPOFJFRWlvaVZPWkpyWm56Mmhvb3dyUDNqUjhnbnRRaFVPWmpIbS1iaHo2a3lWTGlHNmxiaTV2ZXc5ZHl1QnhrUU93YnNDVDgtbG80RExWTHRQaWFkYzU5WnIyRlhGcXNqZmxySF96Q1gxMWY4MlFMQjJnVg?oc=5",
+  "date": "2026-12-05T07:30:04+09:00"
+ },
+ {
+  "id": "0308ce71da237e0d",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "KB·하나은행, 퇴직연금 시장 주도권 경쟁…디지털·AI 연금관리 강화",
+  "summary": "나눔경제뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBENjdzR3V5ZnFiQi1DS2FBeXo3Y0pBNlp5d2FmTGJKcjdBcjZxWlFPQTQzV1pCNlk3RU10b29TY3BMb3F1WGJra25BTFhEdlhLeklqNFpSOUwtT29aTkl3VVRxMzJiZkRIU0I5aQ?oc=5",
+  "date": "2026-12-05T07:19:49+09:00"
+ },
+ {
+  "id": "a714f941e3709b1c",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "채용시장"
+  ],
+  "title": "주임록 광주시의원, 보은 인사 의혹 재제기…채용 근거 공개 요구",
+  "summary": "글로벌에픽 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLbEZQckxhdW85VG52bkpJZkFIUEJ3b3pMVFU4Qlg3amYxSldhZG1wZHFTNGFCb0Y3aldBdVRXcHhTQTB4M3ZnV1JTLVVaY21SWjlRUnZSdGJ3a1ZPLTQ5OU5YdFp4TGFUM2czRHNFM1BYTjVSdkRKUEt0SU0?oc=5",
+  "date": "2026-12-05T07:08:23+09:00"
+ },
+ {
+  "id": "e9167dfd452c3006",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "급여"
+  ],
+  "title": "진료비 8억 챙기고 임금 체불…'사무장병원' 운영 부부 실형",
+  "summary": "연합뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56cXdHWElBNmJyWkNGU2RfY29UWHllLUlaYzlLaGVJaTFQMVFpM1BYa21meVBuMDNQUDk3VTNVM1Vjbkc1SkNFM2d4dUFEUXFzaVhfMGg5LXNvMjltbTd3N9IBYEFVX3lxTE56cXdHWElBNmJyWkNGU2RfY29UWHllLUlaYzlLaGVJaTFQMVFpM1BYa21meVBuMDNQUDk3VTNVM1Vjbkc1SkNFM2d4dUFEUXFzaVhfMGg5LXNvMjltbTd3Nw?oc=5",
+  "date": "2026-12-05T07:08:01+09:00"
+ },
+ {
+  "id": "b5ebe636e81be618",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "[퇴직연금 大戰] [삼성생명] 연간 왕좌 지킨다…나홀로 적립금 증가",
+  "summary": "DealSite경제TV 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96R0RkNkcwWndGTXJ2WUNWZDhoQ3d0dWdKN2ZvUnRTMjlBb2lPNkJLVFVKcHNZbmNHX0sxbVdVdDZGbG1uZDRvMzFnZ1FhVnlKRTlXczB3?oc=5",
+  "date": "2026-12-05T07:00:00+09:00"
+ },
+ {
+  "id": "723b681892c6df15",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "남대문시장 '1800평 약국' 미스터리…허가 신고는 7평",
+  "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1Ung3RFVCX2dyY21zRjFCWDdjUzBSS2cwNG9zU1Y1TGZHU0pyTG01OU1pSjJwTkdicU5SSlpBM3ppeHgxdEdnUVdNcWRKRkJHdWlYbW13?oc=5",
+  "date": "2026-12-05T06:00:53+09:00"
+ },
+ {
+  "id": "06a8af3e5a2a2ed0",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "401k 퇴직연금 문 두드리는 비트코인 - 25만 달러 전망의 명암 > 폭락장 비웃은 25만 달러 예측과 희소성 = 비트코인 대반전 오나 |",
+  "summary": "데일리머니 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RYUJuTmRkQjNKcUY5MTUzUFRLUVBNUDlqNlRyaEpBZ2JlM25DbE1kQXJSVmxNMzIwZEM5TUd5Z0h5S3Q3bThYVkRRZ2hjVk1uYlNhSUZwaWFmQUVVY01rQVFVNDlYcy1rZ0U1NnY1TXcwazRMLXc?oc=5",
+  "date": "2026-12-05T05:17:41+09:00"
+ },
+ {
+  "id": "3d990490b502d021",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "“버스기사에 2,776만 원씩 더 줘라”",
+  "summary": "법률신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pRGNyNmFZemVsbTJ6M0RlQkZYM2VhbFV5MWtGOVZNNTJPNGp6amJ4ZjVid2tSaHZaT3pPSG9iZm5ld3Z2a1VlaC1KSGdhSWpyNjk4NVo0Mmp4ZlpYUlgxRFJJUVZ6YUwtQmc1ZDJB0gFyQVVfeXFMTjRzbHhYanZpTHBWckw5dU9lTU9LMHNzeVo5Z0VjRHB3bmlIT2Fma0kzYWJQRVd0RUF3LWpsSG9kUkZySDVQZU8xYXhISEJ5Q3N6eEt5QTZuUlNiMDRmT0hhaDlxSGRhYTBSeWpRMDA2LTNR?oc=5",
+  "date": "2026-12-05T05:00:00+09:00"
+ },
+ {
+  "id": "6fce7dc2f43a92cb",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "4대보험"
+  ],
+  "title": "내 일은 당당하게, 내일은 든든하게 「고용보험 30주년 기념식」 개최",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3BoQnVLc04xa1llWGEtaXJDbnpaOS1jRlY3MFZ6WG1VdGV2cjl1WjlHLS1KWkE3aHhtQkVSZUlTMWxLOHI5RktiNzlwcTVnVVpLbzlfNm05enJ5TnRjeUN5VHFZd0RiSHY0azhfZmFWeU14cXg0MTFPMmxmbmxndGdJcDRRNFFFeE5kNQ?oc=5",
+  "date": "2026-12-05T04:58:42+09:00"
+ },
+ {
+  "id": "db3c9b31c93d0586",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "mw",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "급여"
+  ],
+  "title": "안산 생활임금, 정부 '공공기관 적정임금'보다 526원 낮다",
+  "summary": "경기연합신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qSFFab1ZKUFdzNGw3Y3NHMXdGWDl4NGphVV9vUC02cVQwZ2VTR05vX1BRXzVldDI1WmVlbVpRS2pDd1VKT1BCOGhZVm12RHNlOW1fLUp6MzR0M1FoMzNaNlBvaHI0QQ?oc=5",
+  "date": "2026-12-05T04:52:39+09:00"
+ },
+ {
+  "id": "49c2553f8f5d53d4",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "산업은행, 퇴직연금·뱅킹 외부 접속 정황 확인…당국 5일 현장점검",
+  "summary": "제민일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiamh0b2lDRWtEVFFISmhNc0pST1hDTmNBNWFlN1oteml3X0l4YlZiMHppWmhOMXQ5cTZkeUJsOS1ib2dGaHIzTGhFcl9UQmt4Q3hKNV9yWWdzczY1VklkMU9sZWR1OFU?oc=5",
+  "date": "2026-12-05T04:51:39+09:00"
+ },
+ {
+  "id": "d526a0ac2d9edfa4",
+  "tab": "erir",
+  "domain": "IR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "단체교섭"
+  ],
+  "title": "문체부 공무원 월 6.5만원 기본급 인상…임단협 체결",
+  "summary": "뉴스통 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk9kMnY1MDJ0bXVXNUNRcUxwTWIyN0lBRlhLU2tkYVpaTEdjT2NrZmIycmxjX095MlZRUm0xOVg4cHMzMVlOdVNVbm44SnJFQ25xeWpQUjVGbU5ORDdEUzNzMTkyXzUyUS1OWkVaQU9RYjNkb2NxcTVzbE80MV9DVENQa3hvVEttbldsWkZkQkRqalRTUGJwOHFoZVcwR2ltNDhldGpKTlUxRjZpRFdMQ1VJX1VMd2JQdWRIaUtyc1I?oc=5",
+  "date": "2026-12-05T04:16:46+09:00"
+ },
+ {
+  "id": "ac88e7cb6786b320",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "2027년 금융위원회 예산안에 대해 자세히 설명드립니다.",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2VlY0k5Y2ZkcGtHenIxYWVjMWZ2cFRPRVY2MExleEl1X3gyUEMwLS1GZ0dVNFE4WVUwTjliRVgzM2xHVnBBcDB0bkNmV1dGSHFNM3lQNmkyalZKOWR2eEhMeTVaWmRIdEQydXEyMHZZR0FieEF0bkdaX3d6UU5XMTVaRVpKWmFrVWJ2Vw?oc=5",
+  "date": "2026-12-05T03:36:55+09:00"
+ },
+ {
+  "id": "13f5e0c637ec67dc",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": true,
+  "tags": [
+   "최저임금",
+   "급여"
+  ],
+  "title": "2027년 16개 주 최저임금 인상: 시간당 26센트에서 1.27달러까지 - 뉴스 및 통계",
+  "summary": "IndexBox 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUlrMzhuYkU0QWtNQUNhb0xDa09JZkp6TU41OFQxQzlUR2xucjhicHpRa2ZGSVB4VkFfV0p1UU05Y1BOem1NZmprVmVlWU01bFctZmZlaW0xem5CMVItaVZrQXZOUDh3TGpXbnZ2aExNOFJ6dkNZNU50a3BYcjRBU2s5VXlwZnFjaldPMGRpV0R3MXAzX2RkLWRmSDZEazd3UllpNEpZYXF2djBWRTBibDMzOGRQZnhFNDNfeQ?oc=5",
+  "date": "2026-12-05T03:01:33+09:00"
+ },
+ {
+  "id": "71b81699339c0bd2",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "존슨앤드존슨 메드테크, 베리펄스 프로 첫 실임상 데이터 공개",
+  "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96bGwwU2RtVUs2VWRwaW9HLUZKeW10OU9OQWFYVzZnRmZmMWNJblRpWkg4c0ptSU03VmRMRGsySEtGQ25MeDd5ZlhmV2xORHotdHBNeWZR?oc=5",
+  "date": "2026-12-05T02:15:00+09:00"
+ },
+ {
+  "id": "d4cbb030030be136",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "Siadhal Magos, Metaview 공동 창업자 겸 CEO – 인터뷰 시리즈",
+  "summary": "Unite.AI 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX3Ftc1otWjdFRFdfRGh1UGZLZFFCdC11U0hZV0t6aHBjZko3Y3N4TGs0Qlh1ZTVSRk5YXy1KMkFBSHM2MU9LWFF1MmVTVTBZSDZ6dDJBb1hiX3g2THp0dWFUNXBKMDB1N3R1VlV4SFNDOFpaNnVGWUE1Yi1yblVOdG02b053aUZmY3RiTTF5RQ?oc=5",
+  "date": "2026-12-05T01:44:13+09:00"
+ },
+ {
+  "id": "e734a4e49f3fbb55",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "재난·안전사고 예방을 위한 안전위험요소는 '안전신문고'로! - 카드/한컷 | 멀티미디어",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jclB5OTRMV21ZRWViYmFES2l1REQtdGVMOHlVdUJIUHVQdU9BXzFlQ3VDdjNtZkNvWmM5NktFNnhKVlBfSHBqaERBWU1pRmtuV3Y2OWwzajlibkhGekFwcmZHaU1RRlpDRldOeVVR?oc=5",
+  "date": "2026-12-05T01:41:15+09:00"
+ },
+ {
+  "id": "93442bb9632abae0",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "통상임금",
+   "급여"
+  ],
+  "title": "버스기사, 통상임금訴 일부 승소… 법원 “1인 2776만원 더 줘야”",
+  "summary": "동아일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vMDlvanJqenNSSmlRbDVZRzZBTkViaDllZmowVXdHT1ZUc1B6WFBBd3FkcUdBWVY3WFpEWXZSY2RGT2RVVHlVMnR0Wm1aQnF6emNXTGpadThOOWZCWlpCNnAzcG1ZVmxJdDBMcDFPa0MwVkdnc2fSAWZBVV95cUxQWDZYYlVyQ01vcmJTUkMySEhmMmFvQzRQb2hjcGVld2d5TVl2WXN5YUx5X2c5NGZhZE1YVmo1aDBYNVgwRFE0VlRiblRxcDVzT3duTGczc2s4QjMzeUlfNVRhT3pLa2c?oc=5",
+  "date": "2026-12-05T01:40:00+09:00"
+ },
+ {
+  "id": "8cf18f6d182228ca",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "하이텍팜 에르타페넴, 미국·EU 이어 스위스 허가 확보",
+  "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82c0FXMlZuY3ZQTEhGbmN1VlhZd19BenIzSmVRVXVmcWZtQ3d6a1lVOGllTmQ0MWhlVkZVSmpZVzFDNEpUM2VDM3RXcl8wV2prcTh5a2FydjFCbGVNTjI0d3d4eWk?oc=5",
+  "date": "2026-12-05T01:28:12+09:00"
+ },
+ {
+  "id": "06536691cdd66a06",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "서울버스 적자, 市가 떠안는 구조… \"인건비 뛰면 요금 인상 가능성\"",
+  "summary": "조선일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGZQU29aX2Rhbl9sbFVhWmx0LVkyQWZzR1JHUVRPVG9PcnV6eXA0MFlzVXUwZy1vTXRlbWdBNHo2WkluX2p2d016ZHNxbHJ3S2hiYmxRT2pqaHpjUG5UX0NjU1NudTFzSnlOTjJwaEJROGZETHl0SG5uUWNGOEhkeXZuSm9RMFlRaGRKOEtBWmE?oc=5",
+  "date": "2026-12-05T00:35:00+09:00"
+ },
+ {
+  "id": "4a0f0b35d8540f39",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "성동구약, 관내 중학생들에 장학금 전달",
+  "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lMmRmUEFnLXVCdHFNVFpPVmRyUTRacU1nRnhEYXRzWERoZXVmOGgtMnNxOFk5MENsWUFOUXdwS2Vud1NTVGVBUjZKdnh0TUlGbnEyVnFB?oc=5",
+  "date": "2026-12-05T00:00:08+09:00"
+ },
+ {
+  "id": "11d9c01df3686982",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "국책은행 산은도 뚫렸다…퇴직연금 등 정보 유출",
+  "summary": "서울경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOLXdtMkV4TnZGM0o3cUpMMXRaOXlqdVctNzhlc29hTWtTOTNHTVJ6WWIwdjBXWTlYUlM5Z0ZDQV9ZakVYLVljeUVVaGpJaWV2SXfSAVNBVV95cUxPVGNoS2dodEpNQVV6YW1Ja3lUbHIyTHVPMFBRRjZJYWhhSnlubUI5RHMzYzFkeUNtSGpTRERBRXhqcmJPTTZpR0xraDljZXpGTnEwbw?oc=5",
+  "date": "2026-12-04T23:37:04+09:00"
+ },
+ {
+  "id": "ab6aa0036ab8c342",
+  "tab": "hrbp",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "지방 정부 역량 강화를 위한 교육 및 역량 강화 프로그램 개발에 있어서의 국제 협력.",
+  "summary": "Vietnam.vn 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR28xR3hRZ1lXTDdWR0F2TlJNaktqRjR6UV9hMGlHOW1RMUlUdGtWXzNQeUN2TGVEbXd4bE56WmJEd3AxMFo2YUhoQXZrbWJFWjd6SWI3LTVzQVpkaE82Tjc1cVd5cDY2V0FjZUJKTTVrWnV2SUZGRHNfbjA0enNvS2tPTUtmZU5vU3ZQU0Q4N0JxbWdQdkRSMTlCZWZ4MVBtYnlFNW93NnlDQkRCNXpVc2phTC1naTNTbVZnN29kckR6QkZzX1Q2VWpn?oc=5",
+  "date": "2026-12-04T23:00:23+09:00"
+ },
+ {
+  "id": "ffafc961a03bba1d",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "산업은행, 퇴직연금·뱅킹에 비정상 접근…정보유출 우려",
+  "summary": "전자신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NVGQ2X0VRM214QmRNTnNzMVR3VUhudDQwWjJvcVotdFdjX0tySTN4Q0RLSnNJb1NzVzRiZnp1VnpIWmlIWE5EcExjWFZTdw?oc=5",
+  "date": "2026-12-04T22:18:06+09:00"
+ },
+ {
+  "id": "be90ba9d9565854e",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "채용시장"
+  ],
+  "title": "전문임기제 가급 경력경쟁채용시험 최종 합격자 공고 및 임용서류 제출 안내",
+  "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHIzaWtMc0pUOGxYWlRTdjEwci1KY215ZmhmbmFFdDdNNkxpc3ZmY0Zrd1JhbWtWYXJocGMwUENKTkFxbHhtcDlaalQ2NzNNTkY1UmpLcjFfZ2hCaWZsWExSZXIxNXc5dnZTMWhTZWxRaW00dVF6MlBRRjhWVUxOUnNGNmlTTS1XenZWTmZPd2JpV3RLaHEwVTRPVUx4VmpOU1puN2RpTk1tamVM?oc=5",
+  "date": "2026-12-04T21:49:23+09:00"
+ },
+ {
+  "id": "434c003afbdb32fa",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금",
+   "성과관리"
+  ],
+  "title": "KB국민은행, 고용부 주관 퇴직연금사업자평가 우수사업자 선정 … 적립금 11조원 돌파",
+  "summary": "워크투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzRE5pb3VkdjR5SkJkSEJfcWljSExwc3lBN0p6dHgyZ1NLVEl2NHRhTmxvUzl1aW42ZHo3TUdFZ2hMTWk5by1ycDc5bnFDS09BZWktckRBOUdrYmhYa19ZNThtZVFiOE1CUzl3MQ?oc=5",
+  "date": "2026-12-04T21:47:16+09:00"
+ },
+ {
+  "id": "1c64d6a7fb4c49d9",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "2026년도 재외공관장회의 '다자외교' 중점의제 전략회의 개최(12.4.)",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWXhPd085VFc3TnM0SUhRVkR4a2FzZ1pTTHRLUUtYNU1lOE9nb2Rtdi1KaU9xZ2NVdkVOMjdLVjZDeFlkWFZoRnpkTE5ydlNiTktUdDJuS0dsTVZNRmZYUUxtdEdnRV9wWGZCb3hJWU1XNzNkeDQtb0ZnQTRZRjd5dTVyZ2ZUN0ZMQ1dJ?oc=5",
+  "date": "2026-12-04T21:30:02+09:00"
+ },
+ {
+  "id": "c90f725d4ee9b250",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "KB국민은행, 퇴직연금 우수사업자 선정",
+  "summary": "PRESS9 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mdExjakcxa3BlVjNuamV0UjhOTE1jZzBZcEFwdS1CUjJXc2lKM3JNSk5QZlJiOVZTbWpuUVQxMDZwLXJ6TXBDSC1XOHQzeUVNZ2k2ZkNwdzZidXA1SWNMZmRMZzBBQQ?oc=5",
+  "date": "2026-12-04T21:11:39+09:00"
+ },
+ {
+  "id": "c15a422737e804a1",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "산업은행, 퇴직연금 시스템 해킹 정황…개인정보 유출 가능성",
+  "summary": "팍스경제TV 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44c012WjFqeGNPOFhPb09ueDBmc2ZvelB4YUhFV3JBWTlWWE8zMFRubmltNjc3STItRXVFUUVFeDlUYjVkemh5Q0RiQTNlazBGczljLW5LV1BHaWR2Y1gtUG9kcG5aR1pi?oc=5",
+  "date": "2026-12-04T21:01:17+09:00"
+ },
+ {
+  "id": "06c76a0e3e6fe612",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "통상임금",
+   "급여"
+  ],
+  "title": "서울 시내버스 기사 통상임금 '일부 승소'",
+  "summary": "SBS 뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYW1nV2pFdVh3cFJINUVvaklMbzVPTlZDQ0hzLXM0Q0lURDZyS0JPa1lCNlZPVWlIY1FpS3JvbEhiQ2x2UGN1OE5QZmZsZjJvRl9ZY3hPYmhsaGMwYVFibF9UR0VTRVlEOEHSAWZBVV95cUxQcGI3M3FXcTAxd0VhUHg1RjNPNjNNTm9VT1N3RTloWXBaMk92NDIwYnRGMXVmaUc4RXhrVzd1MXJmd2xPclFQNTdNb0hXRzRZNmhoempkeElkTzNxWi1uYndZOTZJNHc?oc=5",
+  "date": "2026-12-04T20:57:35+09:00"
+ },
+ {
+  "id": "85510c4e64f49ed0",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": true,
+  "tags": [
+   "통상임금",
+   "급여",
+   "판례"
+  ],
+  "title": "통상임금 판결에…버스 필수공익사업론 재점화",
+  "summary": "OBS경인TV 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41WHZvSmhVcVlmbVA3VERzYm9iWHhKUUlHampYOEhnT1pIZHF4dDdfQ2JGb1RUYW1CMmQyQmZNREJZRDJ4YmlrUHVEZkladk5LWlQ0NUVfUmgyQkhmUEdiT0d5bkI2ZS1zNjNoS2NR?oc=5",
+  "date": "2026-12-04T20:23:05+09:00"
+ },
+ {
+  "id": "1338327659aca5e5",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": true,
+  "tags": [
+   "통상임금",
+   "급여",
+   "판례"
+  ],
+  "title": "'최대 1조원' 서울버스 통상임금 첫 판결, 근로자 '승'",
+  "summary": "OBS경인TV 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UTGhERFdJNVJPVEJTTDdsTXVJTmRpTTNzMkxpN0tRcTVGMlZOdGtvQ1gtbE44eUJlWUVZVk9xOEt6T0N0SHBHejZUaGN4NS1KR21vV1RjenpsYU02dHI5Q0ZJYTE0OXdlMFJGZzVB?oc=5",
+  "date": "2026-12-04T20:17:18+09:00"
+ },
+ {
+  "id": "0d19b483aa8a4e06",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "산업은행 퇴직연금·뱅킹 시스템 외부접근…고객정보 유출 가능성",
+  "summary": "뉴시안 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4aEJiTDRDMTRPajVYRk9aTkFFTm9qaXpKTEJ4OUxVMWw5TVcxUkRoQmtmU0Y5UHNEYThiUGo0Q05VenRQZTRXVHBmOWtHR1lIelZQVmRwdkFfaGRYYXhRMzZvU0I2QW5RZDVQNA?oc=5",
+  "date": "2026-12-04T20:13:23+09:00"
+ },
+ {
+  "id": "886a3d1d0d00b894",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "\"가을야구 암표 잡는다\"…14일부터 야구장 주변 집중 단속 - 키워드 뉴스 | 뉴스",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUllzMVpHTkVWX3lXRU5rdGlYdEIzTFU2NFJ1UzVtQkJheVB0UWJzN09MbFM3ZXllVWlTeld5cllkV29PclVheTRwNEN4N1AyNEtsOUNQVlFqSGVGSHFIT1QxekM4VWhTaHVQOENIUnRBWGgwelpsTVhJT0VGM0NkTUk5OG9kRDVvX1Foc0J5UQ?oc=5",
+  "date": "2026-12-04T20:06:58+09:00"
+ },
+ {
   "id": "5c70a91c27c25f65",
   "tab": "erir",
   "domain": "ER",
@@ -30,6 +925,21 @@
   "summary": "동아일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91Ti1GX0F0R3FQMmpkQXA1Z3F2QkMycnBTNl8tdVZxODZwMVJ5am05dy1yLXhUWHU4Z2VNYkE3MWo3MjZSY3U1b1lHX3lfVk5CWm9CZHMtSUFBekUyVHowOV9ObVpmdkJWaVFWV0hFak54NjVxTnfSAWZBVV95cUxOQjZEcW9renM0R3hqekJ5RWNuQmV6LWV5SnB4bmJTSW1MTW93SUFFQUlCaGx3RTFTYWtNWVY2aFlEVEdQaEZoMVNqSVVRRHJzWmcyR0xONDBSWkpNbzFWVDRmNUkzLUE?oc=5",
   "date": "2026-12-04T19:53:40+09:00"
+ },
+ {
+  "id": "165c94b9f59c98ff",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "한화오션 “하청노조 요구안 11개, 법적 교섭 대상 아니다”…2개 조항 회사안 제시 예정",
+  "summary": "https://www.ppss.kr/ 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xRV9kd2R6Ny15NUZrMUlqaW8tUVliZGJhR1ZSbzBuUGRRcXJIeDE5SjdzNER1Q0FWZjdDYWpSSjNTbHAwV1lMR1B5TWVELU84R09zTzJYRjl6VnowbkpKcjM3ejg?oc=5",
+  "date": "2026-12-04T19:26:42+09:00"
  },
  {
   "id": "23f4449832709579",
@@ -138,6 +1048,21 @@
   "date": "2026-12-04T19:02:00+09:00"
  },
  {
+  "id": "4ef54894c5649e3a",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "연말정산"
+  ],
+  "title": "[포커스] 같은 신용카드로 60만원 써도 헬스장은 연말정산 공제액 2배",
+  "summary": "오늘경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tN2ZWTXZVY1JhenNJd3pTOTJHMXlWemRpenVfalB4NDh6Q0J2MDFaVE1kTF9vUkJDM1p6WlpuTlotNG1pOE1aaktxdEVUX0M0U25yX2NfdVM4ZjRnRnNqUXF2YVZDTWV4X3VZQzN5VXhqcHM?oc=5",
+  "date": "2026-12-04T19:00:00+09:00"
+ },
+ {
   "id": "0e2ea6524f453973",
   "tab": "hrm",
   "domain": "HR",
@@ -181,6 +1106,21 @@
   "summary": "천지일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMzJBakgxQ1J3OWFpRWZRTnh1XzdfcEI1TTdWQjUtZWlnYTVUeDJkbTAwWWcxUTJ3OVhfM2lqTzBmRk5FZ0RCX3cyQTVBcHljMjJmSU1oYWNxSjFWTlc1M1puSnpEQVZ4anc?oc=5",
   "date": "2026-12-04T18:52:44+09:00"
+ },
+ {
+  "id": "0961b4bf4abbff8f",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "남양주시 고향사랑기부제 2차 이벤트…10만원 기부 시 최대 15만원 혜택",
+  "summary": "한국사회복지저널 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93dFZvLXN3TXNBYi1zMU1VY1lra0k1cVJ2NmxINTVxcXJzeVJscEQzMWs3UTE3eG9YV2FCalZLcWxIYW16S0FBZXdrdXJJU1F5bTlvVUg2VlRYendxSVZwdUthRmlDNF83MGFn?oc=5",
+  "date": "2026-12-04T18:51:21+09:00"
  },
  {
   "id": "19c864757265674b",
@@ -316,6 +1256,21 @@
   "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLdkxLc09RRHRneDlUeVp1UWpUWFZtY1NVQlVLRGwxS1YzRTdEOGRzTDRfRERZXzNZRjRUeXpES2FXUnZmSmlsZTlMZzJWUW4xeWQxMHdn?oc=5",
   "date": "2026-12-04T18:18:30+09:00"
+ },
+ {
+  "id": "cdb9376cbfb36815",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "지역별사업체노동력조사",
+  "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaWtFd0VnaHJtLThlWkpuNUJaT0Y3NFc0VXozem9TZ1l4QnJha0VRaDU4Q09zWkl6Z0k5dnF4Z2l0M012Z25scDFNM2JHaC1XZW9JRjRpRjJNMmhWbVdlMENjNUpheFJ1bXVualVCc3VsYzRsVGdONDh1b3VybWtrUVVjbGwxcGxmdnN5Q181Rl9NS1RycjN1cUhvZlB1Wk83OGlMVUNOM2FFY0lfVGV2Um9DR1dsRWs?oc=5",
+  "date": "2026-12-04T18:18:15+09:00"
  },
  {
   "id": "0a4e459930ea2e2d",
@@ -578,6 +1533,52 @@
   "date": "2026-12-04T17:43:05+09:00"
  },
  {
+  "id": "3044dd3387b98a2c",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "통상임금",
+   "급여"
+  ],
+  "title": "서울버스 통상임금 209시간 인정…1인당 2770만원 받는다",
+  "summary": "서울경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pdTBKVWN6VkpMcmlsR015YUl3TkJBelpOZ3BBdmYwdFd2eElZRnBRS0pXOFVLWFNGMGh5TnFnaFgtX1hiR2wwSUdnMjUzMUM5bDZj0gFTQVVfeXFMTml1MEpVY3pWSkxyaWxHTXlhSXdOQkF6Wk5ncEF2ZjB0V3Z4SVlGcFFLSlc4VUtYU0YwaHlOcWdoWC1fWGJHbDBJR2cyNTMxQzlsNmM?oc=5",
+  "date": "2026-12-04T17:43:05+09:00"
+ },
+ {
+  "id": "4af490fa0ff5be1c",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "급여"
+  ],
+  "title": "일단 파업 멈췄지만…효성중공업, 4400만원 임금 격차 좁힐까",
+  "summary": "지디넷코리아 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IU3AzcjFVRXlWa01jYWR2M05LY3hUYTZ1T0Y3cUVWdGwwTzlGTkg3N2IzdFp4dVJoUWZ3ZTBjQzUxNENZSFp5N2NoQURRSkdSeEVGbXFR?oc=5",
+  "date": "2026-12-04T17:40:39+09:00"
+ },
+ {
+  "id": "6a16adf4e9a5d43f",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "□김영주 고용노동부 장관은 9월 19일",
+  "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMmtsaVBPa0k2VGREMzZDemE4WExIdmJkWnNEaFdhQ2RRMFF6c2hCYXZQNFAxVDljMzdHcjQxWkxWemRGcU0wb3FjZFRLS2RBZGtldm9OanQxc296RTFBaTZ0eHFVd1U3RE5tY0trVkJWbEN3d0JlNXR3T1pkbFFuMy1lMUtLZHBnRXRRLS1BYVA2Tmh4bU1rdlB5T3JzbDJ3QVkxUQ?oc=5",
+  "date": "2026-12-04T17:36:05+09:00"
+ },
+ {
   "id": "66158a132557f820",
   "tab": "hrm",
   "domain": "HR",
@@ -592,6 +1593,21 @@
   "summary": "아이보스 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLZzQ1TE5oMzNnYm9mbi1POEQxN0E4WV9pMlRqNVFvcHlVTXUzS2VBRzh0VzduUkZBMHgzcFFQS3Q5VkZ3enI3NDVYRXlrN2s?oc=5",
   "date": "2026-12-04T17:35:53+09:00"
+ },
+ {
+  "id": "25f8ffd869eef2f0",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "내년 복지예산 153조 원 규모…출산·양육 부담↓ 취약계층 지원 확대",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWc2cHhyMzNLM2hBaURKSUQ5YVlSTElWeGdKbjlDU2JubmV5czdoaC1IWUtQVW1kMlRQbzdGSk1IMDc5UWVnN3psRkh6THdsb2g0YUFPeWtRMHpRLThvdlc1MFNON3lXc054Nmc4V1RRZnNQVDlwUm1BcGRyMTJWRnJzS2hRMTZaTmc?oc=5",
+  "date": "2026-12-04T17:35:13+09:00"
  },
  {
   "id": "d7bf2ab907ef05d0",
@@ -639,6 +1655,21 @@
   "summary": "고향사랑기부제 위기브 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1idENuVmhiaTNBQklJVERjZkQ5YTMxTjV3ZlFLVFNjNHJDUWNmcEhzUGd5V1RyS0pYZ2JrMFc5NGNZX19KMmR1TGFQMjFkbm40dmlZNm5B?oc=5",
   "date": "2026-12-04T17:31:57+09:00"
+ },
+ {
+  "id": "30cc743bc737cd0b",
+  "tab": "erir",
+  "domain": "IR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "단체교섭"
+  ],
+  "title": "포스코 노사, 2026년 단체교섭 ‘조인식’",
+  "summary": "광양뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DRDdfQlg0MlN3RUhCN0ZJbnUxaVVRR2JJX013VnBaV3pyX2VNekJCbWhDV19ySGo2dTNXVG81ZG5qTldLcGM4b0MwWDU3a3BFMXBGNm9ZcHgxRnlqaDRiRllsZ2cxb2s?oc=5",
+  "date": "2026-12-04T17:31:41+09:00"
  },
  {
   "id": "99f25a3162467b20",
@@ -749,6 +1780,21 @@
   "date": "2026-12-04T17:04:00+09:00"
  },
  {
+  "id": "fcbf4796bf95b9c0",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "국가 창업 시대로 전환 가속…소상공인 지원·혁신기업 육성 강화",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHA4OVdOVW1ZUnlENGZTU1lqcUhOc18tTFJIc3JVa2dMdVQ2WFZHZkFYSXpfT2R0a25jWjdobHpJc3BucUw1WE9mMjV2ME82WTFsc0RSaWdaWGxjQ0dOMlBYUS1kYkxoQmZiTWdwZ3diaGx6QVBjNXdFY0QzdFBLR1c1bzVuU3prUFl5Xw?oc=5",
+  "date": "2026-12-04T17:01:23+09:00"
+ },
+ {
   "id": "274e6b88499fb6fe",
   "tab": "hrbp",
   "domain": "HR",
@@ -777,6 +1823,36 @@
   "summary": "شبكة تواصل الإخبارية 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mU1BRSHBqNVptdEJOei1CYXRhUkI5QnhjdnFlQmZ1NzN0WENtYXhUOUFaYzFNVXVBa3dGZXRVZThyaUdTMHJPU2U1STJlRXdjdWRF?oc=5",
   "date": "2026-12-04T16:52:02+09:00"
+ },
+ {
+  "id": "7989b4002ad1bb41",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "'AI 서비스도 앱스토어처럼'…AI 에이전트 장터 열렸다",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zZGZLSGg4bVlKYXhEN09XQmoya1RISFJvYTVCbGU3bWRQNDdxR0x4cmRxQmRHN3VzZ2NxQ3QtdDNjUVFBbl9vTHNpSC01bG5LTWtQVjhGeDQzTzVQLVFtYjFXSldfRThqbEFSbQ?oc=5",
+  "date": "2026-12-04T16:51:52+09:00"
+ },
+ {
+  "id": "fc22c6cc3b11f227",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "퇴직금"
+  ],
+  "title": "[차호중의 재테크 칼럼] 퇴직연금 원리금 보장상품",
+  "summary": "국제신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLU1pQ05WNDJpNy1YWXYzYVFfd0x5Vld6NkNuSVBDVkNxN05hcVhpUGRielJWV1JYc2JCc0hfTkhRS190UEV4TmNva25EUk05MS01VF9ucnBEQ0FkbXY3RVoxY1pQQ2s4OW93VnZmTTBmUVBFRVk2Q1QwSElOOEZlMnFycWcxbGZPclNqZnlR?oc=5",
+  "date": "2026-12-04T16:50:00+09:00"
  },
  {
   "id": "20021b2db8089826",
@@ -809,6 +1885,21 @@
   "date": "2026-12-04T16:45:00+09:00"
  },
  {
+  "id": "c74dc275ee3054ad",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[HD건설기계 리스크] 합병 첫해 노사 교섭 20차례·933억 규모 소송 부담",
+  "summary": "뉴스클레임 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wbHhHZ281bUxHVG5IYk9TQ0R4cDZFN3NwZzc0WlZLLUJFeWtEWWRobWJLUm5vdDQ0akJEa1l3bnZnbTBIeUx4TW9UVWdUai1IM3pyNGQ4RXNLOTUyckdLOGZ1YW5xQ0JsUHdmM2x5WkU?oc=5",
+  "date": "2026-12-04T16:41:21+09:00"
+ },
+ {
   "id": "e60199f69d25d47a",
   "tab": "erir",
   "domain": "IR",
@@ -837,6 +1928,81 @@
   "summary": "엠투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xRExBdVJZZU96RjlBREFKdGF3TVNfODhfVGxTLVVSeEhOeHMtM3MtLU05M3g4Sm8zbkZpLTQ1RklMc1NtLWNqdl9YU3lVX3lvRGZTMEwzQ0k4TWJfSTJrZEtfWENGRUZNbkFWSExQNA?oc=5",
   "date": "2026-12-04T16:31:22+09:00"
+ },
+ {
+  "id": "c6c062a4ab211d6c",
+  "tab": "hrbp",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "KT, 경영임원·상무보 '25% 감축' 대대적 조직개편⋯AX 중심 사업 재편",
+  "summary": "엠투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xRExBdVJZZU96RjlBREFKdGF3TVNfODhfVGxTLVVSeEhOeHMtM3MtLU05M3g4Sm8zbkZpLTQ1RklMc1NtLWNqdl9YU3lVX3lvRGZTMEwzQ0k4TWJfSTJrZEtfWENGRUZNbkFWSExQNA?oc=5",
+  "date": "2026-12-04T16:31:22+09:00"
+ },
+ {
+  "id": "8ac951c811fc85b2",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "스튜디오 니콜슨, ‘1686 파트너스’로부터 전략적 투자 유치",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNUZFZ2NuTFhwZ21VbVBnZzV4eWFLNWRnazJodjF3cWVRSWIxYWYxaTlPSmtVV09wSFBPeDJNZW16MlducDVabHhqSlR1RFhadTh0NGJnSGRoVGw3blFXVVVZcm5KWkwxWVpiRGNuQ1FIc2E2TGc?oc=5",
+  "date": "2026-12-04T16:28:15+09:00"
+ },
+ {
+  "id": "1cfff7b55fee1222",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "르무통, 부산서 김장 봉사 및 후원금 1천만 원 전달",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxZk9XeTJSQ21fMnZaS1VTVURJQTkxSW9TSHNrenREREdnbVU5ZjQwZTMzd3BHb3lVVV9VZTdOWk94TmNZM0xWRDZNNkZ1ZUROSDR1NVVxSUU0eGlsMlhOX1FWVXhzbENDUFVXeHlxaG5QWVR2QWc?oc=5",
+  "date": "2026-12-04T16:28:15+09:00"
+ },
+ {
+  "id": "4fe9992bf6e520ec",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "무신사, '무진장 26 겨울 블프' 역대 최대 실적 경신",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBadVk1WXQyaGs4bTFBYXRRcUdWZ29yM3hmQ3hzbkVhQ0dDT2E5UkRxdGpYdS1fOWV0Z1dSc25QdnprSGtQa3luUDlFMUpaNFczWktPUTdBdmhINDlBdHpSUE0xbV9jUk5tRnpoYldZWEVISjlGVnc?oc=5",
+  "date": "2026-12-04T16:28:15+09:00"
+ },
+ {
+  "id": "db3f78fa287dd645",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "메디큐브 에이지알, ‘헬로키티 컬래버 에디션’ 2종 선봬",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QNktpZi1FYld1YXREZFpDcU9MRFN4T204OGpqOV9ETklVOGlSVkpXU0pMYkRteV9rRTV2R0lUeTVCUDZXZTRSVjJVZFl3WXIxZWd0OVQ5VzVhUnhJMF9rOVFrWnpxTmFTOFgxbGhxeFFDdE9kR3c?oc=5",
+  "date": "2026-12-04T16:28:14+09:00"
  },
  {
   "id": "0b37fcec00fd4e72",
@@ -869,6 +2035,23 @@
   "summary": "아주경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95QUNkZmxRNXR4MXF0RUhfSG1tOEVpTklneWRVbWY3Mk92dVhhZ0xGUWkxdVZrWWwyamNrNmlOeEd6dGdKUGhRZjRndmRBcGVnVDZpMlNHRDJBUdIBWEFVX3lxTFBFbGk1VDBrQl9nN1Iycmc3OXdaVy1haGdBVGJjMm5fM0FoTU9zLThJaGRJN3lWVUowcWUwVTZkbUJ1d2JfN3BtaUczZUhubzNsWWotNzlMRTI?oc=5",
   "date": "2026-12-04T16:21:28+09:00"
+ },
+ {
+  "id": "3d72d1855500343a",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": true,
+  "tags": [
+   "통상임금",
+   "급여",
+   "판례"
+  ],
+  "title": "서울 버스 통상임금 첫 판결… 5200억 부담 전망·준공영제 시험대",
+  "summary": "한국일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JTUtvbHlHcHhlb0NqUnNmYW1nX0FGWWQyTDNRMGRsZWFqaTRFa2ZiOHE4My1rS2JLaV9yc00wSC1JWEwzWGFwNzZ6dVRZa0ZmdWgycU1LQmhnNkZrU3hCU1VjMmRXZExacV9qbmxNSE5qNTTSAXNBVV95cUxPSU1Lb2x5R3B4ZW9DalJzZmFtZ19BRllkMkwzUTBkbGVhamk0RWtmYjhxODMta0tiS2lfcnNNMEgtSVhMM1hhcDc2enVUWWtGZnVoMnFNS0JoZzZGa1N4QlNVYzJkV2RMWnFfam5sTUhOajU0?oc=5",
+  "date": "2026-12-04T16:19:00+09:00"
  },
  {
   "id": "92dcd047841f7220",
@@ -1008,6 +2191,36 @@
   "date": "2026-12-04T15:54:07+09:00"
  },
  {
+  "id": "e3112f68f2e73e9a",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[대통령 이재명의 말모이] 꺼지지 않는 '빛의 나라'로! - 카드/한컷 | 멀티미디어",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ0hZcFUydTRCZTlCODNPU2hGemFvbWtiRkY4RUoxenlCRzNaX0h2ZUJyS2ViYktLTGNPeXVBTUtUYzdBanJ6LXQtUFp1MW5HLWFyRmJvVFk5dmNadGZnNUpmYm9oLV9TVjB2bUdPSVdpSUd5emstaVV5b0lwRDIyelRJbjZ2Szd4X29J?oc=5",
+  "date": "2026-12-04T15:53:34+09:00"
+ },
+ {
+  "id": "88cb7f2a49d24aae",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "law",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "국가직무능력표준 고시 일부개정안 행정예고",
+  "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YYm1BTWRLRkVnallBS0VDbGZ0a2dkUnFuYjMwZzllWUhfc1ZEbER5THRhd1JaMnBHYVVkcDBreWJXMlhQaFdTdXd1Q21oa1htY0JacTVJRk13Sk5DQTdWV2JsR0g5UlJfWXBxTU9HYmljNFpKaHlDS0QtclpaZw?oc=5",
+  "date": "2026-12-04T15:53:32+09:00"
+ },
+ {
   "id": "750d80d0588ff99d",
   "tab": "hrbp",
   "domain": "HR",
@@ -1036,6 +2249,21 @@
   "summary": "이뉴스투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5NUFGYm53SVBHa0VQZmlYVFlOOHdUb0NLaXRYX0oxY2pVUWluNVAtQk1QdWZOXzY5N1FORU1VaTVoMjNzcmhyUUFVSFhaV1pXVjF1VVJaczV6aDNQaEF4THVkRVJjTXJpX2lySTNtcGctck8y0gF0QVVfeXFMUHk1QUZibndJUEdrRVBmaVhUWU44d1RvQ0tpdFhfSjFjalVRaW41UC1CTVB1Zk5fNjk3UU5FTVVpNWgyM3NyaHJRQVVIWFpXWldWMXVVUlpzNXpoM1BoQXhMdWRFUmNNcmlfaXJJM21wZy1yTzI?oc=5",
   "date": "2026-12-04T15:45:38+09:00"
+ },
+ {
+  "id": "d19136f901c203e0",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "약탈 피해 입고 관광객도 실종…파리의 우울한 크리스마스",
+  "summary": "이데일리 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWxzSzlPLUVnMnFGYkJDd2VEWWZYZXJLM0c1VDVaLWtnam9JUGptT3dEQWMtb2w2WHc4dVpTU2kzRFdKcHptb3N6VGx2T0RaR1BaOXNrYUdLc3lmUDJBY0V3TzcweENZT1NLNUZ6N1MxdGJpSm5PaWE1aXQ3VnRiWA?oc=5",
+  "date": "2026-12-04T15:45:14+09:00"
  },
  {
   "id": "10bb6f4008a26afa",
@@ -1067,6 +2295,21 @@
   "summary": "매일노동뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Nc1hySnNCUm80dGg0dHU5M083Mkh0Ui1QNm5XenFla01YZjF4aWpReEYtUHIwYU5QaURoeE5rV0pMVC05Rm9WUGZBRHU2WTFTT0w4NEtiYXNVZlAxN29GdXl0N0ktVy1iMjMzMngteFQ?oc=5",
   "date": "2026-12-04T15:43:30+09:00"
+ },
+ {
+  "id": "b6a89d3e5a1a2803",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "충주문화재단 '갑질·수의계약' 도마 위…시의회 첫 인사청문회",
+  "summary": "연합뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wbDYtcWtXTFFQNl91VjZUdmdXRGdXQnJ2RUw0dm5oUUlsQWlVY1k2cmtkY3BRVFo0R1Q5Sk1GeWM0c3B6ZlFWQUhMNmFzUU5oRXotWElUYzVfVDTSAWBBVV95cUxOTHFlY0lNZmxhSHR5Z01MWGNhS2E3M1h4eVBEYmZFN05BMWNDbUxDY2JyT0Z3ZnU3SHZYVEFmamIzejNEX1V2SHpuY3F1SDBNc2ZQQUdZX0FCN2tING96T0M?oc=5",
+  "date": "2026-12-04T15:41:13+09:00"
  },
  {
   "id": "8f1a51174e367bd4",
@@ -1114,6 +2357,21 @@
   "date": "2026-12-04T15:32:52+09:00"
  },
  {
+  "id": "a951d1d9aaa1d236",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "신세계인터 '어뮤즈', 700만불 수출의 탑 수상",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10R1BPdWFKUERZTGRpMC04LTJYNm5zRllKS0g5V3pTTDViblNMRk5qYU1iRWZjakxTa2laS1o4OFZuUjU2Sl8tSjU1ampVNzZ4T2pnb2JiS0VRQVk4eGpBemVvckc3VUc0Vnl1YWJBZlVTbGpMSmc?oc=5",
+  "date": "2026-12-04T15:30:58+09:00"
+ },
+ {
   "id": "bc04ca87114f1a0a",
   "tab": "hrm",
   "domain": "HR",
@@ -1127,6 +2385,21 @@
   "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeXB0REc2c3RSS1JtZFZiQjFMWmVLcDFMekxQTnduWndDNDhHQ3J4MkNnbmxfeE9Ja3Y5Njc5WS1JYzc0OElrWUtWWG1qWTlBR3lKRndLOXN2NVcxdE9iaDhFMjQ2WllHdV9RU2k1VWJaSWJTNDJ0dXNwSjlHelRkdGlWeXk4Y0lnbWoxYnlMcnJBR0NQQUV5cDB2MHJrdkRWbHlHdUs2Qzh5LTY1NDV5UGxqbE10QjEzY2p1UFNTdnppcFhKWTE1SW83Y0RCWDVCTHo0aFpVNmsxN3drTGNNMkVrbmR1Q0JwSzBiSi1kSQ?oc=5",
   "date": "2026-12-04T15:30:40+09:00"
+ },
+ {
+  "id": "c0de038d67bc0176",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[자산관리와 절세] 13월의 월급, IRP보다 먼저 봐야할 것은",
+  "summary": "뷰어스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKX19ZSGZTMUdZNGNYanBZNWR4NDVuTG0xZFkzZFpYUkh6WGF0d1l0Y3E0akpKTjZvdU5qWEVrRnVVa09LNGpnWVNBcElwbklDVW50WVJCNXA?oc=5",
+  "date": "2026-12-04T15:27:19+09:00"
  },
  {
   "id": "9f85ee5c6f6fb02a",
@@ -1191,6 +2464,21 @@
   "date": "2026-12-04T15:18:29+09:00"
  },
  {
+  "id": "d1d630c35b7f1b5e",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "거창군의회 5급 간부, 근무지만 바꾸고 결재권 그대로",
+  "summary": "서부경남신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQWlsM19sWXJ0QVVPby1fWFZHV2ltYWU5VlZ5SmprZmpqRnVQOWZtRFNEeU4xN05heHF1V09fQnVaQURYTndJeXplRjg4QTgwbVdLTVhmSkp1Zm81Z0duWGlndGJRRDhwUmc?oc=5",
+  "date": "2026-12-04T15:18:09+09:00"
+ },
+ {
   "id": "ec4d8c77c45ce6d4",
   "tab": "hrm",
   "domain": "HR",
@@ -1238,6 +2526,21 @@
   "date": "2026-12-04T15:12:24+09:00"
  },
  {
+  "id": "6f3c62569aa2256e",
+  "tab": "hrbp",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "성과관리"
+  ],
+  "title": "KT, 성과·역량 중심 세대교체…통신·AX 사업 경쟁력 강화",
+  "summary": "직썰 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFTUpiVHhXR0w3dkRtS0dyWHBKaEVNdURSWkhPQVNTdzF0NkhPNnBCZkYya3ZUc1lHaGZDd3dGTFJUZkZ6UEQ4WWFtQkcxbWtOcHVDYS12SWhNOXdKc0ZzREw5akRQaThH0gFsQVVfeXFMT2E1Zlk3eEIwR3JjTlFpa3U4V0tDYTBPYW9sM0ZFZzJBVGRjMVBiYkxKalB3S2d5SlYydVJnaHZkVUZmS2NoX0hnajlpRlkzVEptMDBSUDBOOTVDX2l2LVZBWmhUZER2cW9CbkpN?oc=5",
+  "date": "2026-12-04T15:09:53+09:00"
+ },
+ {
   "id": "59d618283b700847",
   "tab": "erir",
   "domain": "IR",
@@ -1283,6 +2586,36 @@
   "summary": "연합뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kdk9ySVY0dzA2OE5ZWGdhOVVSSnJYTTd1WFp0OWx6VUxHX2FTVC1uWGhlQVU1bE5vVlU4SHBKdkJKcFBZMHdWa3h2QzR0UERRN0RhTjVfNTM0WDTSAWBBVV95cUxNYnI2TlFhdllGanhIUUJmQzRfaDBycms2UlF5eXdCWHB5Q3ZuQXVMT2RTcE1WVzR4bGVfZ0gyVWtSUUU4eUtZcGlOM1U0OHQxTV9QSy1Ea1NWbElGb0dheTM?oc=5",
   "date": "2026-12-04T15:04:04+09:00"
+ },
+ {
+  "id": "775b5f87cb336060",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "‘인권 리스크 0건’ 홍보하던 DL이앤씨…이사회 쇄신안 ‘반쪽’ 논란",
+  "summary": "시사프라임 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jb1hwQl82d21UOEptUFgyUTlpQWZmQlp1alNvUlRRV3oyOUV5VG9KV0NOMlZlYkpKMWVLa243OUpydnI5SnhPVDhHQ1VkSndWelpITnczOVpmWkgwRG93bXJLZlRfOVVkcUc2Vjdn0gFyQVVfeXFMUGxPcDNWTUlBTXFoRFF5TXdydGJibGI2WVdwOEJlZ0ZCeW1XU2tzaGh3aklnTjBQUjJ3T2xYV1F6Z0FqZDgzUkFXaEt0SlRuWFdpb3ZnU2tWU2ZJaU5WbTNma0dnUUl0X09TVUJrY085WlhR?oc=5",
+  "date": "2026-12-04T15:00:53+09:00"
+ },
+ {
+  "id": "4e897a9def486770",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[2027년 국가유산청 예산] 1조 7131억 원 확정",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOa2pGalpON012c2VIY3d4MXlGVHJweFJTZExrWk5MdmQ1bjRPTUJVY3hoQVY4ZU9kSFIxMUkybVVLYV9xYnBRSHY3Y240MzBvZWs1SUxMaXRLY29MdkVRWFdZSEpYQkM0NFJXbVZfSk9wRXNXaUpMZmRiYlNrU01rY05Ma3ByWjZfRWZydzVyV0VmSlJFeThBb053Tl9jZUU3ZkR4RHFTNXl2RHh0eHpTTDl5ZXhSRzhxbUZ1eEVJYVV3U0NNZGNzalo0R2pDb0dXWmpQMFlQcGZqc3dmc2hKQlM1OHRsVGZ2TVgtNlhIQTBxLVZfZlVMeHRlNGdBbC1KZGRSY1dSRTJvRHV6blJBNGlmanpTdTAtX2xrc2dsakZCZ2hNVmxfY29VdVkxdFIwcDVqUVUxdUFyMWlhb1lHQWZR?oc=5",
+  "date": "2026-12-04T14:56:00+09:00"
  },
  {
   "id": "42a0a736b5077876",
@@ -1379,6 +2712,21 @@
   "date": "2026-12-04T14:41:56+09:00"
  },
  {
+  "id": "e551e7e9ed067a2b",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "관세청 미래성장혁신위원회 출범 1주년, 민간전문가 참여 확대 및 관세행정 혁신 박차",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVW5QQ3c3M1RQZjlNZU8yTmhFdExscWlpLXlaVHQ1Y1JDNmFWSXhMS1pta1F5SncxdXdWdHVoMWlETXN3b3g4aWFjUVVwNzg1WDlydTREazdsZUtIMmRoT1hSVXpHNklFWGROd1ZtOWNsX0s3dmRMN3BKbXVJdjVIeXBBdmhvVG04R3VBNnJ2QVZNdw?oc=5",
+  "date": "2026-12-04T14:41:15+09:00"
+ },
+ {
   "id": "4ff76c9f67aceff1",
   "tab": "hrm",
   "domain": "HR",
@@ -1422,6 +2770,21 @@
   "summary": "매일일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IaUlfWk1sSFZsWEJzOWZYNzgxVkdkT0dBZU5uRnVHYTJKUXk0Zi1oeExWU1d6ZVRKbVJFRjVLclUtTVIyVE4tbmd3QWt3S0FIVUhzQk16aTVJeWlhVk9xYkJrZGs?oc=5",
   "date": "2026-12-04T14:38:08+09:00"
+ },
+ {
+  "id": "f85afa20b9840227",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "겨울철 부족해지는 혈액…추위 녹이는 따뜻한 마음, 헌혈로 나눠요",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObS14R3FGaDNBWTZmalB4Uk5iR09BbHpKcmZIRG5pRjU0LTZqNU9BRXBkM0NTT1ZCZUlVSFlybGNMN0Q1YWczejNPVl9kTzkwOWVua1V2Q0ZoZ09sU1kwVE1qNzFFa3MtREY2UEdMOEE0cnVJblhFYjFmRWo5akZvXzN2M3pNd3M?oc=5",
+  "date": "2026-12-04T14:37:30+09:00"
  },
  {
   "id": "8727dac6908afb33",
@@ -1484,6 +2847,21 @@
   "date": "2026-12-04T14:21:18+09:00"
  },
  {
+  "id": "e2d9b97c92cb830c",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "의료계, 한의사들이 만든 레이저·마취학회 '정조준'",
+  "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tTDFyVWZSNHM5aTRhRGs0LXN2U3NjZ2V3UEdaQXhRa0pmdVVEN0hKd3NkWFpIcktSbDRBSThWOXRBU0JUTmM3d2J2bjR1TE9XQlJDdWJB?oc=5",
+  "date": "2026-12-04T14:20:28+09:00"
+ },
+ {
   "id": "717b982d71b374b6",
   "tab": "hrm",
   "domain": "HR",
@@ -1498,6 +2876,22 @@
   "summary": "머니투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IcU43WUFsUGVsemtOa0p0WXpGWDM5MVRfOG5NMTFYNkVsRDZsOVlvUFJfeDF3NXhPMEtQMmVsalhpYVFOaGNQcjJjUElHc2dYNEpvdi1wR1M2MU5Gb0ljbnRWbmhvZW5aNUHSAW9BVV95cUxOY2FwaXZLUnpQRFZRZFBmLXBsNkI5M1M1VVBQY1pXQjZFc0pHN1RrSEpOeFk4TmZmMjlyMWNRa3ZlWGhKcDF6VHhILU1sS1JabmJBNEVNMGo4MVNCTkR5dktSNURDRXBOcUxPb3RTY28?oc=5",
   "date": "2026-12-04T14:20:12+09:00"
+ },
+ {
+  "id": "af8fe60fc412a78d",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "통상임금",
+   "급여"
+  ],
+  "title": "법원, 서울 버스기사 통상임금 月 209시간…1인당 2776만원 추가 지급",
+  "summary": "인더스트리뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0SWc1N3lVSm5ZVEMxRmxaZnhkX2JaT3dUZGJNUWtURFBDYTdPbzdhX0V4b1d0Wk45WG9tdHdoRkFfcGU3SlRQQmpCbE5Eb2tGMFRnQXNXOFhWQkZRSFdrZXplV3ROSmJXRmZ6M1NZbURFZw?oc=5",
+  "date": "2026-12-04T14:17:59+09:00"
  },
  {
   "id": "3ef0697543ef849b",
@@ -1577,6 +2971,21 @@
   "date": "2026-12-04T14:13:46+09:00"
  },
  {
+  "id": "99d98a18a6eb5466",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "세종학당에 울려 퍼지는 '가나다' 세계로 퍼져라",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEeFpGbXN2c04zTzlPSDBITHFxSXE5UFMyeGh1aWdyVVBYQnFfRmV1dHZKX0tJVkk3TFUzaFVRdkJRa2oxS09wUXlkOUxXMDFhUU5JT0RqOFVxdEhZZVBCZDlyR3ZmMlQ5dmc?oc=5",
+  "date": "2026-12-04T14:13:42+09:00"
+ },
+ {
   "id": "02cf5f2828959f7f",
   "tab": "hrm",
   "domain": "HR",
@@ -1592,6 +3001,21 @@
   "date": "2026-12-04T14:12:25+09:00"
  },
  {
+  "id": "aa09db37b93048ab",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "13월의 월급…지금부터 챙겨야 할 것들",
+  "summary": "매일경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03c1NFajB6VGlQMURiWlNBdVpaVElvc2tYUzRWNzNMS01rU20xWk9kM1htRDRDN3kxcHdQdmhlcmdlWTdzY3lKdHJINVc0ZE04emxiSQ?oc=5",
+  "date": "2026-12-04T14:11:35+09:00"
+ },
+ {
   "id": "ff672674dc3118f4",
   "tab": "erir",
   "domain": "ER",
@@ -1605,6 +3029,21 @@
   "summary": "월요신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2Y1ljSEhTbzRubnNvZjBXMnI0MWZJS0o4OG9mcjNxWk1fRGUwVE5aRGZEb3hKalpYbnowOVFRQVlnSHEtUHVqMTMxWGU0cXlZU3B4MEFkQS1XdmtFbTd2RE1wOXdQeWVkeUE?oc=5",
   "date": "2026-12-04T14:11:05+09:00"
+ },
+ {
+  "id": "6dde43bcf707f6e8",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "와디즈 어워즈, ‘2026 최고의 펀딩’ 31팀 선정",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KUjdJaTRwcW1VNjlGbm1YejF6aGw1VFNGMXhDaEUwT0g1SHU2NU9oaThCbHFNVU9UOEZ0QVNUZVNqLVJyZVVnQkVQN2FtYXdxcy1ZbElmT1FIb291SnhYc2F1QWl5bmpoSzZtdkpFbXZFRXlmV2c?oc=5",
+  "date": "2026-12-04T14:08:40+09:00"
  },
  {
   "id": "661fe562bffc8aff",
@@ -1751,6 +3190,21 @@
   "date": "2026-12-04T13:44:04+09:00"
  },
  {
+  "id": "f1af526be57f3451",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "급여"
+  ],
+  "title": "‘야간근로 가이드라인’ 발표…수당 감소부터 주간 전환까지 쟁점 짚어보니",
+  "summary": "월간노동법률 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91eG9tT0hqc19raFoxc0tPUXlBcS1wd2RPOTBwQnUwWTNjUHpqc3JER2ZMTVVHa1dTNWM4cFlUdk53UnpHV3pXWnVKOC0zUnI0Z2NsYll4OXJ0d3VZSDBjd1NlVVRBY05aMU12cTFVQQ?oc=5",
+  "date": "2026-12-04T13:41:37+09:00"
+ },
+ {
   "id": "e728109d294a8f55",
   "tab": "hrbp",
   "domain": "HR",
@@ -1779,6 +3233,21 @@
   "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUmVhV1hzVTY5X0ExYU9vQ2E2ajZMb3FBTFJ1YTJJM1Q3YjZuaEY0R0RZRm0wUjhpRWhsYUhnUmJRX0hLRE9TTHdONDVNOTA5SWFBb3cyamZKajBIYjdiSUx0X0hJaVJkTm9heE1Nc1QwX0d2Zms2LWlVekotVHloakR1TURZdFBEeG1LdHlpUm9QM19keENUanpIbVJnNko3VVd6REdpdjRSLUREVnYyMHpaTnI0RVBsbkFtQUpxaHlRZmVjZFZ4c1cxU2czUEZSZUgxNDFXdGZXVGlpT0liZ2JLTVRndG16c1RHU3lmOA?oc=5",
   "date": "2026-12-04T13:30:40+09:00"
+ },
+ {
+  "id": "327323fdad22c25c",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "압소바 × 마이멜로디, 롯데백화점 동탄점 팝업스토어 오픈",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfcG9yd2ZJTGRHNEtYWk9RRm43UHR3X3lYY3VTS0ozNk9PUjFpRmNKcWFST016NFlPbkw0QmZuWlJZdGlmcFg1aDNrOUtzXzBKMlRtNHFTNDNRZWQzRGJVTU02YXNZZS02SXh1WG9Wd0hrVUQ0UEE?oc=5",
+  "date": "2026-12-04T13:30:17+09:00"
  },
  {
   "id": "7a0ff37468ba3793",
@@ -1811,6 +3280,23 @@
   "date": "2026-12-04T13:19:50+09:00"
  },
  {
+  "id": "c43661ff052b1f1d",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": true,
+  "tags": [
+   "통상임금",
+   "급여",
+   "판례"
+  ],
+  "title": "서울 버스업계 흔든 통상임금 첫 판결",
+  "summary": "공공뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HOUdGYnRPOC02UnIwVUx1RnpBemtEMEJHOEFsSWtxdl95UFh0N3lRWE1CSmtwV09MSHBhdEZUbm1oR2xOeEl3RGIxWXVjV0NubmQ0SV9CbXhVN1V3cGJ0TDBKZDQ0MGxwWE5YRGR30gFuQVVfeXFMTkc5R0ZidE84LTZScjBVTHVGekF6a0QwQkc4QWxJa3F2X3lQWHQ3eVFYTUJKa3BXT0xIcGF0RlRubWhHbE54SXdEYjFZdWNXQ25uZDRJX0JteFU3VXdwYnRMMEpkNDQwbHBYTlhEZHc?oc=5",
+  "date": "2026-12-04T13:19:09+09:00"
+ },
+ {
   "id": "8bb3b9dec72916f8",
   "tab": "erir",
   "domain": "IR",
@@ -1824,6 +3310,21 @@
   "summary": "남도일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZ2JicUxZa2k3Um15XzlJQXI1RC1wVTA4TGpGaF9NSVhDUWdod0hlV0EtSmpLOFJ4TmNXc3ZxTlFKWnBmNHF3bDQwbURQcWtjMjU2TmxjSy12RlVjVzRYaFJCTXpJbnBib2xwdNIBcEFVX3lxTE1OWEhvYzZsZnk4ZUQyNmo1T0NFS1A3WmgwVXVKRkpaa0ptaEh5WjNLUzJCV29PZ1U1V1doSEJXaHN5RHdUMU1CNjcxLU5FVEp1bEJIYVJIY3hjQUVQa1FEWU1SdE5GaWFMcE9TQzctQkw?oc=5",
   "date": "2026-12-04T13:19:00+09:00"
+ },
+ {
+  "id": "eba0ff5f9c5bfa4e",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[분석] 직장인의 꿈 '대기업 임원'···별을 다는 순간 무엇이 달라지나",
+  "summary": "폴리뉴스 Polinews 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzLXZ4cjJwMG0xcUo2WjVpeDZ0dXZpZGxXZ29jbVZBSDJZaFpNU0xXQ2QtTHJDYzM1cy1OeFkyRXY4d3lsNmdKMFI2NFVpRkZBUjd6WUt5ZTNKblpJNFNoYjFkTVFOQ0h1RE0tOFZ3?oc=5",
+  "date": "2026-12-04T13:16:57+09:00"
  },
  {
   "id": "3915bba9f5620d23",
@@ -1856,6 +3357,21 @@
   "summary": "서울뉴스통신 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55TVlEUHZyUFRXQmItOXJFOC1HNTNyb0lNT2trck5GRlk0MWk3Rmo2bFlzN29xbE1WUUxNYXFsYWVQaDhETUcxRzJ4SjN6RkVnXzdPVVhNY1JKcGRmMjNjdmphdm9MbUE5cWN3?oc=5",
   "date": "2026-12-04T13:15:21+09:00"
+ },
+ {
+  "id": "98435cab39610f33",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "‘나인 투 식스’ 3화, 최고 4.4% 수목 1위…박민영·육성재 무자각 썸, 고수 등판",
+  "summary": "한국사회복지저널 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkY19udmtVYm4wUHpVUzI3OWFLTGtnN0NNaDdRblpLQ0JsX1VqQ0VJSTZHUlpydi1wYUttYkhkRU5NbE5TT19HYV8xRnNJYlFCbV9xZEJwc2M5N3ZIa0pfU0hYX2JJRVgwMEZZ?oc=5",
+  "date": "2026-12-04T13:14:07+09:00"
  },
  {
   "id": "5fc34d3415664047",
@@ -1950,6 +3466,21 @@
   "date": "2026-12-04T12:59:00+09:00"
  },
  {
+  "id": "9b033240a9072fae",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "다운로드 - 고용노동부",
+  "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVUlCb2ZlazlfNUdfUXI2ZG5MMGJsUVFwelFNV0VQNHIxeDJjd3pTWHJtR3dOelg0OHdnbFF6ZWIzMjM5TENOdTZKRjNvRlBYNUxaN3VYV2ktTlUxS0NtNkJfQ0x0NXpxRDJ2Ym96cllhcVY1TDZranRlVHBxMWpQa3BqdHE3SnZjRWN3Q0JRX1h4bjdvcXF4UDFxdVZDeC1DcF8xZ1lnZnZ1NU5vT0xmZGI4cnB6dmEz?oc=5",
+  "date": "2026-12-04T12:57:31+09:00"
+ },
+ {
   "id": "9a90ea668904cc56",
   "tab": "hrm",
   "domain": "HR",
@@ -1995,6 +3526,22 @@
   "summary": "MBC 뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqYmFLV2pKZ3ZrbGpLeklSb0J6NE1fSnZIdDBBTUhPMUNLWC1hY3NGUnZ4Qnh6a1BnYW9MTVRsVUxJS1B1Ui1jekNWT0IzRWRrZTBlTlhrdHh0MGhRRVp0Q1k2Sk00U2RXbng2eEtTV1kxZkxBQjF6QdIBeEFVX3lxTFBDWWRlZ2hUMlRjZUdtd2pENlZ4eXhiaUhvMEh6Um9lVGk2WnUwQWJ1ZUlrc1FJNm5OY2w4S1VtV05DZnN1ODlBRmUtYWFmUUxjbTJlMTkwbEJobkttRVhnVGZYTEo1blZvZVZwVnE0ZllSWVBWTXA5eg?oc=5",
   "date": "2026-12-04T12:23:56+09:00"
+ },
+ {
+  "id": "2516fdddfb5af260",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "통상임금",
+   "급여"
+  ],
+  "title": "서울버스 통상임금 노조 일부 승소…월 209시간 인정",
+  "summary": "세계일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zdmtGV2ZXNUtEMG1paEw1VU5QMnBCR2RWXzZYRW5hWXZ5ZzExWWQyNUtIVjdXZUhXT3Q5NHpqMXoxTDlpam5LZDZQTHVUdWVmVXM5cHhTaUPSAVRBVV95cUxNNmstOXFfR0tPblNmbzhIZF9DXzlOMUZ5d3YxQ1pOZTBhcU5ZVnZWbjBvWGt0SkZleEIwOU42QnFmWXlidFYzSHlHS1JGTi1yVXhLdUI?oc=5",
+  "date": "2026-12-04T12:19:45+09:00"
  },
  {
   "id": "b1720ac70c85c263",
@@ -2045,6 +3592,81 @@
   "summary": "아이뉴스24 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xT0FVSS14U1R2MV9ad2NEOWJDQjlpZlNhQmhnSHpJOXc3Wi1INmFQQU5ZRXZKUEVLZE0tdlQ5NnRyWXh5MjdXN244bw?oc=5",
   "date": "2026-12-04T12:15:03+09:00"
+ },
+ {
+  "id": "86f507aeb5bd099b",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "퀸잇, 에이지투웨니스와 4050 맞춤형 단독 패키지 출시",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zR0tiTW5LQUZXeURPR010QzJFbDJJQUVCY3ZRZ2VEUDY0OThta1IzQi1QRFQ0MVJNbU1BWE5GaUJoTzFWVmJGd0lWZ2oydG9pcUFqVGhNSTVSOEhyT3dXYWhRSmppdVdReVlpYkNka1Ixc00?oc=5",
+  "date": "2026-12-04T12:11:45+09:00"
+ },
+ {
+  "id": "33ffbf290d0b6465",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "미샤, 中 광군제 티몰 상위권 석권",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12cVdjODFpVnV4VjVvQS11NGN6Y3dzQlVfNnRvS0g5TU5DSEpoNHc2dS1hWnJ2M296WFo2bkp1Q25RaGNXVjFsd3Rib2lkWmtBN0R0MC1EQmFXQkF2M2Nnc3J5UkdReXF5TWxFczVTRGZQOGs?oc=5",
+  "date": "2026-12-04T12:11:45+09:00"
+ },
+ {
+  "id": "c57f23c92a376ed4",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "딜리버드코리아, ‘2026년 대한민국 일·생활 균형 우수기업’ 선정",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwRmVGVEVUV2tmaTNxQmp4RE42WW1tNXBfeGFYNHBPb05wZjNqVk9nNUJqRXRacW1FWlNyc0Q4VmNzck5WeEZZMWNucEhGR1JEN001T0xlLWdaUTl1alpwQzV0VjkyaWk5Y1ZJVWRzM3hnNjg?oc=5",
+  "date": "2026-12-04T12:11:44+09:00"
+ },
+ {
+  "id": "c5941e90392636e7",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "‘클리지’, 겨울 컬렉션 화보 공개",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9URFhIZVhULVRWYzNZQUNMMHdzZVdSRVprVnZFN1N3M3BmbzdZb0xhYWhKdHlTblpKTXpiUlBIektHUlNEOTdfb2FUYlV2eDhVM3Z3d2pFTWlYOV9qS0psMjkyU00xaVd5M1FpeVNEQjY0Zw?oc=5",
+  "date": "2026-12-04T12:11:44+09:00"
+ },
+ {
+  "id": "02f5a28fdb9ac48a",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "카페24, 주요 MCN까지 협업 대상 확대",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EUnpPdkc3amxNcTZRNmVnRlV6WWwtX3NFOFdiSHg1WDNKTzVaUW1ETjdyNVhlOFF0RTBTTlB4RTdfXzJFUUdWR3F0NDNyR3hveTlRZTZvWXB0THBNLW9ZZU0tVVdtT09sQTdVNFRqTEQzQQ?oc=5",
+  "date": "2026-12-04T12:11:44+09:00"
  },
  {
   "id": "d1ddfcc1a4858153",
@@ -2130,6 +3752,36 @@
   "date": "2026-12-04T12:00:00+09:00"
  },
  {
+  "id": "87b6cc90eaefb26a",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "이 대통령 \"수출의 온기가 국민 삶 구석구석에 스며들 수 있게 하겠다\"",
+  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFg5aV95WFVmQzB6bkdpMzVXV2pERGlEQTVnUXJUVUNZV0JtVkFTT0xGald1SnZuYloxZUtCR3VNX0l1dk5UeWlqWTBtY1RpN0JORjdpNl9mLUlLTVdVN0x5SjAyVmxNTHRxZ3N6QTJEWXJ0M2QtUW53N1BJTVFHalpjQXpGQ2VSc0E?oc=5",
+  "date": "2026-12-04T11:53:34+09:00"
+ },
+ {
+  "id": "148709f53f7283c3",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "교육공무직 강원, 도교육청 앞 무기한 천막농성 돌입",
+  "summary": "이뉴스투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oZ09HeDhsY1hrd2xEMDdlREZLcnQtS01qNzRneVRsTWFGR29jcjNuVVpPYUFkeXZhblZQX3JYR0ZxS2l1YjdvRlFqLWZQMWh3ZWN6M09RcHRqNXJBT1JXTEw0REM4SmF3N2hVcEJqS0xJbHBw0gF0QVVfeXFMT2hnT0d4OGxjWGt3bEQwN2VERktydC1LTWo3NGd5VGxNYUZHb2NyM25VWk9hQWR5dmFuVlBfclhHRnFLaXViN29GUWotZlAxaHdlY3ozT1FwdGo1ckFPUldMTDREQzhKYXc3aFVwQmpLTElscHA?oc=5",
+  "date": "2026-12-04T11:50:45+09:00"
+ },
+ {
   "id": "ccd8dfbdb46b59d7",
   "tab": "talent",
   "domain": "HR",
@@ -2143,6 +3795,21 @@
   "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oVXlRUnZhQUMzbzFRUnVqcHBQV3Z2VkhFeDBZSFFXeFlhLUEtXzd5Z0dHWlhPMTZaa09HeHdBR1ZlQ3RRVmxyTTFzSWl6VTFCcWtSbjlR?oc=5",
   "date": "2026-12-04T11:46:50+09:00"
+ },
+ {
+  "id": "a5734ba4eac68006",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "'이해욱 갑질' 강력팀에서 수사...오늘 고발인 조사",
+  "summary": "YTN 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KOWFhWTZLZkpuT1gzb2JuVXhfSVI3dE1oT3ZWb3RMWUZmRVBwSE5xMDd3VEVqMXhJVzMyc3VoaU9vUjNPNXZzT2JZVnJHOU1lWUpFYlhGdEtpLWxhQ2VXM09wV1h4RkZGYVJMXzF2eUJWSzNxdVE?oc=5",
+  "date": "2026-12-04T11:40:00+09:00"
  },
  {
   "id": "9551ffe04ea6785b",
@@ -2175,6 +3842,21 @@
   "date": "2026-12-04T11:31:02+09:00"
  },
  {
+  "id": "4ee6891902e20a53",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "욕 안했다? 키보드에 들켰다…팀장 괴롭힌 후배 ‘결정적 증거’",
+  "summary": "미주중앙일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UYS1KaEc3eWplRW9lZHdzd1JNOHJGbHM4Smk3bFN0U0tDb1dVM2xmckZXN0IxZlROWE45bkZNYjhBV2RjX3dQS3d4NkZJX19kV0R6SmVsUDRyM3p4NDd6S3dB?oc=5",
+  "date": "2026-12-04T11:29:00+09:00"
+ },
+ {
   "id": "939358f4d12bf1a2",
   "tab": "erir",
   "domain": "IR",
@@ -2188,6 +3870,21 @@
   "summary": "경남도민일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWR3pOcGdqRmRyQW10Z1EwVnBQd3M4VGR1S21PSGZZZ1pzUnlTZGJXOXowNzctcVh4bjF4ZGpkdDlZeUhQNXBrRDdEdHoxQ2FyUmtYNDVCNGFmeFllejNvYWpYYzhzcTRvX2c?oc=5",
   "date": "2026-12-04T11:22:49+09:00"
+ },
+ {
+  "id": "cc50a8f824eb82c8",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "미닉스, 직영점서 고객 감사 이벤트 ‘연말 정산소’ 진행",
+  "summary": "아시아투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkRExxZkJOb3hOTGtEcTltZ0hheDJ0enMwNWt0S0F6R2plcE91TkVVZnp4b1ZUQjZ6QnEtUDBYaUMxTC02WjVjV091OTBlajh3cXNoWXVoalFSTG5LVXZJMUNMOHJ1UnhkTFFpZ3dB?oc=5",
+  "date": "2026-12-04T11:21:10+09:00"
  },
  {
   "id": "7298f760167163eb",
@@ -2279,6 +3976,21 @@
   "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSC0yWXN0anJrdHR3ODZRYTAxa1BESm9KVDZEcE5qcWx3dGJoVFl2TmFDN3hRd2FtSWMtaE9ReTFsS2FNclhzd21QRy1GMkh0VkFNYjZTeXJsaUFJRW0wODNPUXJiQ1hoUHZGRWh2d1ZORzFTQU5mMVkyQVJ4UmMxOWdmZzBWTXRPZUp0dzZYNjhVT3BndmNVa2VjQmxkdDNOdEJsN2taM05qTlg0MHE4TFBDeHFzU0hUdjAyZVVTdy1FZUlCNHgwaS05ZjVsWU9Nb2JUakQ1bFl1Q0V4M0JjZDNTR0p3Tlc5azF1NFQ3RQ?oc=5",
   "date": "2026-12-04T11:03:49+09:00"
+ },
+ {
+  "id": "7ab175bb8624281e",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "토스증권, 연금저축 넣으면 3년간 1% 지원 이벤트",
+  "summary": "이데일리 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbEJJd3NLak8tTmVVQzNad1Z1SThkLTZBVHVOYnRSakh3dV9xbHZ5Szg1X3hmQ0tQU1hwZ0Y5M0xwMGt3NEhBMGRWSlNWQ3ltVUtYQjdzbWNzUDEtYjM4OW1qUGxhQVMzb3c3WldvRkFTTUFjdGdycFZIbXVwWGRVXw?oc=5",
+  "date": "2026-12-04T10:57:31+09:00"
  },
  {
   "id": "80378044fc4c9e40",
@@ -2507,6 +4219,21 @@
   "date": "2026-12-04T10:14:39+09:00"
  },
  {
+  "id": "f10faf6993dd172b",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "경기도약, 도의회에 도 예산사업 지속·창고형약국 대책 건의",
+  "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10X3RreEJ6cmF1V0dVeEpqRXhsdkZJc2hRSFBvXzkxODJOSm1BUFhTVVRabFUyWHNhSFVybzNVOURaTWh6MXZqalBZNDh4bWZyMFpUdEF3?oc=5",
+  "date": "2026-12-04T10:11:17+09:00"
+ },
+ {
   "id": "e1ea2e65bd1a98b6",
   "tab": "hrm",
   "domain": "HR",
@@ -2569,6 +4296,36 @@
   "date": "2026-12-04T10:00:00+09:00"
  },
  {
+  "id": "0f00ec0cf7d8fab5",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "연말정산"
+  ],
+  "title": "[세무가이드] 연말정산 일괄제공, 이직·부양가족 공제 때 주의할 점은",
+  "summary": "이택스뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SRzZaYnkzb1Y2UDQxUEMzQlFBdGY5S1JmbW5Gdk9YSVdTZTMxM0tZYUx2NUM0MVNyNFgyVVFmSW4zcFBoSTZpemx0RmtIMW1lekYzaHpEM1BwZUZJRUc2alVxWHN5aVdQWkE?oc=5",
+  "date": "2026-12-04T10:00:00+09:00"
+ },
+ {
+  "id": "a6a89c42f4a6d459",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "토니모리, NAD+·PDRN 앞세워 약국 유통 강화",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zbGszZ2NUNkNmaTdKdFRVdTRhU1hwc2JjSVJRZE55Y3c1M2pkWmNZQVJIRUdfODV1RnY0VjJwS0syN3FfbUgzZmpNcktZMHBTcFUxVVV0dDJ1NUtnd0czRTF6RmgxTEtPcF9iYjFPZEMwUmM?oc=5",
+  "date": "2026-12-04T09:53:26+09:00"
+ },
+ {
   "id": "af9ac261766c7070",
   "tab": "erir",
   "domain": "IR",
@@ -2597,6 +4354,21 @@
   "summary": "서울경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mX0VZbUZMNWhTMm9QUlFCaGkyTjlRTlVsbjZTTkczWXEwRWVacjFDU3hjMUE5aWdHZjVVMmg1bHNib1JwWUh1b2NwYzctbnk2dWfSAVNBVV95cUxQdDJuZ0g1LXM0ZnoyZjA4ZXZRZU9wZGlGUHZZSkdtUzFDX3lfWjJKWjhDSFRIUmQ3TndWVkQyVHVHVGhacHFsZmE5VFJwemxtcVN0Yw?oc=5",
   "date": "2026-12-04T09:42:59+09:00"
+ },
+ {
+  "id": "b947d69e6232d6b5",
+  "tab": "erir",
+  "domain": "IR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "단체교섭"
+  ],
+  "title": "포스코 노사, 2026년 단체교섭 마무리…“상생·화합으로 철강위기 넘는다”",
+  "summary": "경북신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9saVdsRldFbDVfVVp3NGdTaWNfaWV2c1hhTFZ4RGtHd1NnUlRFYTNiQXJHWHFRZUFFS3I4MGw3LVNBT2RXVVZnQmlVbEZhbXNyLVJCejNKMGc?oc=5",
+  "date": "2026-12-04T09:38:03+09:00"
  },
  {
   "id": "643cece38474a511",
@@ -2659,6 +4431,21 @@
   "date": "2026-12-04T09:30:21+09:00"
  },
  {
+  "id": "0b385c42d1aec475",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "토스증권 “노후 준비 보너스”…3년간 연금 납입액 1% 환급",
+  "summary": "스트레이트뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52RmhNREhvOU94RUNoUGlqbTE5cGJBSHIxblh5Nkx0T01DdDdNeFhuSllDalowdVQwMGtmZmxHRldaZUl3Wk52c01TaXM5OEpWdGhIUS0wTUJPVDNYb2thd29JWFpBZjBTQ2xaYmtHX3JFMUHSAXdBVV95cUxQTWlHR3k4bHJwaWF0eUZLZVNqN3Vwc3BfMzRpWDJwQ01XZW9icUVxaUNGSUl0bTBCVFo4WFRqWGxGMC1XSHY4NVlfb1IxUjVnWFNTX1N1clhUUFhNU0ZLdzkxSDBZM2NRbjBDV2N1ejFNQko2aklwTQ?oc=5",
+  "date": "2026-12-04T09:27:11+09:00"
+ },
+ {
   "id": "85f774dac234aeac",
   "tab": "talent",
   "domain": "HR",
@@ -2672,6 +4459,21 @@
   "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1cXU4S05OZ2Z2My1fUERKTmF0cEN0Q0FjWG5ocFE4SVcycG9PRnRYR1d5b091QlAwSXE3SElxQ2luZ25WeXNaTk5CY05RdzZMSS11MlF3?oc=5",
   "date": "2026-12-04T09:24:51+09:00"
+ },
+ {
+  "id": "640df2986c1edf7a",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[초점] '산업부 차관 출신' 효성중공업 우태희, 실적 올렸지만…노사분쟁 대응은 '글쎄'①",
+  "summary": "뉴스워치 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAydGRnRlRKT2VfMFV2Q1BYUmRQT1NWeGR0eG1LRVpPRnRHbW5QZk9ZcWhnYnhKMkdwaTF2eWR1Z1JYVHdqS1NnR2N1WmVYRUlQbzhPZDF3MFVZcFpDRW1tR1RQbXE0OFBpbVE?oc=5",
+  "date": "2026-12-04T09:22:21+09:00"
  },
  {
   "id": "e1aad09e115a3b11",
@@ -2717,6 +4519,21 @@
   "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3YWNfZ1JTUlVTQUtoeGRfY2o1MTBFaWdkYm1jR25IdXFNX3VSbFBqdTBCZ0tvVW9fd3ZGVkpOY203RjdtTHBNYzFsNFBpMlpMY2UtbWNSTkc4WkxoM09TNWctb2pSR3c?oc=5",
   "date": "2026-12-04T09:11:09+09:00"
+ },
+ {
+  "id": "a215a06a360fabad",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "\"강원도 별장가서 개밥 주고 와\" 여전한 굴욕적 갑질",
+  "summary": "이데일리 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWFF5aVNSZWE1X0poOEFjNEhyY1dWc1BoWlRETllUUFgwMDhFdFRmb05SRGpPVk1wbWtkVzJGd0tYdFg3UzdjVURONmZXRl9qcnVzdGlRaFRhTHVzcG9fcGY2b2VlMGRpd0tfLXhQbzZZaTZad3d1TGNEbzlOM2FnTA?oc=5",
+  "date": "2026-12-04T09:07:06+09:00"
  },
  {
   "id": "9848e122da64d888",
@@ -2794,6 +4611,21 @@
   "date": "2026-12-04T08:48:06+09:00"
  },
  {
+  "id": "13daada7b73ab411",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": true,
+  "tags": [
+   "급여"
+  ],
+  "title": "급여 셀프 인상한 관리소장 ‘업무상횡령’",
+  "summary": "아파트관리신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EOXdPXzRPMUxFMkdzQzQ5ajlrYWMzcC1OMG1mNENPRnZmU0dYNWNKbDZQZ0hPV3hSSGNoY1NfVWdMUTM5dEZ6TGdpWURtNldBU1M1SDVVdmc4OUZhLV9GOXhHX0R6Z0kzWGV5OdIBbEFVX3lxTE1EOXdPXzRPMUxFMkdzQzQ5ajlrYWMzcC1OMG1mNENPRnZmU0dYNWNKbDZQZ0hPV3hSSGNoY1NfVWdMUTM5dEZ6TGdpWURtNldBU1M1SDVVdmc4OUZhLV9GOXhHX0R6Z0kzWGV5OQ?oc=5",
+  "date": "2026-12-04T08:47:29+09:00"
+ },
+ {
   "id": "c94fda690262ed66",
   "tab": "talent",
   "domain": "HR",
@@ -2822,6 +4654,21 @@
   "summary": "한국미디어뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNM243ci1TT3RZVG1ZZjNNZHR0NDVoWXl4OVFjMXhyeElwRWFjb3pnNTJPZ1hZQnlKalNTQ2diN0lhcHctR2VHSE9NZXVpNzlCLWNqYjFOeWN5bVVpa09zZ0ltWTdHUQ?oc=5",
   "date": "2026-12-04T08:34:51+09:00"
+ },
+ {
+  "id": "f073e49cc39d9ea1",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "law",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "동작구시설관리공단, 15일부터 수영·헬스장 ‘문화비 소득공제’ 시행",
+  "summary": "전국매일신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNODVBaFNDMUo0YmxJZGN4R004ZkllM1JQNUNNc29vcEotMWpWcDlwSWJ0bTNuR25KMDFsZ2hsa2dTMWY4eUdLU3IyZHZZbFhLdDFGR2pZa0pxTkE4MS1jU1VyYlRrTDhxYVM2YkVB?oc=5",
+  "date": "2026-12-04T08:34:09+09:00"
  },
  {
   "id": "413335950b633162",
@@ -2854,6 +4701,21 @@
   "date": "2026-12-04T08:03:00+09:00"
  },
  {
+  "id": "911c38a24c9d8470",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "연말정산"
+  ],
+  "title": "[하우머니] 2026 연말정산 총정리, 올해부터 달라진 점은?",
+  "summary": "SBS Biz 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mQ00wbHRnbUlwdWZ5c1JucUxST3ZucktVN2U4b0ZZRFdjU1ZWNnNzMHFRdVpnaXBRMnFFVXMzeHNSVWFja0lXVUwtZXpGS0NCYl9B0gFYQVVfeXFMUGVDMDNjaVpqWVdHWWdKLWlRcnJRaFVQSFJZRFlLb1hTLS15eWVTUEkwX0RkaUt1dk5VTVBwOHZMUDZBZ3ZZS3FGQWZmVk5wbVcyNjRsZjhXeQ?oc=5",
+  "date": "2026-12-04T07:51:00+09:00"
+ },
+ {
   "id": "85e4ebd81ee494b6",
   "tab": "talent",
   "domain": "HR",
@@ -2884,6 +4746,21 @@
   "date": "2026-12-04T07:31:41+09:00"
  },
  {
+  "id": "f37d490067bd2e4a",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "약사회, 대한마약퇴치운동본부 출범...초대 본부장에 이애형",
+  "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hLXNPTHpXOUw4aWlVWkp0WXVaNjl2dVFnQkw3dThvVzMxLWJfckszdzEwRmtqN3pCR2Y0bS1CTnhqdldNcnRKQ01TUFhSVHhuZGt2Nnp3?oc=5",
+  "date": "2026-12-04T07:31:11+09:00"
+ },
+ {
   "id": "16028b4e6142bb5f",
   "tab": "talent",
   "domain": "HR",
@@ -2897,6 +4774,21 @@
   "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2WkRvSU85WEU4QS1kZ0o3NVI0d1FTY19hUVRCeFBRM3I0dWxRSG9wVE02RE8tTkxaT21FVnFpamY4ZVA1MVUwQ2ZuU0ViNU50TmZ2aklR?oc=5",
   "date": "2026-12-04T07:30:33+09:00"
+ },
+ {
+  "id": "9b587346557bc586",
+  "tab": "talent",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "샤페론, 4개월 만에 관리종목 탈출…신약 기술수출 집중",
+  "summary": "데일리팜 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WZzgzWGhpMnhMaDB2QXJqbFdCWGNLNWMycFo0Skxxd1RSSk9OM0JNUFlaSFlRbzRiOGdpUXRTMFlKbkREYXFhTWJLN1AzOEFrZWUwc0l3?oc=5",
+  "date": "2026-12-04T07:30:24+09:00"
  },
  {
   "id": "ea227273ddbbdabe",
@@ -2972,6 +4864,21 @@
   "summary": "한국식품의약신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LR2N6SjZrTnU5VGJoR09xM01FU01jRldUcktkYjROb25vbVQzZFVZVXctbnVoNUtjNzgxYVViSWRfenV5eUhKdlJQSlFtV2NmUkNtS2ZBTG9RQWhZUFVRd0ZoZmtRRm8?oc=5",
   "date": "2026-12-04T06:53:30+09:00"
+ },
+ {
+  "id": "64761aa0096a5fb3",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "moel",
+  "kind": "law",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "고시2001상반기.hwp - 고용노동부",
+  "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUWFnU0FaYkZxU2hlZDZJQmRzWWdueFFBcFdVOE5ZLVBYZkdDTC1XT0JDNVUtRmdGR3U4MW43cy1iNTRjOEViUS1jTUJhSFJBanJaNWN5Q09IRkMtYnoxS2ExVmRWNnN5ci1rdzAxYnRfalp3MkY3RTdvVnJvUHZ6dmwwQ20xekVfZ2VRQXc5SHpPWUZRYXhOeGlEUldJUHI4V25CRg?oc=5",
+  "date": "2026-12-04T06:13:28+09:00"
  },
  {
   "id": "b121797d1cf77035",
@@ -3127,6 +5034,21 @@
   "date": "2026-12-04T05:20:00+09:00"
  },
  {
+  "id": "d576696251bf0488",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "진도군, 광주기독병원서 고향사랑기부제 홍보",
+  "summary": "https://www.theleader.co.kr/ 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TSERMa1ZleU5laDJkcUVTQWdBRVVYV0VTUnRKTXpBUDZZLXY4alVqcG9YZnRCRkE3bVN0VjlGR09EUHN3dlNIMnRjZUZDalQ3T2tNY2R2b0I0U2ZJTXd1NU4ySS1iXzdob2xJbkxn?oc=5",
+  "date": "2026-12-04T04:18:30+09:00"
+ },
+ {
   "id": "617d9c0639caa8c0",
   "tab": "hrm",
   "domain": "HR",
@@ -3140,6 +5062,21 @@
   "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaENIQjNoU0w4QmgtSGZuTHczR1JrVllKY2hBbjlDaEFWRHVvS0RvbWJFaEVmYnYwSUppREItMDNjNUtkQ2ZmSk84NGdKUl9FYTBwTGZuNnVjYkhxamRpdUtqMGdsX2oxY2J2RXdR?oc=5",
   "date": "2026-12-04T03:45:00+09:00"
+ },
+ {
+  "id": "47ea96c2da0565f5",
+  "tab": "hrbp",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "현대백화점그룹, '인적자원개발 대상' 3년 연속 수상…유통업계 유일 기록",
+  "summary": "비즈월드 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtekNudFNCQUE4WEZ1cFItTGNPczdDdEFIOHpheGZBa25KOWxjcGdMOHg1cjIxZ1lsUml0YU9Dc0ZpdWZJVzZtQ21SckYtUmJTU2k2VHYtb2JjV1MzWnFhX1ZUamdSYlFBb0lj?oc=5",
+  "date": "2026-12-04T03:27:00+09:00"
  },
  {
   "id": "3c0e472b2d8e3c8f",
@@ -3170,6 +5107,21 @@
   "summary": "머니투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aS3o2VW0ya0VDNUVqdEdlZ2dFOU1BU1lKejk2ZlRfaEFXTFQyT0MyYndOWVl3NzJ5X0tnOEZUTXpHekdVcG91TXRORzQ3UzAweVVaU3BrNm9oeE5EeDlSYlJlV3NRWVJ4VmfSAW9BVV95cUxPaTdpeDJfT19uU2F0bk1fek1wN2JNQTVjUTZCODkxZS1iMGhTY0tQYmZndmpMUFhUYkN2WEhrdkNNX2Z1QjdBeFpieS1vTjllOW5aclh4b1NuWGhCWUhsQTBoSGwwdmRJU3BfTFhmWHc?oc=5",
   "date": "2026-12-04T01:47:03+09:00"
+ },
+ {
+  "id": "21e804b6744ea9cc",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "\"들을수록 기상천외!\" 이해욱 DL회장, 갑질 업데이트 중? [사건X파일]",
+  "summary": "YTN 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EaFRPQ05nMmpOMUREanlxdUJSSldLVEJ4U2VpZjl3Z2hxQVQ1ZUgycF9rTWFQcUk3VS1ZSGVYY3RrUHJxRnBNcTVaOXNhY3NJcjc3Q2xFQlNVYlRGQjZ2UDFmSmpvcHRGUXNsa3V0d3lMNXB2cnc?oc=5",
+  "date": "2026-12-04T01:14:00+09:00"
  },
  {
   "id": "e62fa616930e62a4",
@@ -3292,6 +5244,21 @@
   "date": "2026-12-04T00:06:34+09:00"
  },
  {
+  "id": "bb83be2a54a6864b",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "전교조 강원지부장에 조영국 당선",
+  "summary": "강원도민일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1waFFWdVpGTmtYb3pDcXVLV2xrS2dPaHRydzJiYWdCOHZUMk1ERE1KMk1pYjk1Y0pFRUp2Tl9wS0pNMEpzWTRlTTBkV3BxQXFwMGhTV2M5VTZUVlJJeUV5MEExRmozWnM?oc=5",
+  "date": "2026-12-04T00:02:02+09:00"
+ },
+ {
   "id": "10994c90c7b6b3d0",
   "tab": "hrm",
   "domain": "HR",
@@ -3368,6 +5335,21 @@
   "date": "2026-12-03T23:32:53+09:00"
  },
  {
+  "id": "00ebf66cd94d5f75",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "노사 모두 설득 못한 민주당…'65세 정년연장' 입법 돌입",
+  "summary": "데일리안 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WUm1hQ2JSQ3NoLWRtMVdDMEJEcHVOSzQtUjhWZjlvZVBicVJtMThQVnJGS3B4ODRXaWdFM1lmOVM4UnhiX2t0Rnh0SkN3b3Y0RVFaeg?oc=5",
+  "date": "2026-12-03T23:10:00+09:00"
+ },
+ {
   "id": "98c1af08f84153d4",
   "tab": "hrm",
   "domain": "HR",
@@ -3381,6 +5363,21 @@
   "summary": "고향사랑기부제 위기브 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LWG5xYnFMYzdNaEVRRkxVS1UtY1FsbHZjOUhhUjZfaWlFSzc1Mm5ya1lrTER3YzdvSnRtUHgweUVOYk14V0d5VVdCN01HYXM1YjF3RE9B?oc=5",
   "date": "2026-12-03T23:07:35+09:00"
+ },
+ {
+  "id": "166ba36811d1a7f7",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "’65세 정년’ 입법 본격화…노동계 “속도·내용 미흡“",
+  "summary": "연합뉴스TV 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzSnc4bjRoTHc2Y1diQTlYb1lCQ2kyeW43TUpmOGtqV0NKRG5CdW5BOXNlVUpyMVRSSmExRzdCR1BNRXFGVU5kTnB4Vk43Q1RmSGhidzRLV25KdURBUllxWUppQVkxTVE?oc=5",
+  "date": "2026-12-03T23:05:00+09:00"
  },
  {
   "id": "5c8b639c5a7f33d0",
@@ -3413,6 +5410,36 @@
   "date": "2026-12-03T22:21:27+09:00"
  },
  {
+  "id": "d1f4221d941d2673",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "편집숍 '에이트디비전', 국내 신진 브랜드 적극 육성",
+  "summary": "어패럴뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGNG9vWWw1T1NvN0QydXNOd3lzaWhTS25qM3pCbXBFZzFTanE5RzhEazF3ODJBck84MlZSRjdWOUVkYTFpejhka1VyZVlzYzg0Y1lyLXhVbWxfS08xTDhXN1VrNVpoZVE1QUV0S00tcmQ4MjQ?oc=5",
+  "date": "2026-12-03T22:10:52+09:00"
+ },
+ {
+  "id": "0498114267fde7c0",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "'직원 400명 심야 소집' 후폭풍… DL이앤씨, 회장 직접 업무지시 차단",
+  "summary": "https://www.sisaworld.kr/ 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WQl9tNldvNUJPWHZRR2l3eERhWWJkU3VJeFRlS1FUb2YxUnZlX1c2UVhlMldSWFFlejhTSFNIX05pVndsZWtIOEU4MmRRa3pnTFNFNU5sQ3M0RXlrSVp0OEhwYzFhRDBjT1E?oc=5",
+  "date": "2026-12-03T21:55:58+09:00"
+ },
+ {
   "id": "784c6e64065c5a46",
   "tab": "erir",
   "domain": "ER",
@@ -3443,6 +5470,36 @@
   "date": "2026-12-03T21:33:00+09:00"
  },
  {
+  "id": "52903829b4ff6c32",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "세종시의회 행정복지위, 반복되는 행정 개선 촉구",
+  "summary": "충청탑뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ka2d6SWlSQlk1dW9XQVRSSkIzVWtDWDVLMlVNVERzTEhub0N1SUpnenk1MDRZa3RQUTFxRHlZbGNRWFNzd2ZXU1ZOX0g0dGNMM2xsZHdFMFpzSjJUcUNqbzU0S2c?oc=5",
+  "date": "2026-12-03T21:26:36+09:00"
+ },
+ {
+  "id": "bf1e965ed641d79c",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "2027년 건강보험·동대문구 복지 달라진다",
+  "summary": "동대문 이슈 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGeUMyNzVNVTI0T1Q3a3BvZ0tqem1pSGtvNmY5eXl4ZDFQcUpZUkg4VWY2RG1EaGFxYlBBQ19mSFdxcEV6M3lzR0Q4bGE1MnhxY0dOSGVGRUROcVIt?oc=5",
+  "date": "2026-12-03T21:25:00+09:00"
+ },
+ {
   "id": "dae3f7c3d285c7a0",
   "tab": "hrm",
   "domain": "HR",
@@ -3456,6 +5513,21 @@
   "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZaDZBZjVMcXhudmZ4QXJNMUdwVWR5NVE2bllUUzRWT0l1LVZLUGpWTk0xMzdxcWpQQWdDOUZkYkVyMW9FS0N6TTkwall6UVpFS3ZJR2NNa2R3ZTZ5eG16MDVFcDFZMTBkZ0h3UkEzXy1maXFSZWlB?oc=5",
   "date": "2026-12-03T21:23:35+09:00"
+ },
+ {
+  "id": "21a9eef0d8c791a7",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "인천환경공단, '한부모가족 지원' MOU 및 '찾아가는 직원 예방교육' 실시",
+  "summary": "컨슈머타임스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UUzlIWFVrQk44NGJGQ1VJZGpGNEYtSXExQ1JocEtPT19zRGEtSkNmSHlsUy1ZOEx0bXlvNmtxb1A4RzVUbTZkM3FycXNCVUhXaExyNGVwMXc5aFR5UTJvVVlNdF9XalZodGc?oc=5",
+  "date": "2026-12-03T21:07:18+09:00"
  },
  {
   "id": "4c6f14b9fd40ed87",
@@ -3490,6 +5562,21 @@
   "date": "2026-12-03T20:58:12+09:00"
  },
  {
+  "id": "10d5ed7c4ccdb54b",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "급여"
+  ],
+  "title": "포스코 노사, 5개월여 교섭 끝에 합의...기본임금 2.6% 인상 확정",
+  "summary": "코리아리포트 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzR1VQTldfRzd5c2I3UVBXajdlSzFIYzlRai1SeUpMN2h5NXMtb3hvMktpRzloMmVycFdSLWdfNnlfOFk2XzkwLVZQWjdEcHVFOG43VUdMZHN0c2FJOWowajJGejNVRm5fYlBoTFlfNEU?oc=5",
+  "date": "2026-12-03T20:41:39+09:00"
+ },
+ {
   "id": "c15df86c5ee85d84",
   "tab": "hrm",
   "domain": "HR",
@@ -3518,6 +5605,21 @@
   "summary": "이코노미트리뷴 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iM01qNTR3VnUyeGFLdHd3bkVwV2lwQWZRbkpOVTVHckZDYjFYaW80SUYyeGctTHd0MlJjcWNrbU9vRTdfS2liTlBvTzFobW5kR0dhT3AwTkQ3WUx5aDhOQlRaVFNoUm9WMDdwQ2lhRjNDRGtobzVZ?oc=5",
   "date": "2026-12-03T20:31:38+09:00"
+ },
+ {
+  "id": "eea0475324080c0d",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "SK하이닉스, 선행 R&D·글로벌 거점 조직 신설",
+  "summary": "중앙뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41bTFuakczOHlMd29kNDIwUnlkb2pEV2xhMHNxbHdyVEdQcFlObTk1Z0Z1THh0NTk0T0lkWWpzRlN1VE1HczRMR0hWNGlJOUJUX3ZXREIzcXBvbG5KWVQwR3BmQzhmelN6c1Z4cG9uQ3XSAXBBVV95cUxONW0xbmpHMzh5THdvZDQyMFJ5ZG9qRFdsYTBzcWx3clRHUHBZTm05NWdGdUx4dDU5NE9JZFlqc0ZTdVRNR3M0TEdIVjRpSTlCVF92V0RCM3Fwb2xuSllUMEdwZkM4ZnpTenNWeHBvbkN1?oc=5",
+  "date": "2026-12-03T20:20:30+09:00"
  },
  {
   "id": "1c4f47f6f778cb1b",
@@ -3550,6 +5652,21 @@
   "date": "2026-12-03T20:16:00+09:00"
  },
  {
+  "id": "1a12c26c09c6cfe1",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "\"12월 한 달 남았습니다..\" 연금저축·IRP 세액공제, 60대 계산해봤더니",
+  "summary": "Daum 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yM3I0eDk4RzhGTkpBcTFjWkRheWZwUGQ3TnhMVHZhVVd1cWhRQ3hwcDNTZHlpS1BMYXV3MGhrZTlMOWVvOFE?oc=5",
+  "date": "2026-12-03T20:08:43+09:00"
+ },
+ {
   "id": "815bf8908f880610",
   "tab": "erir",
   "domain": "IR",
@@ -3580,6 +5697,21 @@
   "date": "2026-12-03T20:00:04+09:00"
  },
  {
+  "id": "6a3d335f8f48cc93",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "성과관리"
+  ],
+  "title": "전삼노, DS부문 특별경영성과급 조항 '추인 거절'…재협상 요구",
+  "summary": "뉴스웍스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80NzczZzVHOVNXNE9LeHV4UlVXUF9ya1NMd1Q2UEFRS0t6Z1VpWVF1VmNVRTl3RTNLNktENlotUTZRRmRQYl9aU3JfT3lUdllDZ3VqTHVQWmsxYXdManR0Y09EZllsX000X0hVWTlfb9IBc0FVX3lxTE5lMkJHWVFKbkFQZHlfS25ULXhIZmNWUnJ6b3QxeHFGSnA0T29EU0VSZmdvR0NNVlB2QWZkNV9MMzl2bW83QnBPTWhqV1NXWFRKT2RZdHNLOHY1bWNqZlh3elNxdGs1bzlrRHFLNUFQc3I4cUE?oc=5",
+  "date": "2026-12-03T19:50:27+09:00"
+ },
+ {
   "id": "b06e27b689905530",
   "tab": "erir",
   "domain": "ER",
@@ -3593,6 +5725,36 @@
   "summary": "일간투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nWWNXRFFOR1pqUmNwSEV0ZTE5bGo1T0pFSmRxMlNCczJvQmxjWlFTY3ZfUjl2dnBmam1WNng4Y0VXdURFYm8xaE92ek5JOC13RTVkbl9Xb1phazhxcGFWUnBxQlhYdkUyMThJ?oc=5",
   "date": "2026-12-03T19:37:48+09:00"
+ },
+ {
+  "id": "3cf26e5a2e45f293",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "하도급대금 미지급, 정산을 이유로 지급을 거절할 수 있을까?",
+  "summary": "로톡 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRS2tWNHlUd3ZsdkZXUGhIOWR5V2hQOGtHb3JfMUFFS3E0VUZHM193c3FlM3JhZFhtSnNuSFhYSWVnNkJ2LUVSTl9CUjVXOUE?oc=5",
+  "date": "2026-12-03T19:34:08+09:00"
+ },
+ {
+  "id": "a1b6118efc0e0786",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "진도군, 고향사랑기부제 연말 맞이 현장 홍보 박차",
+  "summary": "서울뉴스통신 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85ZHdHLTlKaHNZLXpTUThidzhwSEpPMXB1N1FMLWtLcEF6VmFoVG1GUEF3WnQ1RmhoT1EtTjdxajBsaVhzRGh3cVJkT01NWnBWMjhERmxObHlySXhjRVF2bXZ2OTBxXzVqd1lRMw?oc=5",
+  "date": "2026-12-03T19:26:37+09:00"
  },
  {
   "id": "9a980905910634a9",
@@ -3701,6 +5863,21 @@
   "date": "2026-12-03T18:50:00+09:00"
  },
  {
+  "id": "6cb592b65f49005d",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "DL 회장 심야소집 고발 사건, 경찰 4일 고발인 조사",
+  "summary": "شبكة تواصل الإخبارية 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92akFQYXJsRXZGR1BsQlRyWnVlRUhIZ1l2Z0E0MmY5eWR6NnNQeVdOdndsNU90anRkczJQU0RaUGJYNE1ZT2poUE1xLXI4TVZHb2FV?oc=5",
+  "date": "2026-12-03T18:48:05+09:00"
+ },
+ {
   "id": "c2f46239aabca629",
   "tab": "hrm",
   "domain": "HR",
@@ -3792,6 +5969,21 @@
   "date": "2026-12-03T18:12:15+09:00"
  },
  {
+  "id": "891819b1ee7df423",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "진도군, 고향사랑기부제 연말 맞이 홍보 강화",
+  "summary": "도민연합뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FTW1zMlVVX2tTRTlncHhIamZYc2ZsMGIxcXdJeHRKLVBDOEJmTjdIY0NsT2hJMnVhMUVyX1ZJN0tkZEdXYjdyNkd0TXN1aW9nMlp1VmlZX0ZvaEQ2bW82d2pyZE1MR0d4T3c?oc=5",
+  "date": "2026-12-03T18:06:30+09:00"
+ },
+ {
   "id": "8c93b7d86e876f4c",
   "tab": "hrm",
   "domain": "HR",
@@ -3807,6 +5999,21 @@
   "date": "2026-12-03T18:05:08+09:00"
  },
  {
+  "id": "8130c43dcfba6a4c",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "\"신용카드 vs 체크카드, 뭐가 더 유리할까?\"...12월 카드 사용법 [절세의 기술] ③",
+  "summary": "KBC광주방송 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BeXZkVC1TMTNtTnc5MjRDd0p5LXR6Y3RZWXBraFBkUEtSS1I0eVY3TjBHdzM2TTlWWldzSHB1Z2p6dzBzbVJ0amJJTEZoRDhRUkRmdHJJYXFBYXlIdVdkSg?oc=5",
+  "date": "2026-12-03T18:01:22+09:00"
+ },
+ {
   "id": "3942fff8f041ff08",
   "tab": "hrm",
   "domain": "HR",
@@ -3820,6 +6027,21 @@
   "summary": "아주경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hRFJTZS1rTFkwamFyYUpKbFAyM3FKeGkwV0w1N1lEWFFNcUpRWkViN1pHOFhuNWtaT0FIMlFOQmh2WG9vbnVZdFFBaHV4OTNFWTNGUzBpakE5Z9IBWEFVX3lxTE8wWmNRY2Z2SDYtbEkwYzEweWpQV0xsSURfR0huMjVBOGkxaXoxT1hvTS1CTHItMW4zODZWdHVVM2hzQ0dtZFB1azB4cVJlMmgzeHB4cEQ3SWE?oc=5",
   "date": "2026-12-03T18:01:00+09:00"
+ },
+ {
+  "id": "0029d23fada62677",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "장정현 성남시의원, 공공실버타운 공약 변경 감사요구 무산에 유감 표명",
+  "summary": "하나뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXMlptOUlJcHVXVmhLSUFSOHdTa0oyVXMtTERTYmpZOHNCcXB6Zl96MnV4U0hWd2dOekl4WTByaFBTX2FYQUk1OU1Id3BXNEdDRTlEdGtQNG1BaFdLN1lKX21mN01yNHBET3Jrb1l3?oc=5",
+  "date": "2026-12-03T17:58:02+09:00"
  },
  {
   "id": "2469c17b202a6802",
@@ -3881,6 +6103,21 @@
   "summary": "MTN 머니투데이방송 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GbngzMnBna3ZGcDlFSmFQaXhiT05XOVVhb1JyRVVFSHc2SVoxNlZkUlVQblRycGdJU0tsdnJ6WGN6Y0NGbkE1SzN2TGhXbV9sRldPclhscTdlUWhN?oc=5",
   "date": "2026-12-03T17:39:46+09:00"
+ },
+ {
+  "id": "ecb1cc3084691da3",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "與, ‘2037년 65세 정년’ 입법 착수…노사 반발 속 법안 확정",
+  "summary": "아시아투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3VFl4djdNSE9sYlJLd3VNTG5QQW9Za0o0dGstV1YtREFmdkRwdXllZmVrOWRJcHBXLTFJeDR6MWgxN0pOR2E4NGctbmo4ZXA5MGxFSkdqU3ZCenZUS0l6cTZPSFl6NzJlSThoZHRB?oc=5",
+  "date": "2026-12-03T17:33:35+09:00"
  },
  {
   "id": "20c58f36fb1d88c7",
@@ -4109,6 +6346,21 @@
   "date": "2026-12-03T16:57:58+09:00"
  },
  {
+  "id": "ba58a26aadd92c84",
+  "tab": "hrbp",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[진단] 심야 직원 소집 논란… DL이앤씨, 이해욱 회장 업무 관여 손본다",
+  "summary": "이코노미톡뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Pd0dRR1NzSFJ3QVlMUUFvUDNtQWUtMmlsVjBCclZkUmcyZGxobHQ0aGw5VTU2bmhfN2Z5TGpUdVRkbHNTMkJ4UVlBM2tzT1RxRkZCQnFVRXdhTTVrYk1QdkR4cWNLbVR5TEdFelN3?oc=5",
+  "date": "2026-12-03T16:56:20+09:00"
+ },
+ {
   "id": "a9c4206faeea2318",
   "tab": "erir",
   "domain": "IR",
@@ -4137,6 +6389,36 @@
   "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajBJWFhMcEJNaWNTVkFJT29RMmRnODVlaUNzZjJTenhybXVZUXhFQ0dFTzFpdDZSUDJfcVBnLXpndUE1dTVPbGdGZ3Z6OXVTaGtqTjR5XzFsRW50aVh3TDVlZEFiTDNPcUliU1AwT1JDZkFBSHZVTUZfaDlKekMzTFlFS3VUY3BPa2c?oc=5",
   "date": "2026-12-03T16:49:09+09:00"
+ },
+ {
+  "id": "dc1dbcb2d2476879",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "제주 교육공무직 노동자들, 교육청 앞 무기한 천막농성 돌입",
+  "summary": "뉴스제주 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TRk1Wdk5SNWY3cHFUbmtfMVlDX2dXVXN1eUhNclBRRHB0ZWJVTjhzWi1sLUpLTGVsaXBJRFUxQUlHSHpYYzlNSWZrdEtIdGprN3VGVkl1QndhTEQyaHcydDV3UlpOX3p4WlV3?oc=5",
+  "date": "2026-12-03T16:48:00+09:00"
+ },
+ {
+  "id": "37dc95a171a37bab",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "대구가톨릭대의료원분회가 총파업에 돌입한 이유",
+  "summary": "OhmyNews 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3S0Q2N0toNjhDTS1ZRHZNSTNiY0VGQTdlMkc0aUt5dVFWV20tYzFnckdhWS1vZUFaMndGd0dIS1ZaSktfX3B5UW5SVDU4VG5KUnFqanZXZC1RazlHNDZBeFFXLUd6aEthenNaeVM2SE00bzhl0gF0QVVfeXFMUHdLRDY3S2g2OENNLVlEdk1JM2JjRUZBN2UyRzRpS3l1UVZXbS1jMWdyR2FZLW9lQVoyd0Z3R0hLVlpKS19fcHlRblJUNThUbkpScWpqdldkLVFrOUc0NkF4UVctR3poS2F6c1p5UzZITTRvOGU?oc=5",
+  "date": "2026-12-03T16:46:00+09:00"
  },
  {
   "id": "2d6fa9694b46198d",
@@ -4289,6 +6571,21 @@
   "date": "2026-12-03T16:25:21+09:00"
  },
  {
+  "id": "5999e7fcfffa60cc",
+  "tab": "hrbp",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[마중] DL이앤씨, 경영 투명성 강화···업무지시·근로환경 개선",
+  "summary": "마일드경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xNUE3TWV3LXlyekxmQmlPYmJSWkpwb0R3aTcxclpOSkRadGhHcV9ST2x4X0dyWHM3WDc1REsyUTJNcFpZLUtDbjg5Sk01T1l6LU92QWRubjM0cEIyTW9mZkYxWkJ2S2dzQnA0?oc=5",
+  "date": "2026-12-03T16:25:00+09:00"
+ },
+ {
   "id": "1db23ac756a69aec",
   "tab": "hrm",
   "domain": "HR",
@@ -4410,6 +6707,36 @@
   "date": "2026-12-03T16:11:41+09:00"
  },
  {
+  "id": "bff011cc0ab252bd",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "세종시의회 행정복지위원회, 2026년도 행정사무감사 조치결과 점검…",
+  "summary": "사건의내막 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ09xRlJudkJTYlJFNEVIU0Y4c3V1ZldIM3hkYW5HRlhYLUwzdHVfblpYdTNWdnRDd0dpZE5xeExKTlRaZmxFVHdtQUhxVHJzZGx6dVJsdXJENFl5TkZDVXg2OUJWYkhzTWt4RDFicW8xLUJqXzlrbWtuR2NOWFVTTnJpeGxIQWUwUUc5RXlSLVNFZ1FxeHg5NEx3RGZQcElTWGlPag?oc=5",
+  "date": "2026-12-03T16:08:00+09:00"
+ },
+ {
+  "id": "b6c08f3cca340ab9",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "세종시의회 행정복지위, 행감 후속 조치와 반복 지적 개선 주문",
+  "summary": "뉴스인뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QeTg3MFJPTVJ4OE1rTHNUWEp3cENsLWJ1VUFXcTNGdTRSZnpCN3FOWnptQ2tSdGJCSEpRczNrQ1d0cGpLeDM0a25MSGRaMm12MWJVWnRRNGdrSzRVVmFTYTFEWjIwb0RNM0JnSw?oc=5",
+  "date": "2026-12-03T16:06:22+09:00"
+ },
+ {
   "id": "877f5b3022ae2a1a",
   "tab": "hrbp",
   "domain": "HR",
@@ -4515,6 +6842,21 @@
   "date": "2026-12-03T16:00:00+09:00"
  },
  {
+  "id": "b633fb466d97cbb3",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "09화 같은 영어 수업인데, 방과후는 되고 학원은 안 될까?",
+  "summary": "브런치 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KTVhiLUdrQ1k1WmFzVzBMbV9FcUw5OUJMWHhzdU9zWl9YN180MzNtLXhIUnhZNV90bGdpNVhvY2FzazMxSVc0OWF6VVVLWTc2QlE?oc=5",
+  "date": "2026-12-03T16:00:00+09:00"
+ },
+ {
   "id": "d64f06fddfdb3274",
   "tab": "hrm",
   "domain": "HR",
@@ -4573,6 +6915,51 @@
   "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcU5PWkY2UU1VZVNKSUQ3ZkVEcDQ0ckhreEFXbHkxQnp1bkNQY0FIbjdqb1lVek9ibWJOcFpabERNR1RuUlRnbmotWFFIdnBHV0d1ODNuZXUtSTdGTDNxNVR6RHFoX29DQXhlcDcwbXRvMDA0UVlVMkROeWZpMnV3ZDM5b0xQWVdtd1RucmNUZ0tzcHNXX21EbkxxUThZSUE4U21jTVl3?oc=5",
   "date": "2026-12-03T15:50:27+09:00"
+ },
+ {
+  "id": "f268553adec9d229",
+  "tab": "hrbp",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "[이슈] DL이앤씨, 이해욱 회장 직접 업무지시 제한…‘심야 소집’ 쇄신책 내놔",
+  "summary": "서울타임즈뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zZ2ZaMnRCMHNBT1dhaDhxdW1nTEtXTjFPS2pfZEJ3ZVN6MDhYQ1ZMVzYycjNoM28wV0U3Z2RadkU1RWh3VElwWE9QM0lqLUVNWnB5b1JCcnFSbERNb3Nnd2VGeGVXMlBvNGRj?oc=5",
+  "date": "2026-12-03T15:49:45+09:00"
+ },
+ {
+  "id": "9c5c423fd9b250b1",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "횡성군, 10만원 고향사랑기부에 한우·네이버페이 혜택",
+  "summary": "서울경제TV 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93Ym5ITmdlUDRmUHVfVUZnOV9LdFF6WmJic3NHbGVMRWpuN2c5SWpybGhXbWJidXZiTFZ1a2toSHJkVUNQMllqZ2tuYkkwcElFZ2ZtYlBBMmdqV193Q243MXhrcXA?oc=5",
+  "date": "2026-12-03T15:47:02+09:00"
+ },
+ {
+  "id": "02de56d991bd85a2",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "세종시의회 행복위, 행정사무감사 조치결과 점검…'실질적 개선·사전 예방 주력'",
+  "summary": "데일리한국 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aY3p5d0YwZzB5Sm9wTmdDc2lQaHgxZjV1UGMwNk1zRzBFT0dDVWg5U2l3Q2FGVHZXOTJRdnItRkVZdTAyZ2RyZGlVNjhqUVlseWM0VEpxa2lPQnA3UE1NcGRXcVQ2R0cxaVI0UEZNc9IBc0FVX3lxTE1XdGoyZFB2Y0VUQ2FtRk1iRE5Za04xaDhkbWJhRF9yYU9VMjYwTXBBTDBocW9OWnFGTU9uU1NJTlhVUDZvc3lydGI1MnpmOEQ5dzFsR1h4cGF1djJKVjNpNGtWLW5USFB2RWRsWk5sUkd0Nm8?oc=5",
+  "date": "2026-12-03T15:43:51+09:00"
  },
  {
   "id": "e5b13af268d4e780",
@@ -5104,6 +7491,21 @@
   "date": "2026-12-03T14:53:47+09:00"
  },
  {
+  "id": "4fa7123ac55dce2c",
+  "tab": "erir",
+  "domain": "ER",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "DL이앤씨, '심야 호출' 엿새 만에 쇄신책…\"회장의 업무 지시는 대표이사 또는 임원을 통해서만\"",
+  "summary": "S저널 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lanVpTzFyZUVHa3NBYk5JQ21kdWNKc3E5Q083YTZWcHRYZzB0dG0wMWJGbC1iaHFzQzl3ZnU2eTBneDYzajNZcDdWaEQxZXB3M2lWcDBUXzlfZXFvdmZsd1NFQ2Vjc3FVQk13UEZB?oc=5",
+  "date": "2026-12-03T14:49:36+09:00"
+ },
+ {
   "id": "cdf0ce973f2d0ecb",
   "tab": "hrm",
   "domain": "HR",
@@ -5117,6 +7519,21 @@
   "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcGZCajRlWDNMLVZSMm5fZXNxa042UUkySWlHVVZ1bm9wcUp4SHJrT2hjVmY3aDB6Y1ZGQ1pWVGdQaEktaFdWU0RoSDhUZkoxdERDXzZwY2U3dEN3U09HM1dZLTFQeW5GUnJwMA?oc=5",
   "date": "2026-12-03T14:48:45+09:00"
+ },
+ {
+  "id": "c2352ec50a39ed52",
+  "tab": "hrbp",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "DL이앤씨 이사회, 회장 경영 관여 범위 명확화·임직원 보호 강화",
+  "summary": "비욘드포스트 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kV3JfdktXQVVMbThzWGczUzlNV3U1b1lYZUtRX04xcWcyZWN5WlpsRmVLMGl3QnUySlB3clhUWFEzRjRfZUktN3k0OGRUQzZSNXEzcmd1RUxWN2YwM0dOOWVRdm9FZmNiWmFNdWE3MlFfMTczOXFiOXY0WnM?oc=5",
+  "date": "2026-12-03T14:41:40+09:00"
  },
  {
   "id": "58e50777e15824ff",
@@ -5312,6 +7729,21 @@
   "summary": "피플투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CRGRORlRUX3h0bHd6RHZMcHVmS2dQbVllMFNuWUN0YXBpME5qOF9kZFdHcTJKejYyTlB5YV9leVlReFJNaTl0QjhCQ3hKS0p4M0ctYVM4WnZqVlhTcU1tMU9OeWQxSWhvZ19iY2tVSQ?oc=5",
   "date": "2026-12-03T13:40:00+09:00"
+ },
+ {
+  "id": "5a9e3681686765a2",
+  "tab": "hrbp",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "이해욱 DL 회장 업무지시 제한… DL이앤씨 이사회, 갑질 논란에 대책 마련",
+  "summary": "IT조선 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vVUVSNnRkdzRTSU1xUTVCalJjMEdNMzRsODFnVk0xTkxLTGRCQVVyMmI4T1diQkdUUFRqQ2R5bmVkZXR3WGR1bVFZa2NRN1RZVU5fYjgySFM4aFRwTktTY1J3WWdnSGxsSTNfYUJXQXbSAXRBVV95cUxQRGhzRThfcml6Q1JzeHNvRTBaMElqOEo0ZXpGM2w4RFM4aXA5UXVEWFNWQVZvcHpKc296SWM0ZV9Ub1lRNUFFcU1IZ0xkQVZQWjZ6Tk4zU1dYc2lTTGZfNXZhMU9iSXFLa09hbHZUU2N2b0hQVw?oc=5",
+  "date": "2026-12-03T13:39:35+09:00"
  },
  {
   "id": "0ccdf52f072d0b5b",
@@ -18394,6 +20826,21 @@
   "date": "2026-11-29T14:25:43+09:00"
  },
  {
+  "id": "4c646cae3a94b88f",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "mw",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "“사업주 제재 없는 일터기본법”…직장갑질119, 실효성 부족 지적",
+  "summary": "헤럴드경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByVHlGYW9wMkotek1rRlN2c1FyOE01WUZ2NGh1bWhBT25YQ1p5dktKWkNFR01DNkdsQW43akRib2NWcG1FTTNENXAtMDM1Z0REdmxvT0t3?oc=5",
+  "date": "2026-11-29T13:17:13+09:00"
+ },
+ {
   "id": "b9d902a7653e88a6",
   "tab": "hrm",
   "domain": "HR",
@@ -18666,6 +21113,21 @@
   "date": "2026-11-29T10:00:00+09:00"
  },
  {
+  "id": "823160b75161abfa",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "비과세"
+  ],
+  "title": "“식대 문제가 오류”…‘3점 차 과락’ 세무사 수험생 소송 패소, 왜",
+  "summary": "미주중앙일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1aENoS3huTHBBZGJuUGVXNGxsMm9NRWdqRmV4UHNtdmhuQmxkMjhxdkZjQXJrMkFfN2JjOERTZUpudDd1WmN3Rm1BOE1RWC1rRU1sVDY0MjZxbTNjNVBaOUd3?oc=5",
+  "date": "2026-11-29T10:00:00+09:00"
+ },
+ {
   "id": "58622209738e5630",
   "tab": "hrm",
   "domain": "HR",
@@ -18844,6 +21306,21 @@
   "summary": "연합뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFanI4U3prT3FzbmxGVVdqWFdtbHZzUVRyMmI4dEJBR3pueUJ0TjRNeS12bkd2cEJCdi1RRF9LSlBFRE5FQ2p1RHJ2UlJzUmlSTWxZY19INVNIRGxQNVFSedIBYEFVX3lxTFBFanI4U3prT3FzbmxGVVdqWFdtbHZzUVRyMmI4dEJBR3pueUJ0TjRNeS12bkd2cEJCdi1RRF9LSlBFRE5FQ2p1RHJ2UlJzUmlSTWxZY19INVNIRGxQNVFSeQ?oc=5",
   "date": "2026-11-29T09:00:04+09:00"
+ },
+ {
+  "id": "a6337d14e93269aa",
+  "tab": "hrm",
+  "domain": "HR",
+  "src": "google",
+  "kind": "news",
+  "urgent": false,
+  "tags": [
+   "기타"
+  ],
+  "title": "법정까지 간 세무사 시험 정답 논란…불합격 수험생 1심 패소",
+  "summary": "더팩트 보도입니다. 세부 내용은 원문에서 확인하세요.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NUVPRHB6UGt0UHZfV01yM1U0elpNcHZHWlVIWXotTWxrZWRmSktEM1dTa0l4S1lzXzZPM3NIV21PaVNpSGU1UzlpQzMyMDhoYXVaRUh30gFQQVVfeXFMT2VvcmsxOVFlc0xOeW1WUHpvcFNUczhWRks0Uks1MGYwb3g4bGNfWWVQaTZMSVJ3UE05b2pfWjdoZnVoSUhxNk85bmFtUGtpeEc?oc=5",
+  "date": "2026-11-29T09:00:01+09:00"
  },
  {
   "id": "10781314e42b6a2c",
@@ -87563,1563 +90040,5 @@
   "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TWWMzUnNObnpTdnBBcU1RQlFjcXFJanpnT3dIZ2JqNC00VmYxM0dtUVRkbExoMlByUHhKZmVBbnhMOG1FSHlWN1lTNFhsYWRZekNWLXBXSWNEWG5MamhaSlNQYmwtajlCbkVuQUstTTgtdWhqM1E?oc=5",
   "date": "2026-11-05T12:48:05+09:00"
- },
- {
-  "id": "2cd0c496d1a9f804",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "mw",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "소규모 사업장도 안전관리자 선임…李정부 경사노위 첫 합의",
-  "summary": "더팩트 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rTmR3cGJyeFotMVYya1VQZ1ZUQllEM1JUT1RaZHRNaDhkcXpzWGV5Z0czQWNQVlJHem9uR0RNU081YXVOMk1LWk5YVl9pWmdx0gFQQVVfeXFMTWtOZHdwYnJ4Wi0xVjJrVVBnVlRCWUQzUlRPVFpkdE1oOGRxenNYZXlnRzNBY1BWUkd6b25HRE1TTzVhdU4yTUtaTlhWX2laZ3E?oc=5",
-  "date": "2026-11-05T12:28:00+09:00"
- },
- {
-  "id": "916d889ad6e12db2",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "노동위원회"
-  ],
-  "title": "“대표 꼬드겨 나 좀 잘라줘”…퇴사 요구하던 직원, 돌연 부당해고 신고",
-  "summary": "더시사법률 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41dmlLVHNMOUl0Y0tDRmc2M2RLR2w1NkVsbXJqRS05U3VvSkxXenA4VnJkSjllZml6cjFKLVRkWndxRjVadFpEWEdTcVVUY1R2alF6V2F6RXJoaXp2NEdicTVMVQ?oc=5",
-  "date": "2026-11-05T12:25:29+09:00"
- },
- {
-  "id": "24612e15b54396c6",
-  "tab": "talent",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "대한체육회, 스포츠공정위원회 규정 개정으로...!!",
-  "summary": "태권도타임즈 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82eHJoeVYwOXNDYU5ZSXpmSTNTdVJMUUpBNTFwai12ZlBlSnMxcnMtWG45QWF4dmZETC0yc2t5UmdtNHFMYWRBQ3M5WVNZOTlqUEFxdk90bm5lSGl6aTRVVncyOHJrYVk?oc=5",
-  "date": "2026-11-05T12:12:00+09:00"
- },
- {
-  "id": "7b17a220f7565198",
-  "tab": "erir",
-  "domain": "IR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "급여",
-   "단체교섭"
-  ],
-  "title": "삼성전자 제6노조도 나온다…임금교섭 구도 변화 주목",
-  "summary": "시사저널 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44WGtjdWhxT3Z1RWhQYnlUYWw1ZW9vT0F3ZkFidVFBRVRqMGpQTHEzNVlQenRGQ3BTUzF3X2hjdDRMSXdzc2lXNWZ4ZTloaV9nV0dhNW9fOWI5bHNOUjRvWUlGTEU3TjYxcl85SllvdFZJcUHSAXNBVV95cUxOOFhrY3VocU92dUVoUGJ5VGFsNWVvb09Bd2ZBYnVRQUVUajBqUExxMzVZUHp0RkNwU1Mxd19oY3Q0TEl3c3NpVzVmeGU5aGlfZ1dHYTVvXzliOWxzTlI0b1lJRkxFN042MXJfOUpZb3RWSXFB?oc=5",
-  "date": "2026-11-05T12:02:58+09:00"
- },
- {
-  "id": "9a66a444505d0e8d",
-  "tab": "talent",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "첫 일자리가 사라진 해, 1812년에도 있었다",
-  "summary": "브런치 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAxc1VLYTF5akhPSklnbnBWV05ZNVhDWFBNa196anFXWlpycGFrempKWk43YkhQMzZBb2xqM25TcUd1eElFUVhV?oc=5",
-  "date": "2026-11-05T12:00:03+09:00"
- },
- {
-  "id": "5ec0fab4083280e0",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "급여"
-  ],
-  "title": "임금 지급 지연 기업, 노동자 권익 법의 보호를 받다",
-  "summary": "Laodong.vn 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON0w1STh3Q1NPVng2V1lsY3pCcHVqdmtTQXFNbFFJNzJPUVExbVlDYXE4ZGJJVTV5ZFBqTTVBZk1hb2NyR1ZOQkhSWFYyRkQ2UjQxQ1dudFB4OWhaTUJHV05oU0MyVHBhaWZkWVRlSTByX1FjbzZLMlEtNmpBZnZwdWNDSFRoN3g0X3NWSEx3WWNucGU3SDVsb1JDSUlrVWVyWkVhTGhSNXE1bE1TclRmd1lCWUc?oc=5",
-  "date": "2026-11-05T12:00:00+09:00"
- },
- {
-  "id": "042cbc8f814f9d75",
-  "tab": "erir",
-  "domain": "IR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "급여",
-   "단체교섭"
-  ],
-  "title": "삼성전자, 여섯 번째 노조 설립 추진…동행노조 내부 갈등 속 2027년 임금교섭 변수 부상",
-  "summary": "중앙이코노미뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51N1FfUm9DQ1FCSlFOSnVZYmdYN0llX19CMUdGa0Y3b3NoanNrSUVxYW5CbWdiX3VTdi11T29tUXF0Wkc2V28wcG1mZnpHVXg1d0prZkRMZk5EUWl4N0RvaERsWUVOdTA0VEM1c0hwZ3lWdw?oc=5",
-  "date": "2026-11-05T11:43:56+09:00"
- },
- {
-  "id": "781137907f66dfbc",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": true,
-  "tags": [
-   "최저임금",
-   "급여"
-  ],
-  "title": "지역 최저임금이 월 최대 39만 VND까지 인상되었습니다.",
-  "summary": "Vietnam.vn 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZE1POHJTdXVYUnZsR1prdzkxaXMwSFNJOUpvOVpDN084aEZYOUxYY3VnOUMyakY2ZmpVY1N2SHlKNlk2bTRvWVdoU3VPZzZBSDFmb01FSVlrWEdDNm5HVndCb0Rocnp5MllEeEg1X3BibUlRMFEzZXN6OUd0akRGcU9LdlBPUkVm?oc=5",
-  "date": "2026-11-05T11:36:56+09:00"
- },
- {
-  "id": "d12ca12c5990b229",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "현대차증권, 기업 맞춤형 퇴직연금 ALM 시스템 도입…기업지원 확대",
-  "summary": "이투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42LTRWYmdhUTBhSWZRZm9GeXpYajE1U1MzdlBVSHV0SEVqZHJuY19Zc0xXdDFONGJOdkhCTVctZGEza1htdVgyZGlDa1FsOEJzbS15MTZjcXdRTEJSOVJHVVdRc2ZaZllVek1oVUp2ZW4xLUc3?oc=5",
-  "date": "2026-11-05T11:26:00+09:00"
- },
- {
-  "id": "f2870ef00b57241d",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "급여",
-   "근태"
-  ],
-  "title": "광주상의, 임금 유지하며 근로시간 줄인 기업 4곳 사례 소개",
-  "summary": "BBS불교방송 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12ODBCT1hKTmd5RkhhZk1FR3lfbUNoRllJd0R2R1JGc3RlOVY2SFowTTVYclUycUdRYVR2VTRQRW5HdEJDdngxTGV5M09Mc0czLUlqZ1VWZERZVmgwelVlM0lkWmpCbndUd200?oc=5",
-  "date": "2026-11-05T11:24:43+09:00"
- },
- {
-  "id": "828c38e65ca5414a",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "2027년 해양수산 예산안 시그니처 사업 예산 - 카드/한컷 | 멀티미디어",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44ZjEwQ0hrTFZqYUNJSkJPMUF6NXpuVWNpV0dPVDd1RVNfcFFsckJfUHdtckdKWTRIZHlfV1psVVJGRUZBZFVSNThSSWo4SnMxLUhBZG5DLUJ5d2ZEeE1zZjVOejFYek5zakZiNHNB?oc=5",
-  "date": "2026-11-05T11:16:21+09:00"
- },
- {
-  "id": "eede429f7d74c19f",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "국민주권시대를 여는 AI민주정부 - 카드/한컷 | 멀티미디어",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TWllnSzRPQUN5bHY1T1JfUF9DRlczcDZQelFwWXpVZS1TMXhKam1NM2ZaN0pId2NycHlRcGp3b1k4RDdzVVZ2NUtVZDVtc0tOZm9Da3A4akpYd0wtd2dUa2xOQl9sQlpZMGdNeGdR?oc=5",
-  "date": "2026-11-05T11:16:21+09:00"
- },
- {
-  "id": "be2c592b49a17a03",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "한글 점자 반포 100주년 기념식 - 사진 | 멀티미디어",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BTkM1OGRwa1c2cThkVzZRcWNlb2hzSm5hTExXYnRUWkxBQmhJNk41MDNuMTc2M2Vjb0lNQ053anJSWmhyUGxkb1VhSDN6X19iUTR3LWVDX3JCUzN6aFhVQzcwOHhVck93TTBFQzBFeTlCV3p2M0hMdUh3?oc=5",
-  "date": "2026-11-05T11:14:00+09:00"
- },
- {
-  "id": "09882406298761cf",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "4대보험"
-  ],
-  "title": "(설명) 매일경제, “2028년부터 26만 간병인...산재보험 안전망에 편입” 기사 관련",
-  "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fWU1XN3VQU043MUR0amRjZERSS0RBM2xWYWJFSVprLWk0OWktc3hLMGVGaWpCZHFjaHNlUkJiTVlfNEZVbDZ2cnJyYkxDTC02bWc5NDc2RXN0a29yNUFOOE1seThIcXhPQXgzMjc3OXlpc2c4bi04OA?oc=5",
-  "date": "2026-11-05T11:13:46+09:00"
- },
- {
-  "id": "da81e20f75ee7d56",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "우리아이자립펀드 신설 - 카드/한컷 | 멀티미디어",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yNFdzNmt4YW9rNzZ0WUN1Y1JJXzlsU242ZVRvWS1RczRZaDdNTU9PdnQxQTVQaEFBaHdIdFlVMXBwSkhrWnhXMEZYUVRILWpBOUxIYl9ER3hZSGVtdGl6RDRVbVladU4ybkg0QnRn?oc=5",
-  "date": "2026-11-05T11:13:31+09:00"
- },
- {
-  "id": "04b5254f1fa20f78",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "연차"
-  ],
-  "title": "연차휴가 시간단위 사용, 무엇이 가능하고 무엇을 먼저 확인하나",
-  "summary": "스페셜타임스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94ZTNYY1JpTTdLWW83cTlQd1RwUzB0ajM1T1FJamEtNU81RGQ0eG41eTJnV3FELWxrbnlnR1E3NHQ5cG9tdVRxTGNqNjNmNk9sUTV2YlNQQ1hicHpFMmgxQlJWbkpMOVdtY0pCdWgtSlh1enc?oc=5",
-  "date": "2026-11-05T11:09:10+09:00"
- },
- {
-  "id": "063aed3d88483b9a",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "현대차증권, 퇴직연금 자산부채관리 시스템 도입…중소·중견기업까지 확대",
-  "summary": "파이낸셜뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1MzhqbFd2NnpUM0VEdm1qNm1VWmJuS0d4Snl4c085UlpxZkhSSFdRVDdoWmRDWmM2M2hRc0dkdlZ2RkVVMnFBSV92bTFDUTUweS1rVnZEbS14UQ?oc=5",
-  "date": "2026-11-05T11:06:33+09:00"
- },
- {
-  "id": "390285f4c24bb5fd",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "현대차증권, DB형 퇴직연금 ALM 도입",
-  "summary": "뉴스핌 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Bcl9tM0dlLVJnN2NTNjBHYmV3a1I5R1l6S0FSZkZRSWRfaVZkR1l0bnU4MG83VmlET0lGMUpXUkYwS3RYSnFETkRzYU5HQ2pBakM4ak1vcXdXTTZR?oc=5",
-  "date": "2026-11-05T11:06:00+09:00"
- },
- {
-  "id": "5f3ff63d7f654036",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "고용노동부와 손잡고 ‘일하는 방식 혁신’ 이끄는 광주상공회의소",
-  "summary": "서울경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtNFYxZmVIZVZyQTBDeXhqRko0NUFyQmZhZkptcG80amt0WTVFOGhQWlFCdW8xcnB5QUF6TWdrOUM1RTFXcW9WaVE4NlFKSTluc3fSAVNBVV95cUxOMkI1bE4yUGVNWGVKT1JJbXVIUGEwUkZFd2EySkI3Z1BDSUlLTk5faWJzc3hsc1ZTall6VU94TzFFU0VKNzE1X19pWFBxNXpSMTV0cw?oc=5",
-  "date": "2026-11-05T11:02:00+09:00"
- },
- {
-  "id": "b44bea04455993a5",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "권대영 1차관, 「기업활력 제고 TF」 첫 회의 개최",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQUVhdF9tMUtlWHpmTHdibWI5aE5XRDVfSjJGLU16TWpxZUxJNFhHakJ1LWxGbU4tUkZvdG9EdXk1SXZaQVp6OFJaUXJnZUEtRFQyNTJGTlRibWlBX2JnRUh5NEJCVVBKcjFTdk5fMXZMMDd0OC1Uck5JMWZ0LWd2cXhKeUVYaFBRUnc3UlNfZlRzc1RaZXROaHctbjlZSHQxRjJGRlM1NDVaZ1Z0SGJjUnNQT2dyT3kxNmdKVmM0Qm5aVkgwQXhEcU9YWk83RW83clBoeTlUb3pZRm9xRVJKWW1mSFVqbFdkTXZPLU9ZYlNIN0wyYllJRnRMekFVeUMwQWxXRnFQYzdzUzlvN1kwX2pB?oc=5",
-  "date": "2026-11-05T11:00:00+09:00"
- },
- {
-  "id": "ad009eaa3d2f8110",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "급여"
-  ],
-  "title": "포괄임금제라 야근수당 없다는데, 정말 못 받나요?",
-  "summary": "OhmyNews 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ycDlRM3NsampvUlBya2U5cGR3QnAxR2xGUEM2V3VzN055QVZPQXNMRmduU2JQNUEyTFpTTl9uRUhDOTJBT0pGUDJXbXFRUmdyUXVpNGNYcGxRQ1lGdDBFU3VQOGQwRjBub0lqUHgycjdyaXhGWTFj?oc=5",
-  "date": "2026-11-05T11:00:00+09:00"
- },
- {
-  "id": "6bd6fbfda4425b1c",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "[증권사 퇴직연금] 아이엠證, IRP 원리금비보장형에서 돋보인 경쟁력",
-  "summary": "www.numbers.co.kr 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UMnJET3FudnZxYXQxOW1UaXlBTjVoM1JlNV9NeXVhaUpSY2s0LWJtd2V2TkQ2OUoxZ1RpLW9jWEhLUGNUTjdKb3JZTUU4VlVYX0VCYVB5WTN4djlkUG96NjRsdXpPREFlY1Rn?oc=5",
-  "date": "2026-11-05T10:57:43+09:00"
- },
- {
-  "id": "f13a42baf0417c56",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "현대차증권, 퇴직연금 ALM 시스템 도입…DB 컨설팅 중소·중견기업 확대",
-  "summary": "인포스탁데일리 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03MkxmM1U2aHpwMjVvaDdYYUFkM2Z4VHdCUDhIOHZZb3dVbzNSNEJZZnlkR2FtSHlsUnozeE5hTTVkdUl3NHZGTWVORUxhYlg4bVFxWTE4cy14WFQ3eHdNQXFiWjBKZ0FOXzZLckV6Si1faHFhR3c?oc=5",
-  "date": "2026-11-05T10:57:38+09:00"
- },
- {
-  "id": "a54a3bdcd01b9071",
-  "tab": "talent",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "삼성전자·SK닉스, 일본서 반도체 핵심인재 확보전…패키징·HBM 기술력 강화",
-  "summary": "서울이코노미뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lWUFjb050M0FnYWN6MmVTZ203U2NZNjdfV3hNaFZmMlQzUU0yNmN3RTA0bDUwQ0p5WmtsTWo1UFpfNXU0c2tGc3o4RjBXNG0wMnhtNVZuSy1hMmxGUnRLQnB3VjNJYmwyb25tMk13?oc=5",
-  "date": "2026-11-05T10:54:36+09:00"
- },
- {
-  "id": "01c35dc133650798",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "현대차증권, DB형 퇴직연금 ALM 시스템 도입…기업 부채관리 지원",
-  "summary": "글로벌이코노믹 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSW41aE1UN3lCdlJEVUtkSVdUVHVnN01HVDBPQ2s2c2dxdlhDbll6OTdLa0xVcGJMdVYzWGt4WmhRRnhuTVhmM08taFFwYWJMU3o0MUJPWFA0eWpCOTgwbVlsTW0wNlAwWC1hN3EybXVEaWxGWmFSSFZoQmRrTWY5TzNjYnZaaVdJ?oc=5",
-  "date": "2026-11-05T10:53:35+09:00"
- },
- {
-  "id": "3d6d25812a17f27b",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "삼성자산운용, 연말 연금계좌 ETF 제안…초보엔 TDF·대표지수형엔 美 ETF",
-  "summary": "비욘드포스트 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0Tlc3MGQtR1h5Z1lFZW9iVmxpZlBsWkloTVlmSUtUczNhWWNLeFNMc1hIcFNKaGtHZ0RDTjRLcnZjV0IwOHB3Q1RvYVM3bjdKTUptSzVqUGNvSXdzRmV5SGQ0eUNWX2Z0UDBlWnZUWDE4Q3BfT1ZQRUtvMDA?oc=5",
-  "date": "2026-11-05T10:52:02+09:00"
- },
- {
-  "id": "59cef21c91eeb220",
-  "tab": "erir",
-  "domain": "IR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "급여",
-   "단체교섭"
-  ],
-  "title": "삼성전자 제6노조 설립 추진…내년 임금교섭 변수로",
-  "summary": "글로벌이코노믹 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmRoZ19OYV9Mdm4xaFpUVHhXVnhZMDRxZlVsNFZaLUhuQUpVRDRwbk1UeWVnTndKZkVSYTFhbngwbFdudFNpVGdiM3oxVWl1aFU1S0NPN2tubVRic09uWGVSMUNMRlcwX2d0SWEweXZTdUJxTWpwTWpkMlRpdlJ4ZmtVMGpKUQ?oc=5",
-  "date": "2026-11-05T10:51:13+09:00"
- },
- {
-  "id": "529d3dd6ffa28a58",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "광주상의, '워라밸+4.5 경영혁신 포럼' 성료…일·생활 균형 문화 확산",
-  "summary": "전자신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hLXU1MUdzMk1xVjdyaEIzVXlvYUpjV1V6a0hLRVNPSmQzVzJUbUlQV2drdmVlRkIta1BiWHMzMVoxMEg2ZFhfMUVRSUJtUQ?oc=5",
-  "date": "2026-11-05T10:45:40+09:00"
- },
- {
-  "id": "571beb57be557390",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "명장의 손끝에서 도제학생의 꿈이 자란다!",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXY2SWEtVEdvRktRdVYyYmRHQktSOFBMV3UxQzdaWElTUVNfSUJYZHBUb0Z5QUtEbzAzeXhDUlB4T0puMWx1UkpyWkJJdDN1LS1DYkZDT05sMk00QkNWWDBhdk9xYTFIQTRRanZTU2VCcXBXaXJvcjhKRjJWUjRWSDZVMm0ybWVRcG5VanVyWHpjdw?oc=5",
-  "date": "2026-11-05T10:43:02+09:00"
- },
- {
-  "id": "5975acf0e6c86d19",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "성과관리"
-  ],
-  "title": "사회적기업의 성과와 새로운 도전, ‘밸류업 데이’에서 만나다",
-  "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wZzJ5dlJxVXd3M0FZMzk3aEFGbmZRS08tQXdpN0NUZUc0UURvX1NZNEdRdmhUemE1Um9OemxLY1A1QTlQTzR4NXFaMlVwdDJmdU1NVXJaak1lZF9MRXcxeXlNY1pLTGZQVGdGX3pRSHZaR0ZCTExN?oc=5",
-  "date": "2026-11-05T10:42:25+09:00"
- },
- {
-  "id": "9045065e9134846e",
-  "tab": "erir",
-  "domain": "IR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "급여",
-   "단체교섭"
-  ],
-  "title": "삼성전자 제6노조 설립 추진…임금교섭 구도 변화 주목",
-  "summary": "세계일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42ZkdNU0RiSlFLYnI2bTZyUzFPSFhGbWRBNGxKTnE4UEl0cU01azU1MjQxNV91ZkowQWRDN0c0blJzbVJGVXNQX2lPS3lZLTg5X3Ffd0xBeTPSAVRBVV95cUxOYkE2bkk0d1M0djc1cHEyVGpsc2FqNFptQVpmVzM5ZWxCNHFub0RPdnJaZHI3QWpfQ0x5V2RfS2FjUVR2eHNBeVdwdUVQLUJQbmc1N0M?oc=5",
-  "date": "2026-11-05T10:40:57+09:00"
- },
- {
-  "id": "f575fed5169ab700",
-  "tab": "erir",
-  "domain": "ER",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "노동위원회"
-  ],
-  "title": "힌두교도에게 '소 정육' 시키다 해고한 업체, '부당해고' 판정",
-  "summary": "OhmyNews 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rb0ZyYzJDdXZ2TGVwQ0txdXo1MDJwc3hIanVOQ3N4OUdLMGtudnF5cFlJZnB1NHA1eVlDanFUX0k5c2pZOFM0UFBIaE1EQkY4d2lOZFl2WmJzYnVRczVrQUpuMlZOb3AxUXVILWltX19zLXlFR2Rv?oc=5",
-  "date": "2026-11-05T10:33:00+09:00"
- },
- {
-  "id": "3b75f18982bbad9a",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "삼성자산운용, 연말 연금 투자용 KODEX ETF 6종 제안",
-  "summary": "매일일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWWxXaGc2QnVoaURaeDRiVE4xZHlZaDJzdVc2V0s1VllIVExXX0YtNFVpdXhjY18zTXpJdEZjVjFyTkpLVW4tcDd1RGVqWTVMN0lDWjAwTGZELUdFTUkxemhNaVI?oc=5",
-  "date": "2026-11-05T10:32:47+09:00"
- },
- {
-  "id": "79cd722b186d1088",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "광주상의, 워라밸+4.5 경영혁신 포럼…기업 사례 공유",
-  "summary": "연합뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xeUxnNngtQkVOZWs5MHNZMkV0XzM3aWoxTVgzSEpuOWNJaHY5U1NWWGVtNkVkZTJ0SVJocWNLUkpHZnVMSzNWMnd6Z0k1U1RCX3g2VUpsaDg2UXlnazdnRdIBYEFVX3lxTE4xeUxnNngtQkVOZWs5MHNZMkV0XzM3aWoxTVgzSEpuOWNJaHY5U1NWWGVtNkVkZTJ0SVJocWNLUkpHZnVMSzNWMnd6Z0k1U1RCX3g2VUpsaDg2UXlnazdnRQ?oc=5",
-  "date": "2026-11-05T10:31:19+09:00"
- },
- {
-  "id": "16efc7848a13065a",
-  "tab": "erir",
-  "domain": "ER",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "성과관리"
-  ],
-  "title": "정동수 강원도의원 “직장 내 괴롭힘 대응체계 마련하고 다면평가 방식 개선해야”",
-  "summary": "로컬세계 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ORVpEMmo5S21iSFYwM3VlakFDOVNaeVhCUXQzb09wcGFFdjZyNVJkZjBsV1lLNFNySDlEblBPbnEwTHFxWERFeGRxdVM2TGRXWHB2SVUyaGzSAVhBVV95cUxPTkVaRDJqOUttYkhWMDN1ZWpBQzlTWnlYQlF0M29PcHBhRXY2cjVSZGYwbFdZSzRTckg5RG5QT25xMExxcVhERXhkcXVTNkxkV1hwdklVMmhs?oc=5",
-  "date": "2026-11-05T10:21:43+09:00"
- },
- {
-  "id": "40ec91409392b14e",
-  "tab": "hrbp",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "성과관리"
-  ],
-  "title": "‘억대 성과급 매직’ 취준생 선호 기업…SK, 1년 새 2배 껑충",
-  "summary": "국민일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fNnJqUU4xbFB3T2ltMlAzdlFINUxKUWlERVpOVUZldDBOYXE2azVyUVgxYnBJTU9TOVUyOUhOMkR3ZjNIY2hwYVR0ajd2dTY3Z0xVaFpaYUU?oc=5",
-  "date": "2026-11-05T10:11:23+09:00"
- },
- {
-  "id": "436b02dfca01999f",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "2025년 호스피스 신규 이용 환자 26,020명으로 전년 대비 1,662명 증가",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdm9OVWQzbXNRTFNjd213NlJUbWFJbF9DZ21CQXA4SmlONnVsU0ltMWZyYTdISEQtRGF5T1EzOFZVbU5kWDZrU2thekFTbXp6ZmZfN2lDN005Ry1kVXdPeDdIOE1yMGFsLUNNXzhiUGFhTkVlUXRPVUppYXdwTndOcm9PQUxhWE1TUWZCeExlM3J1dDdXcFQ4T3ZZeXl6RTViem1WNWhySzhBQjh0SzNyc2tndFNrUkZCSHlkdHQ3T3czR3N2Y2l0OGpOalBFOFJvUkdEQ2VNNmdpQVFKTVZybW9jR0h6cXB0Y0NBeXhuOFYxTXVVZXVFUmlVQ3FxN1ZLdTVEUEE4MUtEZWdvME90T0JB?oc=5",
-  "date": "2026-11-05T10:10:21+09:00"
- },
- {
-  "id": "e19fc2036fd16d83",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "삼성자산운용, 연금시즌 맞춤형 KODEX ETF 추천 라인업 제안",
-  "summary": "일간투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ySHIyeGtiNmttLWNMV2NvMWdsNE9iWDN0UmQ5eGZRVXhmOW5qdXl0R3EwY1BGVmZhUEVGVjQtdkNmX3NyeWVDZzI0NVlpb3VnRnNiM0ZIaTkyN29QY1hjUHNabTdhX2wyMlNz?oc=5",
-  "date": "2026-11-05T10:07:43+09:00"
- },
- {
-  "id": "8d11a5218ab45ed8",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "삼성자산운용, 연금시즌 투자자 성향에 따른 KODEX ETF 추천",
-  "summary": "뉴스핌 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRZjhVZ2ZGUFVQelRUeE5ydXF3YlVPRHV5STZhUzNZRzhnRm9jajAwUXVSVUNNTmhjRlZHdTFHY3JIMVdtQTNDS3k0MEgzZUpHRG91SlBRRGlCQXNh?oc=5",
-  "date": "2026-11-05T10:05:00+09:00"
- },
- {
-  "id": "68e0fac66872f1da",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "mw",
-  "kind": "news",
-  "urgent": true,
-  "tags": [
-   "급여"
-  ],
-  "title": "방글라데시 의류노동자, 닷새째 임금인상 요구 대규모 시위",
-  "summary": "연합뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hN1JOcDc5Nmt3S0RTTHFuNlZ0Y2toM1JDa1JCeEYxRjI4YUxwSnByOUlhd3ExVlNJdTJwUlRZQzF1M1hIWkdzTEhMcWoxM1VtbEs1OGtMeTdtUTDSAWBBVV95cUxNNGI4VUVCbWJ3ejFFZmFNRURuN1pLM1R1bkdxbDhrN3I0bndEYWM4TFpKZEIwdFIteFVHM2pIdWlyZ21adTdkLWdNMjgzcHV1bk9BU1dRV1Brd1ZHSFZ4Zno?oc=5",
-  "date": "2026-11-05T10:00:48+09:00"
- },
- {
-  "id": "7459648f6e8c9e9a",
-  "tab": "erir",
-  "domain": "ER",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "“예전엔 다 이랬어”... 공무원 직장 내 괴롭힘, 안일한 인식이 징계 부른다 [문윤식 변호사 칼럼]",
-  "summary": "미디어파인 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yaDVyQklkLXgxbTJvNVE1TzlEUkppa1dRMFBBbGlJdjQxQlNpSmgxZFQyVkR1WDF3S2RrZDM5OFdTRGhhbTFUMnJ6T0tvMzJJRzlTa0tfTVZPaDlhUFFTSjRCUnNpN2xRRXVxS3ZB?oc=5",
-  "date": "2026-11-05T09:59:50+09:00"
- },
- {
-  "id": "43c82f6bd0f63822",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "핀트, 연말 맞이 IRP 입금 이벤트…최대 50만원 상품권",
-  "summary": "파이낸셜뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9scTZPemdqdHlvNnozR09ZOVkyeTBoTFA5Vzk1SzVsOE1QSXA4T3NTU3haX3hWbmY4ZERkZkc0RGEyV1A4Q2dkc0dwUmQyUzdYRG1ibUpPWUN5dw?oc=5",
-  "date": "2026-11-05T09:58:03+09:00"
- },
- {
-  "id": "c1089e6981371c2a",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "삼성자산운용, 연말 연금 투자자에 KODEX ETF 추천",
-  "summary": "브릿지경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VRnZqalkzWEF0YWhLNVlaOWx4dUd4ZVlDMzhuemlpbVZvY2FUTC00eklsMVAxRndwVEU5VGdqbnFGNTFycV9JOTRkemdGNnJCRmpDWkNrMXM0dw?oc=5",
-  "date": "2026-11-05T09:38:00+09:00"
- },
- {
-  "id": "ab33933580cac0f0",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "성과관리"
-  ],
-  "title": "'전국 병원체 감시기관 한자리에 모인다' 감염병 대응 성과와 개선 방안 논의(11.5.목)",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVJHdjVVVnVLMXlvVEhDNkNJeDk4Vk9HQXM0UWhzazJIcngzazc4cVNrVlRzYWJRZ3A2MHA0MDAtVmF0cllFNVdmaDJPcU5RRko0bU9aclhRc053OUFFZ2FHNS1pelIyTlZjemptNmpXRnFlWHIwYk10cndWMDczV0ViTHd4bUFESUNv?oc=5",
-  "date": "2026-11-05T09:30:00+09:00"
- },
- {
-  "id": "ca93ddbddae1942d",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "IRP에 퇴직금 들어왔다면? 목돈 운용 전 확인해 보세요",
-  "summary": "KB Think 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HU1JaX3pmZk5XLXl3Y0xxZGFLX2tFTnRxMzlRSXh0WExENEp1eGZEN2wtSGp6QzdFR01saktxNlE1eWlpSzUzNTdpWHFONEc1anRlcUp4OFBxZlJaYkFJeEg0RzlDQWl5aGgwVk1UbEtHZWNOSlE?oc=5",
-  "date": "2026-11-05T09:30:00+09:00"
- },
- {
-  "id": "015eb5f7170d3779",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "급여",
-   "근태"
-  ],
-  "title": "장시간 노동 감독 100곳 시작…임금명세서서 연장근로 시간·수당 대조",
-  "summary": "https://www.diarypoint.com/ 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SUVliTk1sRWVSVU1DY3pXV1N1MTA0YmlaNjE5d0luanFOT0xBbHFaSmdZMEtrZlkzZXBmaFNYUFBfaFZEZm1JTmhnenNKeGlRZ2pDZ1lfZXF6ajlidVRKYk16N1k2a29IaG84?oc=5",
-  "date": "2026-11-05T09:29:00+09:00"
- },
- {
-  "id": "0ff1c36c50d125bf",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "mw",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "“지원 아닌 권리 필요”…특고·플랫폼 노동자들 정부 정책 비판",
-  "summary": "참세상 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5uaWNueUtsT0ZDOVBMVndlTTlkWXpZcW5BVEMzbTFiZ1B4U2lRRnR6UWtFaDl6ZTA4RVVDNDNMSVZMQQ?oc=5",
-  "date": "2026-11-05T09:27:23+09:00"
- },
- {
-  "id": "7426033a7065860c",
-  "tab": "talent",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "채용시장"
-  ],
-  "title": "인천 연수구 노인 기관, 채용 과정서 법령·지침 ‘무시’",
-  "summary": "일간경기 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBadTR6emFfNHctVWZ6cXNITzdQZG56OV9acG5BcVUtM1c4N1l2NGluclhvMjdnUWRDcTBXM0VBT0RWZzFjZVFqNHNRc09IaHFqMnh1aTRDeXpFYmJhQVhMUmkwOHBLeVZW?oc=5",
-  "date": "2026-11-05T09:25:45+09:00"
- },
- {
-  "id": "c4d7aee61121a541",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "한화금융 4개사, ‘퇴직연금 2030+’ 비전 선포",
-  "summary": "핀포인트뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFMEtQMkptSC1jejNQdUkzSUt5VW5yZEZNMEIxaS13ZWlhTFBEWmU0eFdTSk5JUGFNeE9NMTlsMFBSS0FfYXhENVQ0TlpUU3poX1kydW5hV3ZPX0Z1TmowNDZpZVotb1V5WkN6VVZmZGszenPSAXdBVV95cUxPSGR4U2dURk9yVnF2N1pDOXZLSjl0RWE4WUJEVFlvekhoQjROZG5NQnUxOVYwUmMwbnNXeGR5UVV0Tzh4VFhXbTkzd2xsb1B2TW5QUUFHeWNYYk83M2ttc0V3Y3FtcjlUYTljOERLS19xNjZmZW8xVQ?oc=5",
-  "date": "2026-11-05T09:24:48+09:00"
- },
- {
-  "id": "bd95f5e584d2c8b9",
-  "tab": "erir",
-  "domain": "ER",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "근태",
-   "판례"
-  ],
-  "title": "[예규·판례] 행법 “근태 문제 없는데 닦달하는 상사...‘직장 내 괴롭힘' 감봉 적법\"",
-  "summary": "조세금융신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiVTctczNOc09uZ01yYXBpYTlUTzFMZjlnMlZxaTg4WWllNjZvenRWeXRXajktWmRHd0dEMUNfcmlJZG5OWmY2clQ4MG8tVDdPQWJyZlZ3ZzVQeGFZRFd6TmlwTQ?oc=5",
-  "date": "2026-11-05T09:17:15+09:00"
- },
- {
-  "id": "92a571144373f5b9",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "퇴직연금 기금형 도입 추진…무엇이 달라지나",
-  "summary": "뉴스앤넷 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zX3YzSmQ0NGdCWUtPVVR2cncyMy1PVGNoakcyUnhNbk5fSkhiR1BleUR0WXhVQjRIcHFSTmhrZVVGb1I1aUlGbkFYOVR3Nm1DeF9IUGtUbmtBam14UXdOVURiTHQ2Nm9jclE?oc=5",
-  "date": "2026-11-05T09:16:25+09:00"
- },
- {
-  "id": "5ef86b5fc8649a66",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "\"연말 세액공제 막차\"…삼성자산운용, 맞춤형 KODEX ETF 추천",
-  "summary": "글로벌에픽 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtbjY3Nk44MG4yc0VZT2FIcnhoZVg0cDA2aWl0UEdCcHZBaEhGTFhJTjkyZjBtZXJIVUxzUlR4alFBZzdmRmkxWGhZdmUtSTFPZ3dvNFVPbEgzYk5KUlk3b2ljdlRBRE8zNXFzZTcxZ2hLQTZ0cW1NLXZISVc?oc=5",
-  "date": "2026-11-05T09:15:20+09:00"
- },
- {
-  "id": "30a489a141a745e5",
-  "tab": "erir",
-  "domain": "ER",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "폭행에도 직장 내 괴롭힘 불인정...노동부 뒤늦게 조사",
-  "summary": "KBC광주방송 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zOWt5Mk1XbHNfQi16STRmRl8wV20zTWtkcUZCRGJ2OXltYngtR2RkYzZxTTg0dG5JYVZCR25mT0lHQlFpaEdLckRQR1JBYmFVSThBeXBCN19KRE5GRHBPYQ?oc=5",
-  "date": "2026-11-05T09:15:19+09:00"
- },
- {
-  "id": "ed34bbd393ffbed5",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "삼성운용, 투자 성향 따른 연금 시즌 KODEX ETF 추천",
-  "summary": "한국경제 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zSUg5a0dfcGZBblU0dkdaRXpGa3NBZ21wcUhTZHhXUDRPbTk4WWkteGZaN0g3YW9tSEREUGZVWDNkOHEzNl9tbWFhVHdxY180WXpwQ2JYdlFGZw?oc=5",
-  "date": "2026-11-05T09:12:28+09:00"
- },
- {
-  "id": "dde0e2c9f004488c",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "국민연금"
-  ],
-  "title": "국민연금에도 세금을 뗀다구요?ㅣ연금 로드맵 360",
-  "summary": "네이버페이 머니스토리 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QSmZlRDdqdWJCUUZJdkpLZGVYbThXTlpudTB0LUtTV0lOd05zbW45SUllVzI1ZVU3aWtRcXdLTzdacS1aSy1NelpJOFRzWkVqZFpNcmJfX0gxdWc?oc=5",
-  "date": "2026-11-05T08:59:56+09:00"
- },
- {
-  "id": "b2a1e5e1c41fb331",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "유진이엔티㈜에 대한 ㈜와이티엔 최다액 출자자 변경승인 청문일시 통지는 청문 주재자의 독립적인 결정입니다",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUHUtalQzcGJQYUNnSVRPRVNNUjR4SERhbm9YSV9XbXYwamt1UEZ2NWxTWWRuV2VlemZsZnFQSjVwRGVDcDhzeGc3clhHbUFKS3ljRTIxRXFnN1cwQkVkbEQxNndZZUdlaHlJUUxVajFJUHZOeE1IMG1sS3BxbXp1aWNTOU5wUWlFVVBhN2piNlZmWERsSzNSaFVucnBlV3JMR0dQUFYxcWhBSWlyZnB2MWRUMWExQlF3U21BdkFleHM3RUZOV1NFVEVYRDRsZktTWlQ5NHd0X3BvM3Azekt0NFdYLW1KWFNHRDNXZVZUMA?oc=5",
-  "date": "2026-11-05T08:52:00+09:00"
- },
- {
-  "id": "6da30ee4312e17ad",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "한국투자증권, 퇴직연금 운용의 우위를 실증하다... 3년간 수익률 100% 돌파",
-  "summary": "리버티코리아포스트 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56LWwtRjQxN2ZNbEZRczIydUhyVF9iSmFWN2RGMTA5Sm1OTWpRZjB0Y0RaQ0IzZDBZNm1FY0VMZ0NqUC1lX0sta1ZYUE9MUE53WkN3TmN1eWJpTjV4RXZ6eXA5MNIBZ0FVX3lxTE9ocDNDQ3V5UXdUMnR1N0JSZUsxc3VENVFQaVU4THQ4SWo3N19Jbng1bW95QUpPM2c1RHV6MHcxcFhGTk1MMHh6aXRwd1NkWE5NMWJQQ0daZms1T1ByUkFkYkNuWnJMSnM?oc=5",
-  "date": "2026-11-05T08:51:40+09:00"
- },
- {
-  "id": "3ef2e584e41672fb",
-  "tab": "hrm",
-  "domain": "IR",
-  "src": "mw",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "노조법"
-  ],
-  "title": "다낭의 남푸옥 면 노동조합은 노동 정책 감시와 조합원 확충을 연계하고 있습니다.",
-  "summary": "Vietnam.vn 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSHExTS0tUTJweVFTRmJFZHV5UEU5QjBvblRMbkQyVFozMmdnUG9qekR3b0VpNVFYUEd2R3k5UDZRMFh2ZDhmWVhJZU5tVVZ3ZVhmX2pTQXU1d0k5LWxvZDRDdzhwTnJ0WkEtNDZMcXZod0llS0JMSW9sZDRTeTVWa09iNmZFODJLcnQ5Z01fbXYwQ1lqalg5aGJKbTFiUDFkVTE0cDBjR3JhRUx6amw4TXVPUkc?oc=5",
-  "date": "2026-11-05T08:51:33+09:00"
- },
- {
-  "id": "c62e980543077e37",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": true,
-  "tags": [
-   "급여"
-  ],
-  "title": "임금이 인상되면 생활 수준도 향상되어야 한다.",
-  "summary": "Vietnam.vn 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41aW5qYWZTVVBEck1EMkpwdEM0ck5lVnRxNU0tNWpKQ0VfV0wwWks4ZEZpLVlWbTI0NldCQmZiOG1IWFpMUHRib2RVS3dGUnYtX1dCQzNHYjVzbHVVajg4ZFFTQUNGbEpHS2c?oc=5",
-  "date": "2026-11-05T08:50:43+09:00"
- },
- {
-  "id": "aa03539e4d3c2fe4",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "고위험군 소아·영유아 코로나19 국가예방접종 시작 안내(11.5.목)",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPajdOSjEwd2FrZFpYRmo0NldPeWQtUTEwREFZOHJBbkxLNXZHcXE3MkRVYkhhZ2ttT1l3d3JVWTlSWjZuMUNKRURVZ2Fack9IT2tJajNLRHY1QUNHRVVSQ0E3VlpfdEw4ekJ0RnBKcEFBeGVhVi1xckF4alJwc0pHN2Z4WlpFMGljVGsxZFd6c0w4QnVXTjJKeG53YXVvRFhxdzlwdGtPTmJEaFhyVU1haWVaSW9oRHh2em04VWJqWXJkOU5UU0JVVkdWTUFpTTI0V1RzaW12cy1qZGFhbThVMkhfd3o3NU5Ddks2c0R5MA?oc=5",
-  "date": "2026-11-05T08:50:00+09:00"
- },
- {
-  "id": "d531ba5a1aa92960",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "'대통령의 Y' 녹화 - 포토 | 멀티미디어",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNckxVX2pfTXpOOUl2ejhQWUpUTHdiRkp5bURQbXIway1Sc3RiVk5jV1lGMGM3eS1LYjAzejdXQ2VYTzFUMEY3NGNwc1JjdkhoUUlWeXAzMHVhQkNVdGNlSlBHZlhPQk1ybnhFTGxFV1hrMkJHUlNSWGtfN19NcFMzOE94aUphRkk?oc=5",
-  "date": "2026-11-05T08:42:07+09:00"
- },
- {
-  "id": "71292aff7fe8aa11",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "건보 국고지원 8년간 13조원 미달…2027년도 부족 : 건강",
-  "summary": "재경일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RMGpzMGFRb2FQWFFIekJlLUdoQ3lDbER4SFBPcVZEeVlEeldicUlWSUx2Nm1zNm9LUjBNTFZtOS1wUjV1b3NmWVoycw?oc=5",
-  "date": "2026-11-05T08:40:00+09:00"
- },
- {
-  "id": "306f3096c7e26d52",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "급여"
-  ],
-  "title": "포괄임금제라서 야근수당이 없다는데, 정말 받을 수 없나요?",
-  "summary": "충북인뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sS211bmNiMlY5ektoRFFfcmVfaUlXcTVUemRnVVZTX3EzRmxlaU9YdUZJSHlvSWVLSi1DdUVHMlQ5WXVvSmdacktVYUV2MGRiQjR6STFERHY1a2hUalZyTEgxWVdRcE5pWEZpSNIBcEFVX3lxTE1iSFpSQTNTdFNUQTU5UjZ2YnpQQzhVbFV0OFhRc2h2LUQ4SnRyT0c2aWljUkNETEFzSWw1V1VBY2s1dDB2cGN0T3NtVWJhSmJFTHFtR3Vpb29GcE9vR01iZ3NNMDFKRFpVRjJxblRnUnk?oc=5",
-  "date": "2026-11-05T08:31:10+09:00"
- },
- {
-  "id": "3fffafaf36c102a3",
-  "tab": "erir",
-  "domain": "IR",
-  "src": "google",
-  "kind": "law",
-  "urgent": false,
-  "tags": [
-   "노조법",
-   "단체교섭"
-  ],
-  "title": "HD현대중공업, 하청노조와 20년 만에 첫 단체교섭…노란봉투법 시행 후 첫발",
-  "summary": "해사신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91RUk3MnZUOUFualRpVnZ5NHpiMVl5Zy0tSzVJbHR0Q2hkU2lwZG5mQkRnNC1XdnBvT2lpd1BndGg4Ykg5V1J1YS1CWXphWmdLeW9hUm1PVjVUOTdPQXJzRnlyR2tZU0NYWU53?oc=5",
-  "date": "2026-11-05T08:26:58+09:00"
- },
- {
-  "id": "00d40dd96d0f74e4",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "건보 국고지원 8년간 13조원 미달⋯결국 가입자 부담 커지나",
-  "summary": "이투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hSHg3UFdoMVQ4ZTk3ejZxdDFjZXFyZmZrV1Vfa2ktaldwQzE2akEtRWNlZHMzU1IyaEJuSkdwMENPNGIyNVZHbmFLZDBpSnIzYTV6Uw?oc=5",
-  "date": "2026-11-05T08:07:00+09:00"
- },
- {
-  "id": "e6f273767e3b88c2",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "건강보험 국고지원금 13조 원 미달 사태 직면",
-  "summary": "미디어시시비비 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpTEw2TVlVNXRKQ1hOSm9FanRQczVWR09UbC10ZUlBUkxsa3lXRG0yQlNFUmZkWHg2bU5Wdk9aWl92eGRDdWtDckljNjdHWnBGa1NNMFV2MlpHeVM2dUdRSnlsNTc2VDktNHR3bm1OaTEwZw?oc=5",
-  "date": "2026-11-05T08:05:26+09:00"
- },
- {
-  "id": "5d4e8b59a8c12d78",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "민관이 함께 '케이-콘텐츠' 해외 침해 대응 방안 모색",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOajhwRXdaZkQwOG5QZGhNdU5rSEhhbW4ycGtfdWllMndjbXJ4ZGMycWs2dkVrTGRZdUFXUng1TDRRUmg5Wk9Jd2xOQVdSNEN4Sk50emhZNDJjM0k1RTB4UDNORnF4S0FLbHh3azZETmZicy1EZ0JGWjRFTWE4OHJhT1F1RGR1a1k4UGxDWG5XTWlzdw?oc=5",
-  "date": "2026-11-05T08:04:55+09:00"
- },
- {
-  "id": "678e87d7790abcfe",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "한-아세안, '문화 지식재산'으로 지속 가능한 문화협력 모색",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNkVlWTBxZ2MwQzBVXzNlT1VlbXRSMkFwMVh1LTAta2lDRHNIaUt4VEFzVVJlZ3RBYmRlNUhnUWtOaVBYTXI0eFEwb21Gbm1qQVRzZ1hzNXVUZ080WFMwVzA4NXdWOGwzb3lqWDFPLXNXbG1qX25hZkdmUTB4UUROUk02eWRxV3RlVlNUX1dXV3pVQQ?oc=5",
-  "date": "2026-11-05T08:04:13+09:00"
- },
- {
-  "id": "e54cdc4e1bd390c5",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "신한, '은행→증권' 퇴직연금 소개 1년새 2.3배···비결은 협업",
-  "summary": "글로벌E 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBndHpIUkFCQ1NLVW9LVkhleGtscGtpVGhicVhiUzYzYnJEQjhfdm5MOWZGd0dISngtcXlDLWp1aDA2TENwUENLQkhfMzkxTkhpSk1hRU9FUWVOX2QtOXF4RmFrSTdzdUxSdmZZ0gFvQVVfeXFMTVdPakFyUm56bmZBRzdsV1lQSDd2OXZQcXV6bFJUR1gxVzFlRFVyZHR3bkdBYlA2cHpMTUdwaDJ2OWhaMk5DMVg0Z0NVYTkySVpxdldIY3hNWTVsR1Z0Yy0xNVFLVUR3SnFtYUl4MGNZ?oc=5",
-  "date": "2026-11-05T08:00:00+09:00"
- },
- {
-  "id": "902e555873d8cbdb",
-  "tab": "erir",
-  "domain": "ER",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "etaxkorea",
-  "summary": "조세금융신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42anc2cDhrZ2dzNEFVOU9waW9OTllrQndyQVZqeFZqUXB6dV9ZRXYtTWlDalRrU0NtOE5hemxiTXJNbTIyNEhuOHNHa01mOEZoR0VISmk1dTIzc0tFT212cQ?oc=5",
-  "date": "2026-11-05T08:00:00+09:00"
- },
- {
-  "id": "144f5e0bc2fa93b9",
-  "tab": "talent",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "채용시장"
-  ],
-  "title": "서울시교육청, 2027년 3월 조리실무사 591명 수시 채용…11월 11일부터 원서 접수",
-  "summary": "한국강사신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZdFZNMThoTmNrOTFJNDU2YmJndlZoanM4WmdmSnNjQ3FKbVIwSjJwNjNVOXBZR2xCQlhOcXJ3c0FfNFN6dHRsbnJWT2FvY2xMcTZ3YlV2ZjdfUGFnYklRamplMk0tNnlDcGlVMmtXY20?oc=5",
-  "date": "2026-11-05T07:48:00+09:00"
- },
- {
-  "id": "0fbc9972e22095f4",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "[심양섭의 정론직격] 명태균은 ‘제2의 김대업’인가",
-  "summary": "펜앤마이크 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tSk9MdTRnLTkxSFlmaldrQ1YxZVBNOTA5UmR6d2o0MUIzSGJ6TkZwOC1ISGRoZGk2WHI1NEt4XzM0ajhqWVl2RERZaTEyQnhYR2JUb25yLThPOWpfcTlHWmJqaWhKV1Rma0NINEpBSdIBb0FVX3lxTE1tSk9MdTRnLTkxSFlmaldrQ1YxZVBNOTA5UmR6d2o0MUIzSGJ6TkZwOC1ISGRoZGk2WHI1NEt4XzM0ajhqWVl2RERZaTEyQnhYR2JUb25yLThPOWpfcTlHWmJqaWhKV1Rma0NINEpBSQ?oc=5",
-  "date": "2026-11-05T07:10:10+09:00"
- },
- {
-  "id": "b811dc34dc5d0293",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "서희의 지혜, 완벽한 침묵으로 다시 태어나다 - 카드/한컷 | 멀티미디어",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zNzB3WDZMVWw3V05lREF5MVg0WGNWYlluX2hsNmpLb1JtaEZSb05DUXVUa29ldUl0SGNQQ0dzdmhrLWlRQXRvZzNtSlVCM2pJLWdNLWtVQVNoeFVtQU5RZElVN3VMcEY4c3ZLUklR?oc=5",
-  "date": "2026-11-05T07:06:53+09:00"
- },
- {
-  "id": "d468be7ff1361760",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "“1등보다 꾸준한 상위권”…기관 EMP 10년 내공으로 TDF 판 흔든다",
-  "summary": "한경매거진 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSDRXaTlQMVNlS1gxQzc5TnlzVDdXY3VlQno1bnl1b3VIeHRKeW5RbnpxMTdXQmJsenI1Q3hCYkRidE5BVWlQdVp6U3U1dGFrUXVsZGMwc0dvcE5LZ0ppczNlREh3SW5V?oc=5",
-  "date": "2026-11-05T07:04:00+09:00"
- },
- {
-  "id": "0eb64d1bc5b4816c",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "\"소방의 날도, 현장 안전도 일구와 함께!\" 소방청, 카카오톡 그림말(이모티콘) 6일 배포",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2VaNDNmNVFMck9sNXlZUWhPN3c1ZDM1WUtUSVduVkx0eTFIQk95Sk5hN29ydlBkSkxMS1MtdU4weW9Lamk2X213NzYxYnU5bnUxcV9TdW1GNnJQVGR2UkFkSi0tSzVVMmxFRGNmSld0M1Q0ZmVacVFzYURXaE5JYmUtbmYyS1ZpbkV4eWoycXpXQQ?oc=5",
-  "date": "2026-11-05T07:00:00+09:00"
- },
- {
-  "id": "dc0190a8bcb658de",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "신한은행, 절세부터 자산운용까지 퇴직연금 고객 찾아가는 맞춤형 컨설팅 확대",
-  "summary": "퍼블릭타임스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0UVVlM1gxbzh6d3JBdTJsaTQzNWtGTUdBTHkzc2IyV2ZMem4wWG9CdDZQWVMtRXpHRXo0N0xtTFNtYUUtcUU0SWQzOGYyWFRLSmw1aFI0TGNyQUV4OUxUb0NScjNkOFhXM3fSAW5BVV95cUxQRVRveHp3MTVBd3VrZ0JMS2Nma0RZRGVtWTlOX1daSHRIaEs0RG52Zkh6TzJwczE1LWRsMVdZaGtoSzVJVGJBSngybVZ2M09WaTUzZktLelZZVjZWc0tWaGZJN3BNVWdNMWRLeDRMQQ?oc=5",
-  "date": "2026-11-05T07:00:00+09:00"
- },
- {
-  "id": "9d1e98b854c668bb",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "건보 국고지원 8년간 13조원 미달…내년에도 법정기준 못 채워",
-  "summary": "연합뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01MkVUV3duci1fRUIyZHc2QVY2RkZJQ1RFeElROWdfT0ZxZEkzU1ozbGRtS2JQWGxqenVHSzlCUTJ4aHdrYTl0MkwyWHRRSjhzcHg2dGM2V0NoMm_SAWBBVV95cUxNbTQwSklveU5xRUZ5bWpKZ2gwUFVjV3RzdnNrSWtocHZzbkt0LVloS21aT3pUR3hZamxkc2VybXl3WHplOE5tNlpjX0xjWjV2OWhJRFczOVZhQnl0eUFuUTg?oc=5",
-  "date": "2026-11-05T06:11:01+09:00"
- },
- {
-  "id": "668c086e19da803a",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "연말정산"
-  ],
-  "title": "[알기 쉬운 생활금융⑪] 따로 사는 부모님, 연말정산에 올려도 될까?",
-  "summary": "이투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ReGZiQU0xaGk0aC0zSHJMRHJCcDJMb3RoS0hQV2tPWGdrYTk3aTdJUE5tdHUydmdBR041NTR1VnBwNXBKczVHTkdsNTdqZUMtQVJwajM0bEtpdw?oc=5",
-  "date": "2026-11-05T06:00:00+09:00"
- },
- {
-  "id": "aaa01599b6d7b1b5",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "돈 걱정 없는 노후 3·6·9·18 법칙 기억하라",
-  "summary": "조선일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQakpyYkJyT0dRenR1bXhmNEpndkZTSzhRbVVRUUhnSEJHSTRKSjAxRUdmZXdFOEJaZlV4TWVmby0xUENLRFFzcXp0ZlA0cmJ4UUh1WDI2RmVLckJNc0xqaFY2Nk9ueWJUSFk4dFFZRUJHRlQ1WWVma2lZMkhBc1NBeQ?oc=5",
-  "date": "2026-11-05T05:41:03+09:00"
- },
- {
-  "id": "4ed23c42dde28583",
-  "tab": "talent",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "소부장 협력 넘어 인재 확보까지…삼전·닉스, 日서 R&D 역량 키운다",
-  "summary": "뉴시스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54eGVTSF9BcWMyZGlGVlUwOXJCY0ktZlRYSUxyclBsS1EtMjktYUNjNmdRMVVXc1F2SlRjM2txNmszZnVLUHJSN011SUxPQzFnYzhiSmV0SjJ4QlBoVXJtX3Y3NUYtYUZaTXRuZlRROGVSU3pyUXFwSNIBeEFVX3lxTE54eGVTSF9BcWMyZGlGVlUwOXJCY0ktZlRYSUxyclBsS1EtMjktYUNjNmdRMVVXc1F2SlRjM2txNmszZnVLUHJSN011SUxPQzFnYzhiSmV0SjJ4QlBoVXJtX3Y3NUYtYUZaTXRuZlRROGVSU3pyUXFwSA?oc=5",
-  "date": "2026-11-05T05:38:24+09:00"
- },
- {
-  "id": "d12793bdd9405990",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "[N2 포커스] 키움증권, 리테일서 다진 신뢰로 승부…발행어음·연금·IB 성장 가속",
-  "summary": "뉴스투데이 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtbUlOWVRwZzVOUkhOV2tPRzBic3l1VE85Z0JkaF81RVhJQzBrZXdrUEhLVGM3M3JTUDhhUmd1Wm1jZ0RyOFFfTmxTN1hLNzNIVmpOcnA2WGhqNjZTd3c?oc=5",
-  "date": "2026-11-05T05:08:00+09:00"
- },
- {
-  "id": "7b06222302d1fdc8",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "[오승호 칼럼] 국회연금특위는 해 넘기기 전에 연금 구조 개혁안 내놓아야",
-  "summary": "디지털데일리 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LTGhwSVh2WWhzbUpXdDF1X1BfZC1CZXpoQUFUQTcxZkVtQkNJUVNuU1BMdkE1UW9ITjlFMVVhRnlBRUJQa0liUUJON1g5YU9pQWV0NnZUcUpQV3JmcEgyNFoxXzc?oc=5",
-  "date": "2026-11-05T05:00:00+09:00"
- },
- {
-  "id": "268fcdaf50d4dbea",
-  "tab": "talent",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "“상금 8000만원에 입사 기회까지” 사람 안 뽑아 난리인데…새 ‘취업 통로’ 떴다",
-  "summary": "헤럴드경제 미주판 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YOGZkZXZfdXdpanJ6NXRUd3ZqZzR1bnFMVE9xQzRfNmpQeHNURVpTT0U1eUNyTWoxZnl1NVRld2l2cGc4SnF2RWxoNDJVVEozZjNzeDJtdUpRV1Z5Q2hPYg?oc=5",
-  "date": "2026-11-05T04:40:00+09:00"
- },
- {
-  "id": "1e87f4783a6173f7",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "트럼프 \"미국 증시, 2년도 안 돼 91번째 사상 최고치…퇴직연금도 급증\"",
-  "summary": "블루밍비트 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oWFppVjhnSTVkUzk0MnBNUmV6SGJaM0dJaC1haENfMFU2NjhEN3Ytd1VOODJvQzd0MXFJQjd1TDlSZ1RrZ2xlTHJxTTVqZHBX?oc=5",
-  "date": "2026-11-05T02:49:52+09:00"
- },
- {
-  "id": "3cbc91c1653f8789",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "국민연금",
-   "퇴직금"
-  ],
-  "title": "경쟁자는 싫다?⋯ 금융권·국민연금 550조 퇴직연금 쟁탈전",
-  "summary": "국민일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JbmY2bGNodWxoMFRBTGhWNFZadEJnRFk5OHRUQ1RtT3JmZ0phVXZSLUl5Y1NQdDFQWjJhejBLaGNmMC1kdmZCaHh0em80OTdqVHdyZ21jSks?oc=5",
-  "date": "2026-11-05T02:14:00+09:00"
- },
- {
-  "id": "974c5d55a39c9cbd",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "mw",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "급여"
-  ],
-  "title": "생활임금 도입 기초지자체 ‘대구·경북·경남’만 0곳",
-  "summary": "뉴스민 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiYzNFVnJsYjhWdHFuaHNPdjVHRV9ReE9rSVVxNXdFUnJOa3l1TnNwaGt1bTNzdzBZLTJURVdTUjFHQ0J1ZGNSTmI4dDBVZG8?oc=5",
-  "date": "2026-11-05T00:44:50+09:00"
- },
- {
-  "id": "976ba3326c935fc2",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "‘04년 2월",
-  "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVFVSFQ2cXowNVdvU2ZiczR6ZlNSbERBaWJWY20wdmcyMkU5V2ZmZG15LUh6ejJYUFBDN0I2cDdFS3F3UWhMU3pJeGNPdDg4bG9ySjlKc2s3Zkt4ZWloOGtPTWxDYTYwNnFoUHFPa3kxZjhZeVgzNDZoVzZLRzlNTGctQ0N0TVhOaUFoN09rT29DSzZ1NTc3NEo5dTl0M2IzcEhTZ3RTRU9BcW5iZE1NekJkVGVfZw?oc=5",
-  "date": "2026-11-05T00:42:37+09:00"
- },
- {
-  "id": "b8093facfead69ce",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "구글이 자발적 퇴직 프로그램을 5개국으로 확대합니다.",
-  "summary": "Vietnam.vn 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb29iUVNMZGdyUXRxWHRBMHljOHg2R1N6T3k5VWJ4NlN5a3Jmc3BQaGYyQlhWa0tqb0dHdE1CY09keW4waE9sNDhlYUhPYnNNWndMbExlZUh5VDZBRUgyeTRsYURRTFdjTjltNV96bms1MDJZalZJRmJybFg1bWFpRURrU3JUTktyZmVYdHdCbmxnUQ?oc=5",
-  "date": "2026-11-05T00:32:37+09:00"
- },
- {
-  "id": "21ac396995168a98",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "‘노사정 합의’ 했다지만⋯ 퇴직연금 개편, 가입자 의견은 어디로",
-  "summary": "국민일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jTm9peG0wTmF2d2psOEVoeTR0VTZpZDR4MGljaXpvUWV1cVZhaEJxelRCQnQ3bGdka1JhNkNJd0JJbVZna0R3eTc4RXQtRlkxVkxSTER6eGI?oc=5",
-  "date": "2026-11-05T00:23:00+09:00"
- },
- {
-  "id": "0631fc237f1c8e02",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "성과관리"
-  ],
-  "title": "내년도 공직적격성평가·국가공무원 시험 일정 발표",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUGdSV1hfZFN4anc4S1pFUjJLVW1MaHNSS0NGekl4Ml84c1ZvNUduMmF0LTN1aFlVbGZtTDlMQlEtSmhwaEotOWZsaW1zSVhZcl9RUnRVcjh1WHlKMjVOVlZTa0VXbUJESTVFck5JampNYnZBdjcwYTU5UGpoQUlLeVhwcm9naTFqeVZrM25HdU1NdHNp?oc=5",
-  "date": "2026-11-05T00:00:00+09:00"
- },
- {
-  "id": "d4c0a274172d2b5d",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "같이 발굴한 신라의 역사, 전시로 함께 나누다",
-  "summary": "대한민국 정책브리핑 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbnlHdVhKbkxoSDgtVHBXa2ZwT1VsalMzSXFtT0RKVGozRnVJcmt1aUV1ZU9hdmhKak53Rlhldk9vcWxTZ2x0T1diZzBoblFxZ251VmJtMnBvdUV5a0N5dGdkLS1aMzdyMXlPT0VYUEYtYVdy?oc=5",
-  "date": "2026-11-04T23:47:04+09:00"
- },
- {
-  "id": "d9804faecaf393a6",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "근태"
-  ],
-  "title": "대전 노사민정협의회, 기업 5곳 찾아 근로시간 단축 논의",
-  "summary": "타임뉴스 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81U1V2ems4WTBpMDdBWWx6c0R3UDY0bG44SGFlR0NqQ3REeV9JbGFUTWJ6TUlham8zZHZtNFhkNWM0WkZWYy1OaGJnOHE0ZVVXOWJGUA?oc=5",
-  "date": "2026-11-04T22:41:57+09:00"
- },
- {
-  "id": "c6f0cf8f6dd2a650",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "mw",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "최저임금",
-   "급여"
-  ],
-  "title": "대리운전노조: “밤새 일해도 최저임금도 못 받는 현실을 바꾸자”",
-  "summary": "노동자 연대 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5HQWZHZWc4Q3AtWmVXSzdJRGVXaVNFRE9ZOUx2NER0OTJNanhIeXdja056bllNcFB2Yy1XRWFDMVhuLU9p?oc=5",
-  "date": "2026-11-04T22:39:30+09:00"
- },
- {
-  "id": "7ed0172f4a0a6f46",
-  "tab": "talent",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "김해시복지재단, '지방공공기관 발전 유공' 장관표창 수상",
-  "summary": "한국뉴스통신 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaamV4VnhCWTh3RjFBeGZza1EzQ3pYNm0ydkpFbEVrMFpCbTJFLVNOanF2bzQ3VHBHaUJDLS1BSU5NSW9VU0lDU0l3TlZISTlZZnVUdEVlSGxfQnJFdFJFdlBZZm9jalFV?oc=5",
-  "date": "2026-11-04T22:32:28+09:00"
- },
- {
-  "id": "d5a10706eb513f85",
-  "tab": "erir",
-  "domain": "IR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "단체교섭"
-  ],
-  "title": "HD현대중공업, 사내하청 노조와 첫 단체교섭 상견례",
-  "summary": "뉴스1 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uZzdDRkdOdm1oZUthUjczSEVxUXA1TlAtcFVwMWVUcEstODJCR1VfMWwxSkdTTHBQWWd2RUVJRjg1bXZ2QVFVRW8yNWNEOEU5YlE?oc=5",
-  "date": "2026-11-04T22:31:48+09:00"
- },
- {
-  "id": "014596db17943ed0",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "퇴직금"
-  ],
-  "title": "부산사회서비스원 퇴직연금 초과 적립·연말 추경 논란",
-  "summary": "중도일보 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xeVI2STZWMlljT29Udjh6TEdjeE1ZYy1sbE1kLVJOUDFyeThONFVfX0UydEpNbGlIbDBlV214akctSXRLZlBfYVZBczdGZjB5OUFsa1pObklsam9VVlcxdGVGcy1UYkRxdGZ4SQ?oc=5",
-  "date": "2026-11-04T22:20:45+09:00"
- },
- {
-  "id": "b5834101afd7dcab",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "최저임금",
-   "급여"
-  ],
-  "title": "CPS 분석: 최저임금 근로자 고용 비용, 2027년 4월까지 4,462파운드 급증 - 뉴스 및 통계",
-  "summary": "IndexBox 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFdxb0Nwc1hTLTlvX3BOWklleDdkZzJQSzE4SGZCc3RsWnROeDUyNXItSFE5SWltSFBhQ2t1aXl1V294TWFOc0pJTG04YUxBRV9JYUV2NndSNEZJR3MwWUZZM05CRjA2NWlUaG5iMExvS1R5RGxhNklScnVlVjJxX3lSeTlkM3N1bmd3LUh2enM0a2F4XzdCVzJtelpMcF9KQnZldQ?oc=5",
-  "date": "2026-11-04T21:50:36+09:00"
- },
- {
-  "id": "10362eed1b75d9de",
-  "tab": "talent",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "잡플래닛·링크드인 글로벌 경영진 회동…AI 매칭 고도화 방안 공유",
-  "summary": "데일리포스트 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SWnN6RkFrUnZEZ29OZndvVHBXODFzQkZwWDVQT19mVlpIa1BlSTc2V2J5ZFlPVTRIbVc4bHFuZndCMUhKRWhscTFLNXlDTlVUVEoxVG1YRy1xT1JJRS0tRVVCV3p1YmVWR1NYQVFUOFh6R0XSAXNBVV95cUxNUlpzekZBa1J2RGdvTmZ3b1RwVzgxc0JGcFg1UE9fZlZaSGtQZUk3NldieWRZT1U0SG1XOGxxbmZ3QjFISkVobHExSzV5Q05VVFRKMVRtWEctcU9SSUUtLUVVQld6dWJlVkdTWEFRVDhYekdF?oc=5",
-  "date": "2026-11-04T21:44:36+09:00"
- },
- {
-  "id": "33da3938439a0fb4",
-  "tab": "talent",
-  "domain": "HR",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "채용시장"
-  ],
-  "title": "서울 학교급식 조리실무사 591명 채용",
-  "summary": "대한급식신문 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNkJ1RzJyZTZGU0dFNFprUE8yWDNnLS1xdEE1dGVwd0U3OEVRdUVPYjZCMXJJd1QwUTBlbWVoSVU3UmhoQ01FQ0c3OWs2M08wb2NUQWVNMFh6VWNZMTFoZXNPRnpreXpNQUE?oc=5",
-  "date": "2026-11-04T21:22:47+09:00"
- },
- {
-  "id": "cbdbd07b57f648a6",
-  "tab": "erir",
-  "domain": "ER",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "강원연구원, 직장내 괴롭힘 '물의'",
-  "summary": "G1방송 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KLTBuVmpZSGcyanl6VW1zanBDcVA3bHQwS3NMdGdYQ3RoVnAzSG1hdGtXZmJNalllaU1KQXFTSDM5U3BrYllPSU0xYVNFZzBWa2gzQjNMR3hJNE5KNC1vZjNNUG4?oc=5",
-  "date": "2026-11-04T21:15:22+09:00"
- },
- {
-  "id": "b42b1c8ff6c3dae9",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "moel",
-  "kind": "law",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "국가인적자원개발컨소시엄운영규정 일부개정안 행정예고",
-  "summary": "고용노동부 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kQXozWEdmcm5PaEEydG5Db2NHY2xnT2U1UHR3V1FnQUpmMkhNZDVnUzFwbTJvOE5ObU5EYUVMS2dPVGJXT0ZqMHNkN0VGcTl2QWlWOGZscmE2Q2lfQjY2RWFaRmx6aG5CeWhackNoTFFOemNtTTZn?oc=5",
-  "date": "2026-11-04T20:43:19+09:00"
- },
- {
-  "id": "0028086a513f2792",
-  "tab": "hrm",
-  "domain": "HR",
-  "src": "mw",
-  "kind": "news",
-  "urgent": true,
-  "tags": [
-   "최저임금",
-   "급여"
-  ],
-  "title": "2027년부터 지역 최저임금 인상: 근로자들이 기업에 더 오래 머물도록 동기를 부여합니다.",
-  "summary": "Vietnam.vn 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWp6ZDY4UVg4VEFLTHNiN2hhNVc2MmVQejNuTEdkU09aN0RKOHJxSjN0dmlDUU5CNnc5cXN3ZVNaeEhPSkszeGJYLTlKUVRMc28tclJXUG1jWndORFFHemZHdmdkTEppa3YtOGJlWnJpNnI3aFRWV1Vua0pzM0I4M0hrTTZPdXU1OEMyV0lUY3A4ZGJNbVN6VDNxQVI5U0xoaFhSUGVDejBkcGZ3TEY4ZTJxM1piQ1RWLVFv?oc=5",
-  "date": "2026-11-04T20:29:42+09:00"
- },
- {
-  "id": "44f32e4ec8de1f32",
-  "tab": "erir",
-  "domain": "ER",
-  "src": "google",
-  "kind": "news",
-  "urgent": false,
-  "tags": [
-   "기타"
-  ],
-  "title": "노동부, 사업주 폭행 '직장 내 괴롭힘' 불인정 사건 직권조사",
-  "summary": "세이프타임즈 보도입니다. 세부 내용은 원문에서 확인하세요.",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90WXlmZEU3VExtdHliNEx0QVRJLU5GRGZQNHpWWjYzZE1tZ19nZWFpOVNHLUl1YUpMMzVpLVhoVUJsMThaOUJUWUczd1FhQ2J0Z184dVJ6Z3VGcWF2Y3IzSFBUa19ZbzNBNC13Um9Lb9IBc0FVX3lxTE9Hd1FlZFI5LXRTcG1qMUZYZWNnekNUUi1fMWdjUjdReFR6WWpSbURXQmJETjlRQmhDcHVpMlFaTkUyTGZBNTRlOWExVDBqQVk2eU5UWlF3bWxkX3pZallPMWlwYWRmb0VYc2RRMHpvRnJ3eGM?oc=5",
-  "date": "2026-11-04T20:20:05+09:00"
  }
 ]
